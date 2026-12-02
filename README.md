@@ -19,6 +19,12 @@ python3 run.py --limit 10 --no-search   # 動作確認
 ```
 Gemini API キーはクラウド環境のプロキシが注入する。ローカルでは `GEMINI_API_KEY` を設定。
 
+## 自動応募（apply.py / kensho/apply.js）
+- 環境変数 `KENSHO_SEI` `KENSHO_MEI` `KENSHO_SEI_KANA` `KENSHO_MEI_KANA` `KENSHO_EMAIL` `KENSHO_TEL` `KENSHO_ZIP` `KENSHO_PREF` `KENSHO_CITY` `KENSHO_ADDR1`（必須）、`KENSHO_ADDR2` `KENSHO_BIRTH`(YYYY-MM-DD) `KENSHO_GENDER`（任意）
+- 個人情報は LLM に送らず、`{{SEI}}` 等のプレースホルダで欄の対応付けだけを LLM が行う
+- CAPTCHA・ログイン必須・規約で自動応募禁止のものは応募せず、日報で手動対応を依頼
+- `python3 apply.py --dry-run --max 5` で送信直前までの試運転（ダミーデータ）
+
 ## 方針
 - 個人の SNS 懸賞は対象外。企業公式 SNS 懸賞はリンク通知のみ（X/Instagram 規約上、自動フォロー・RT はしない）
 - 規約で機械的応募を禁止している懸賞は自動応募しない
