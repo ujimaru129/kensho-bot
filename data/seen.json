@@ -81,6 +81,12 @@
    "sns_platform": "",
    "start_date": "2026-11-20",
    "page_url": "https://www.zennoh.or.jp/nt/news/2026/111669.html"
+  },
+  "apply": {
+   "status": "captcha",
+   "date": "2026-12-02",
+   "detail": "CAPTCHAあり",
+   "tries": 1
   }
  },
  "https://www.zennoh.or.jp/hr/topics/2026/111745.html": {
@@ -137,6 +143,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.zennoh.or.jp/am/present/"
+  },
+  "apply": {
+   "status": "captcha",
+   "date": "2026-12-02",
+   "detail": "CAPTCHAあり",
+   "tries": 1
   }
  },
  "https://www.ibaraki-shokusai.net/present": {
@@ -165,6 +177,12 @@
    "sns_platform": "",
    "start_date": "2026-11-26",
    "page_url": "https://www.ibaraki-shokusai.net/present"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-02",
+   "detail": "次に押すボタンが見つからない",
+   "tries": 1
   }
  },
  "https://with.glico.com/": {
@@ -221,6 +239,12 @@
    "sns_platform": "",
    "start_date": "2026-11-21",
    "page_url": "https://tokyogrown.jp/"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-02",
+   "detail": "次に押すボタンが見つからない",
+   "tries": 1
   }
  },
  "https://www.asahibeer-cp.jp/asahizero/cp/261124-261207-jh2OakwSaf": {
@@ -277,6 +301,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://mobile.suntory.co.jp/cpn/rtd/toris/T2612TIS1/"
+  },
+  "apply": {
+   "status": "not_applicable",
+   "date": "2026-12-02",
+   "detail": "アクセスが拒否されたページで、応募フォームもキャンペーン内容も確認できないため操作できません。",
+   "tries": 1
   }
  },
  "https://kb-ga2611.spexperts.jp/": {
@@ -417,6 +447,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.kikkoman.co.jp/campaign/"
+  },
+  "apply": {
+   "status": "login_required",
+   "date": "2026-12-02",
+   "detail": "パスワード欄あり",
+   "tries": 1
   }
  },
  "https://itoen-shinhaiku.jp/": {
@@ -1117,6 +1153,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://iko-yo.net/"
+  },
+  "apply": {
+   "status": "captcha",
+   "date": "2026-12-02",
+   "detail": "CAPTCHAあり",
+   "tries": 1
   }
  },
  "https://www.comforts.jp/": {
@@ -1173,6 +1215,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.jra.go.jp/"
+  },
+  "apply": {
+   "status": "not_applicable",
+   "date": "2026-12-02",
+   "detail": "投票ページで入力項目・ボタンが取得できず応募フォームが見当たらない。投票方法も確認できないため操作しない。",
+   "tries": 1
   }
  },
  "https://ahp-web.jp/saran/cpn2026": {
@@ -1459,6 +1507,12 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://cp-page.com/lp/aladdin-aic/aladdin26/index.html"
+  },
+  "apply": {
+   "status": "not_applicable",
+   "date": "2026-12-02",
+   "detail": "メール送信完了の画面で、入力メール宛に届く確認URLのクリックが必要です。このページ上で続けて操作できる応募フォームがないため、メール認証後に再度ページを確認してください。",
+   "tries": 1
   }
  },
  "https://www.kewpie.co.jp/cp/202611-quiz": {
@@ -1571,6 +1625,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.seisankanri.net/"
+  },
+  "apply": {
+   "status": "captcha",
+   "date": "2026-12-02",
+   "detail": "CAPTCHAあり",
+   "tries": 1
   }
  },
  "https://www.ja-sakai.or.jp/tanken/present": {
@@ -1739,6 +1799,12 @@
    "sns_platform": "",
    "start_date": "2026-11-08",
    "page_url": "https://www.town.hyogo-inami.lg.jp/0000007335.html"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-02",
+   "detail": "次に押すボタンが見つからない",
+   "tries": 1
   }
  },
  "https://web-odai.info/information/information-13555.html": {
@@ -1857,6 +1923,12 @@
    "sns_platform": "",
    "start_date": "2026-11-27",
    "page_url": "https://www.city.nagaokakyo.lg.jp/0000015764.html"
+  },
+  "apply": {
+   "status": "success",
+   "date": "2026-12-02",
+   "detail": "ページタイトルと本文に「完了」「ありがとうございました」とあり、応募完了ページと判断できるため。操作は不要。",
+   "tries": 1
   }
  },
  "https://www.d-yutaka.co.jp/blog/campaign/present/present202612": {
@@ -2053,6 +2125,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.ongakunotomo.co.jp/web_content/ongakunotomo/readers_corner/"
+  },
+  "apply": {
+   "status": "captcha",
+   "date": "2026-12-02",
+   "detail": "CAPTCHAあり",
+   "tries": 1
   }
  },
  "https://www.ja-kyosai.or.jp/enjoy/campaign": {
@@ -2781,6 +2859,860 @@
    "sns_platform": "YouTube",
    "start_date": "2026-12-05",
    "page_url": "https://prtimes.jp/main/html/rd/p/000003115.000001868.html"
+  }
+ },
+ "https://www.nichireifoods.co.jp/campaign/form/monthly": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "株式会社ニチレイフーズ",
+   "organizer_type": "企業",
+   "title": "毎月当たる！12月度キャンペーン",
+   "prizes": "『たっぷり卵のえび炒飯』『プリッと海老かつ』『蔵王えびグラタン』各1袋",
+   "total_winners": 30,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "2027-01-04",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.nichireifoods.co.jp/campaign/form/monthly/agreement_2612.html",
+   "official_url": "https://www.nichireifoods.co.jp/campaign/form/monthly/",
+   "red_flags": "",
+   "note": "応募はメールアドレスとアンケート入力が必要。賞品は日本国内の届け先のみ。当選通知は2027年1月下旬予定",
+   "next_link": "",
+   "page_url": "https://www.nichireifoods.co.jp/campaign/form/monthly/"
+  }
+ },
+ "https://www.stylekoriyama.com/2026/12/01/18127428874933057": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "Style郡山",
+   "organizer_type": "メディア",
+   "title": "【クリスマスケーキプレゼント】ハガキ又はお申し込みフォームから抽選でプレゼント！応募締切 12/14(月)",
+   "prizes": "Xmasケーキ（郡山市内の各店で受け取り）",
+   "total_winners": 0,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "2026-12-14",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.stylekoriyama.com/2026/12/01/18127428874933057/",
+   "official_url": "https://www.stylekoriyama.com/2026/12/01/18127428874933057/",
+   "red_flags": "",
+   "note": "Googleフォームまたはハガキで応募。アンケート回答必須。12/14必着・回答締切。当選は12/14以降に電話連絡、受取期間は店舗ごとに異なる。",
+   "next_link": "",
+   "page_url": "https://www.stylekoriyama.com/2026/12/01/18127428874933057/"
+  },
+  "apply": {
+   "status": "captcha",
+   "date": "2026-12-02",
+   "detail": "CAPTCHAあり",
+   "tries": 1
+  }
+ },
+ "https://kensho-news.com/category/facial-wash": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "企業公式SNS・手動",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "花王",
+   "organizer_type": "企業",
+   "title": "ご褒美ぴかぴかセット",
+   "prizes": "泡洗顔料・ハミガキ・ヘアミルク・限定ラバークリップのセット",
+   "total_winners": 100,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "2026-12-08",
+   "entry_method": "SNSフォロー・リポスト",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "",
+   "official_url": "",
+   "red_flags": "",
+   "note": "SNS懸賞。締切2026年12月8日。詳細は応募ページで確認。",
+   "next_link": "https://kensho-news.com/prize-2/108502/",
+   "page_url": "https://kensho-news.com/category/facial-wash/"
+  }
+ },
+ "https://www.kao.co.jp/merries/cp/samplecp": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "花王",
+   "organizer_type": "企業",
+   "title": "メリーズ サンプルプレゼントキャンペーン",
+   "prizes": "ファーストプレミアムテープ新生児用Sサイズ3枚セット、ずっと肌さらエアスルーパンツSサイズ・Mサイズ2枚セット",
+   "total_winners": 0,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "2026-12-31",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.kao.co.jp/merries/cp/samplecp/",
+   "official_url": "https://www.kao.co.jp/merries/cp/samplecp/",
+   "red_flags": "",
+   "note": "毎月末日締切。上限に達し次第その月の応募を締切。応募後1カ月以内を目安に発送。",
+   "next_link": "https://www.mechatoku.com/ckensho/ichiran_mark/ti/5/page/1",
+   "page_url": "https://www.mechatoku.com/ckensho/shousai/cid/468048"
+  }
+ },
+ "https://www.kao-kirei.com/ja/feature/cam/klcl2611": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "花王",
+   "organizer_type": "企業",
+   "title": "花王キャンペーン一覧（2026年12月）",
+   "prizes": "キュレル「無敵の冬、はじめる。」お悩みに応じたサンプルセット（最大20,000名）など",
+   "total_winners": 20000,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-10-20",
+   "deadline": "2026-12-11",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://curel-winter26.com/",
+   "official_url": "https://www.kao-kirei.com/ja/feature/cam/klcl2611/",
+   "red_flags": "",
+   "note": "購入不要。応募はお一人様1回限り。SMS認証が必要。即時抽選。",
+   "next_link": "",
+   "page_url": "https://www.pricey.jp/web/articles/4290"
+  },
+  "apply": {
+   "status": "not_applicable",
+   "date": "2026-12-02",
+   "detail": "アクセスが制限されており、応募フォームや操作対象の要素が確認できないため。",
+   "tries": 1
+  }
+ },
+ "https://www.ana.co.jp/ja/jp/mycampaign/int_tkt_present": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "会員登録が必要",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "ANA",
+   "organizer_type": "企業",
+   "title": "ANA日本発国際線航空券が合計60名様にあたる！海外旅行応援キャンペーン",
+   "prizes": "日本発国際線エコノミークラス往復航空券（成田発着4路線）、各期20名・計60名",
+   "total_winners": 60,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-07-01",
+   "deadline": "2027-03-31",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": true,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://smilesurvey.co/s/95b7d250/o",
+   "official_url": "https://www.ana.co.jp/ja/jp/mycampaign/int_tkt_present/",
+   "red_flags": "",
+   "note": "有効な旅券必須。現在は第2期(9/24～12/23)受付中。第1期は終了",
+   "next_link": "",
+   "page_url": "https://www.ana.co.jp/ja/jp/mycampaign/int_tkt_present/"
+  }
+ },
+ "https://www.appare.com/sp/search-genre1.cgi": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "Web・手動応募",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "懸賞天晴（旅行・宿泊券の懸賞一覧）",
+   "organizer_type": "メディア",
+   "title": "旅行券、宿泊券、航空券など海外旅行、国内旅行が当たる！【懸賞天晴】",
+   "prizes": "旅行券・宿泊券・航空券など16件の懸賞一覧（例：シンガポール旅行、ペア宿泊券、JTBギフト等）",
+   "total_winners": 0,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "",
+   "entry_method": "その他",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.appare.com/sp/search-category.cgi?mode=1kantan",
+   "official_url": "https://www.appare.com/sp/search-genre1.cgi?mode=1pre4",
+   "red_flags": "",
+   "note": "一覧ページのため個別懸賞の条件は各詳細で確認が必要。締切順の掲載で本日締切はなし",
+   "next_link": "",
+   "page_url": "https://www.appare.com/sp/search-genre1.cgi?mode=1pre4"
+  }
+ },
+ "https://cocoromembers.jp.sharp/sic-front/static/contents/campaign/202610_415/index_38882460.html": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "会員登録が必要",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "シャープ株式会社",
+   "organizer_type": "企業",
+   "title": "MY家電登録キャンペーン",
+   "prizes": "QUOカードPay 10,000円分1名・1,000円分99名（各回100名、3回実施）",
+   "total_winners": 300,
+   "top_prize_value_yen": 10000,
+   "start_date": "2026-10-01",
+   "deadline": "2026-12-31",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": true,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://cocoromembers.jp.sharp/sic-front/static/contents/campaign/202610_415/index_38882460.html",
+   "official_url": "https://cocoromembers.jp.sharp/sic-front/static/contents/campaign/202610_415/index_38882460.html",
+   "red_flags": "",
+   "note": "会員登録必須。期間中に税込500円以上の製品をMY家電登録し各回エントリー要",
+   "next_link": "",
+   "page_url": "https://cocoromembers.jp.sharp/sic-front/static/contents/campaign/202610_415/index_38882460.html"
+  }
+ },
+ "https://www.fruitmail.net/prize/point": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "会員登録が必要",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "フルーツメール",
+   "organizer_type": "企業",
+   "title": "ポイント懸賞｜フルーツメール",
+   "prizes": "フルーツポイント10000ポイント（1名様）",
+   "total_winners": 1,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "2026-12-03",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": true,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.fruitmail.net/prize/",
+   "official_url": "https://www.fruitmail.net/prize/point/",
+   "red_flags": "",
+   "note": "要会員登録・ログイン。応募口数はアンケート回答で増加、毎日0時リセット。",
+   "next_link": "",
+   "page_url": "https://www.fruitmail.net/prize/point/"
+  }
+ },
+ "https://asana.com/ja/research/terms/admin-survey-sweeps": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "Asana, Inc.",
+   "organizer_type": "企業",
+   "title": "Asana カスタマーアンケート懸賞",
+   "prizes": "アンケートごとに抽選で10名に100米ドル分ギフトカード（国により現地通貨換算）",
+   "total_winners": 10,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-10-01",
+   "deadline": "2026-12-31",
+   "entry_method": "アンケート",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://asana.sjc1.qualtrics.com/jfe/form/SV_8j1r1jMvyJCGwHc",
+   "official_url": "https://asana.com/ja/research/terms/admin-survey-sweeps",
+   "red_flags": "",
+   "note": "対象は居住国ごとの規則あり（米国は18歳以上、カナダはケベック州除外等）。1暦年1人1回まで。メールのリンクからアンケートに回答すると自動エントリー。",
+   "next_link": "",
+   "page_url": "https://asana.com/ja/research/terms/admin-survey-sweeps"
+  }
+ },
+ "https://www.janis.jp/nenmatsu-2026": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "会員登録が必要",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "株式会社長野県協同電算 JANIS",
+   "organizer_type": "企業",
+   "title": "JANISアンケート＆プレゼント抽選会2026",
+   "prizes": "宿泊券・カタログギフト・ロープウェイ等レジャー券・日本酒・たい焼きセット・グッズ等、総計230名",
+   "total_winners": 230,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-11-24",
+   "deadline": "2026-12-11",
+   "entry_method": "アンケート",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": true,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://app.janis.or.jp/entry/mypage/",
+   "official_url": "https://www.janis.jp/nenmatsu-2026",
+   "red_flags": "",
+   "note": "現在JANIS利用者のみ、1契約1回応募。アンケート回答後に応募番号（7桁）で応募。酒類賞品は20歳以上限定。",
+   "next_link": "",
+   "page_url": "https://www.janis.jp/nenmatsu-2026"
+  }
+ },
+ "https://getnavi.jp/entertainment/1120961": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "GetNavi",
+   "organizer_type": "メディア",
+   "title": "GetNavi1月号読者アンケートのお願い! Amazonギフトカードのプレゼントキャンペーン",
+   "prizes": "Amazonギフトカード3,000円分（10名）",
+   "total_winners": 10,
+   "top_prize_value_yen": 3000,
+   "start_date": "2026-11-24",
+   "deadline": "2026-12-23",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://info.one-publishing.co.jp/form/pub/onepub_getnavi/getnavi_2701v",
+   "official_url": "https://getnavi.jp/entertainment/1120961/",
+   "red_flags": "",
+   "note": "雑誌公正競争規定により、当選者は同号の他の懸賞に入選できない場合あり。抽選でメール発表。",
+   "next_link": "",
+   "page_url": "https://getnavi.jp/entertainment/1120961/"
+  }
+ },
+ "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p13.html": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "埼玉県",
+   "organizer_type": "自治体・団体",
+   "title": "WEB版限定 クイズ＆プレゼント（彩の国だより令和8年12月号）",
+   "prizes": "みよしそばの里詰め合わせ10人、秩父ワイン厳選3本5人、サイボクのロースハムバラエティギフト5人",
+   "total_winners": 20,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-01",
+   "deadline": "2026-12-15",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://apply.e-tumo.jp/pref-saitama-u/offer/offerList_detail?tempString=sainokunidayoriWEB",
+   "official_url": "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p13.html",
+   "red_flags": "",
+   "note": "クイズ3問に答えて応募。正解者の中から抽選。",
+   "next_link": "",
+   "page_url": "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p13.html"
+  },
+  "apply": {
+   "status": "login_required",
+   "date": "2026-12-02",
+   "detail": "パスワード欄あり",
+   "tries": 1
+  }
+ },
+ "https://baj.or.jp/public_relations/battery-quiz/index.html": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "Web・手動応募",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "電池工業会",
+   "organizer_type": "自治体・団体",
+   "title": "JCBギフトカード5万円分やQUOカードも当たる電池工業会の豪華クイズキャンペーン",
+   "prizes": "JCBギフトカード5万円分（5名）、QUOカード1,000円分（100名）",
+   "total_winners": 105,
+   "top_prize_value_yen": 50000,
+   "start_date": "",
+   "deadline": "2026-12-31",
+   "entry_method": "その他",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://baj.or.jp/public_relations/battery-quiz/index.html",
+   "official_url": "https://baj.or.jp/public_relations/battery-quiz/index.html",
+   "red_flags": "",
+   "note": "クイズに答えて応募",
+   "next_link": "",
+   "page_url": "https://kensho-everyday.com/archives/293192"
+  }
+ },
+ "https://p.sgkm.jp/christmas-2026-present": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "会員登録が必要",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "小学館",
+   "organizer_type": "企業",
+   "title": "2026年クリスマスコフレプレゼント",
+   "prizes": "美的.com・アイプチ等のコスメ商品（検索メモ：計274名）",
+   "total_winners": 274,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "2026-12-13",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": true,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://form.id.shogakukan.co.jp/forms/19515/gate",
+   "official_url": "https://p.sgkm.jp/christmas-2026-present",
+   "red_flags": "",
+   "note": "小学館IDの登録・ログインが必要。1商品1回のみ応募可。",
+   "next_link": "",
+   "page_url": "https://form.id.shogakukan.co.jp/forms/19515/gate"
+  }
+ },
+ "https://tennenseikatsu.jp/_ct/17870904": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "会員登録が必要",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "天然生活編集部",
+   "organizer_type": "メディア",
+   "title": "感謝をこめて、素敵なプレゼント 2027年1月号分",
+   "prizes": "ライスクリーナー・ホウロウ鍋・コーヒープレス・ウォーターバキュームクリーナー・シャンプー&トリートメント 各1名",
+   "total_winners": 5,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "2026-12-17",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": true,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://reg26.smp.ne.jp/regist/is?SMPFORM=nek-odlcl-f73dda7d50fa702f965469c78c04159b",
+   "official_url": "https://tennenseikatsu.jp/_ct/17870904",
+   "red_flags": "",
+   "note": "会員登録と氏名・住所・電話番号の登録が必要。ログイン後に応募フォームから応募。",
+   "next_link": "",
+   "page_url": "https://tennenseikatsu.jp/_ct/17870904"
+  }
+ },
+ "https://www.lettuceclub.net/present": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "レタスクラブ編集部",
+   "organizer_type": "企業",
+   "title": "記事を読んでアンケートに答えるとAmazonギフトカード1,000円分が3名様に当たる！",
+   "prizes": "Amazonギフトカード1,000円分",
+   "total_winners": 3,
+   "top_prize_value_yen": 1000,
+   "start_date": "",
+   "deadline": "2026-12-09",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.lettuceclub.net/present/2741/",
+   "official_url": "https://www.lettuceclub.net/present/",
+   "red_flags": "",
+   "note": "記事を読んでアンケートに回答することで応募。一つの賞品への応募は一人1回まで。",
+   "next_link": "https://www.lettuceclub.net/present/2741/",
+   "page_url": "https://www.lettuceclub.net/present/"
+  },
+  "apply": {
+   "status": "captcha",
+   "date": "2026-12-02",
+   "detail": "CAPTCHAあり",
+   "tries": 1
+  }
+ },
+ "https://news.mynavi.jp/top/present/present": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "会員登録が必要",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "マイナビニュース",
+   "organizer_type": "メディア",
+   "title": "読者プレゼント | マイナビニュース",
+   "prizes": "マンガ全7巻セット、お肉のギフト券、ハンドクリーム、Vポイント100ptなど複数回の懸賞",
+   "total_winners": 0,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "2026-12-11",
+   "entry_method": "その他",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": true,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "",
+   "official_url": "https://news.mynavi.jp/top/present/present/",
+   "red_flags": "",
+   "note": "会員向け。各回の賞品と当選人数は一覧ページで確認。月2回抽選",
+   "next_link": "",
+   "page_url": "https://news.mynavi.jp/top/present/present/"
+  }
+ },
+ "https://www.nikkei.com/promotion/4946/clubnikkei/enter": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "Web・手動応募",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "日本経済新聞社（Club NIKKEI）",
+   "organizer_type": "企業",
+   "title": "東京都美術館開館100周年記念 オルセー美術館所蔵「いまを生きる歓び」ペア招待",
+   "prizes": "展覧会「いまを生きる歓び」へのペア無料特別招待（2027年1月25日の休室日）",
+   "total_winners": 0,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-11-04",
+   "deadline": "2026-12-17",
+   "entry_method": "その他",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.nikkei.com/promotion/4946/clubnikkei/enter/campaign/20261104orsay/",
+   "official_url": "https://www.nikkei.com/promotion/4946/clubnikkei/enter/",
+   "red_flags": "",
+   "note": "2027年1月25日（月）の休室日にペアで招待。応募締切2026/12/17。",
+   "next_link": "https://www.nikkei.com/promotion/4946/clubnikkei/enter/campaign/20261104orsay/",
+   "page_url": "https://www.nikkei.com/promotion/4946/clubnikkei/enter/"
+  }
+ },
+ "https://chiicomi.com/press/2043639": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "チイコミ！by ちいき新聞",
+   "organizer_type": "メディア",
+   "title": "抽選で当たる！プレゼントキャンペーン情報",
+   "prizes": "今週の読者プレゼント（賞品は賞品番号ごとに異なる。詳細は個別ページ参照）",
+   "total_winners": 0,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-11-26",
+   "deadline": "2026-12-20",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://share.hsforms.com/1ak58kwVnQR2iQ-Nr8uAbfwdrmvq",
+   "official_url": "https://chiicomi.com/press/2043639/",
+   "red_flags": "",
+   "note": "応募には各賞品の【賞品番号】が必要です。毎週木曜更新。",
+   "next_link": "https://mart.chiicomi.com/items/77322208/?utm_source=chiicomi&utm_medium=present&utm_campaign=mush",
+   "page_url": "https://chiicomi.com/press/2043639/"
+  }
+ },
+ "https://enquete.benesse.ne.jp/forms/o/weee797f5e/form": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "株式会社ベネッセスタイルケアグループ（いぬのきもち）",
+   "organizer_type": "企業",
+   "title": "2026年12月号『いぬのきもち』プレゼント応募コーナー",
+   "prizes": "SLING HUG BAG、プリントドッグベスト＋ジャケット、ペットジーニー、バウンスボール、HugZZZ、はっ水吸着ぴたマット、すむぺっと折りたたみ式ペットケージ、愛犬同室宿泊ペアチケット、ペア1日券、ドリンク無料券など",
+   "total_winners": 0,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-11-05",
+   "deadline": "2026-12-18",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://enquete.benesse.ne.jp/forms/o/weee797f5e/form",
+   "official_url": "https://enquete.benesse.ne.jp/forms/o/weee797f5e/form",
+   "red_flags": "",
+   "note": "購読者限定。応募は1人1回。当選発表は発送をもって代えるとの記載あり。",
+   "next_link": "",
+   "page_url": "https://enquete.benesse.ne.jp/forms/o/weee797f5e/form"
+  }
+ },
+ "https://www.komachi-n.co.jp/apply": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "株式会社 長野こまち",
+   "organizer_type": "企業",
+   "title": "長野Komachi 2026秋号【星野リゾート“界”に泊まろう】読者プレゼント応募&アンケート",
+   "prizes": "読者プレゼント（星野リゾート“界”に関連、詳細はページ未記載）",
+   "total_winners": 0,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-09-25",
+   "deadline": "2026-12-24",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.komachi-n.co.jp/apply/post.asp?id=361",
+   "official_url": "https://www.komachi-n.co.jp/apply/",
+   "red_flags": "",
+   "note": "必要事項とアンケートに回答した方が読者プレゼントの対象",
+   "next_link": "https://www.komachi-n.co.jp/apply/post.asp?id=361",
+   "page_url": "https://www.komachi-n.co.jp/apply/"
+  }
+ },
+ "https://forest-journal.jp/information/48891": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "フォレストジャーナル（アクセスインターナショナル）",
+   "organizer_type": "メディア",
+   "title": "林業に役立つ人気アイテムを抽選でプレゼント！ 応募受付は2026/12/6まで！",
+   "prizes": "A:チェーンソー対策安全靴V9830C(3名)、B:ロガーフラップツールバッグM(1名)、C:BowBear WildDefender L-01(1名)",
+   "total_winners": 5,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-09-02",
+   "deadline": "2026-12-06",
+   "entry_method": "アンケート",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://forms.gle/71gNrjNqfrzhB3en8",
+   "official_url": "https://forest-journal.jp/information/48891/",
+   "red_flags": "",
+   "note": "電子版または紙版いずれかの読者アンケートに回答が応募条件。応募多数時は抽選。当選者発表は発送をもって代えるとの記載。",
+   "next_link": "",
+   "page_url": "https://forest-journal.jp/information/48891/"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-02",
+   "detail": "次に押すボタンが見つからない",
+   "tries": 1
+  }
+ },
+ "https://sakai-news.jp/saka-ambasader-20240925-pr/20261106_a054_padopure": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "さかにゅー",
+   "organizer_type": "メディア",
+   "title": "【12/10締切】アンケート回答で当たる！話題のグルメやコスメなど読者プレゼント★",
+   "prizes": "美容液ヘアオイル・ヘアミルク、パスタソース3種、知育玩具、ポップコーン、コーヒー、スクラッチアート等6種",
+   "total_winners": 56,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-11-06",
+   "deadline": "2026-12-10",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://forms.gle/HfSr9d9JybW36NA77",
+   "official_url": "https://sakai-news.jp/saka-ambasader-20240925-pr/20261106_a054_padopure",
+   "red_flags": "",
+   "note": "アンケート回答で応募。賞品内容は予告なく変更される場合あり",
+   "next_link": "",
+   "page_url": "https://sakai-news.jp/saka-ambasader-20240925-pr/20261106_a054_padopure"
+  },
+  "apply": {
+   "status": "not_applicable",
+   "date": "2026-12-02",
+   "detail": "表示中のページは「ぱどプレ11月 応募フォーム」の回答完了画面で、対象キャンペーン「さかにゅー」の応募フォームではないため操作しません。",
+   "tries": 1
+  }
+ },
+ "https://www.insweb.co.jp/car/campaign": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "SBIホールディングス株式会社（SBIの保険比較インズウェブ）",
+   "organizer_type": "企業",
+   "title": "自動車保険一括見積もりのご利用で豪華賞品が当たる！？",
+   "prizes": "A賞プレミアム生ずわい蟹ギフト、B賞新見フレッシュキャビア、C賞牛タン丸ごと一本（各10名）",
+   "total_winners": 30,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-10-01",
+   "deadline": "2026-12-13",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.insweb.co.jp/car/lottery-campaign",
+   "official_url": "https://www.insweb.co.jp/car/campaign",
+   "red_flags": "",
+   "note": "一括見積もりを最後まで利用し請求ボタンを押せば自動応募。当選はメール送付。",
+   "next_link": "",
+   "page_url": "https://www.insweb.co.jp/car/lottery-campaign"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-02",
+   "detail": "locator.getAttribute: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-kb=\"今すぐ一括見積もりへ\"]').first()\u001b[",
+   "tries": 1
+  }
+ },
+ "https://www.smtb.jp/personal/campaign": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "Web・手動応募",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "三井住友信託銀行",
+   "organizer_type": "企業",
+   "title": "現金1万円が1,000名様に当たる！iDeCoキャンペーン＋もれなくお申込者限定・優遇金利の定期預金へ特別ご招待！",
+   "prizes": "現金1万円（抽選1,000名）。申込完了者全員に優遇金利の定期預金へ特別ご招待",
+   "total_winners": 1000,
+   "top_prize_value_yen": 10000,
+   "start_date": "2026-12-01",
+   "deadline": "2027-02-28",
+   "entry_method": "その他",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.smtb.jp/personal/campaign/ideco_202612",
+   "official_url": "https://www.smtb.jp/personal/campaign",
+   "red_flags": "",
+   "note": "キャンペーンにエントリーのうえ三井住友信託個人型DCプランSに申込が必要。詳細は条件あり",
+   "next_link": "https://www.smtb.jp/personal/campaign/ideco_202612",
+   "page_url": "https://www.smtb.jp/personal/campaign"
+  }
+ },
+ "https://ssw.web.docomo.ne.jp/max/cp/disneyresort": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "会員登録が必要",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "NTTドコモ",
+   "organizer_type": "企業",
+   "title": "【ドコモ】毎日最大20組40名様に当たる！東京ディズニーリゾート®ご招待キャンペーン",
+   "prizes": "東京ディズニーランド1デーパスポート(ペア)+パレード優先鑑賞席ペア、東京ディズニーシー1デーパスポート(ペア)+ハーバーショー優先鑑賞エリアペア",
+   "total_winners": 60,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-01",
+   "deadline": "2026-12-15",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": true,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://ssw.web.docomo.ne.jp/max/cp/disneyresort/#calendar",
+   "official_url": "https://ssw.web.docomo.ne.jp/max/cp/disneyresort/",
+   "red_flags": "",
+   "note": "ドコモMAX等の契約者が対象、dアカウント応募、前後半で月2回応募、ディズニープラス加入で応募口数2倍",
+   "next_link": "",
+   "page_url": "https://ssw.web.docomo.ne.jp/max/cp/disneyresort/"
+  }
+ },
+ "https://www.japanpost.jp/group-service-campaign": {
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "bucket": "Web・手動応募",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "日本郵政株式会社",
+   "organizer_type": "企業",
+   "title": "かんぽ×ゆうちょ受取口座指定でプレゼントキャンペーン",
+   "prizes": "抽選でプレゼント（賞品詳細はページ内に記載なし）",
+   "total_winners": 0,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-11-30",
+   "deadline": "2026-12-29",
+   "entry_method": "その他",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.japanpost.jp/group-service-campaign/?utm_source=yucho_web&utm_medium=banner&utm_campaign=group_service_campaign",
+   "official_url": "https://www.japanpost.jp/group-service-campaign/?utm_source=yucho_web&utm_medium=banner&utm_campaign=group_service_campaign",
+   "red_flags": "",
+   "note": "かんぽ生命保険の満期保険金の受取口座をゆうちょ銀行に指定した方が対象",
+   "next_link": "https://www.japanpost.jp/group-service-campaign/?utm_source=yucho_web&utm_medium=banner&utm_campaign=group_service_campaign",
+   "page_url": "https://www.jp-bank.japanpost.jp/campaign/campaign_index.html"
   }
  }
 }
