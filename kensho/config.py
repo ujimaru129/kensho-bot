@@ -11,6 +11,7 @@ GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 # 認証はプロキシが注入する。ローカル実行時は GEMINI_API_KEY を設定。
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "dummy")
 SEARCH_MODEL = os.environ.get("KENSHO_SEARCH_MODEL", "gemini-3.5-flash")
+SEARCH_THINKING = os.environ.get("KENSHO_SEARCH_THINKING", "low")
 EXTRACT_MODEL = os.environ.get("KENSHO_EXTRACT_MODEL", "gemini-3.5-flash")
 
 USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
@@ -47,3 +48,7 @@ AGGREGATOR_DOMAINS = {
 
 MAX_WORKERS = 8
 PAGE_TEXT_LIMIT = 14000
+
+# 一度確認したリード URL は、この日数のあいだ再抽出しない（費用削減）
+RECHECK_DAYS = int(os.environ.get("KENSHO_RECHECK_DAYS", "7"))
+CHECKED_PATH = DATA_DIR / "checked_leads.json"

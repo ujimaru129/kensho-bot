@@ -12,6 +12,13 @@
    - 自動応募候補 / Web・手動応募 / 会員登録が必要 / 企業公式SNS・手動
 4. **日報** `kensho/report.py` → `reports/YYYY-MM-DD.md`、通知済み履歴は `data/seen.json`
 
+## LLM の使い分け
+- 検索: Gemini（Google 検索グラウンディング）→ 失敗時は Claude Haiku 5.5 の Web 検索（`KENSHO_SEARCH=auto|gemini|claude`）
+- 抽出・判定・自動応募: Claude Haiku 5.5（`KENSHO_LLM=claude|gemini`）
+- Claude の API キーは `ANTHROPIC_API_KEY` または `GEO_ANTHROPIC_API_KEY` から読む
+- 7日以内に確認済みのリード URL は再抽出しない（`data/checked_leads.json`）
+- 日報末尾に API 使用量と概算費用を表示
+
 ## 実行
 ```
 ./daily.sh            # 本番（実行後に日報と履歴を commit & push）

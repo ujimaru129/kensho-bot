@@ -82,7 +82,8 @@ def main():
         row = {"date": today.isoformat(), "key": key, "organizer": info.get("organizer"),
                "prizes": info.get("prizes"), "deadline": info.get("deadline"),
                "status": r.get("status"), "detail": r.get("detail", "")[:120]}
-        results.append(row)
+        row_usage = r.get("usage")
+        results.append({**row, "usage": row_usage})
         print(f"[apply] {row['status']:15} {row['organizer']}｜{row['prizes'][:30]}｜{row['detail'][:60]}")
         if args.dry_run:
             print("        steps:", json.dumps(r.get("steps", []), ensure_ascii=False)[:600])
@@ -116,6 +117,19 @@ def append_report(today, results):
         for r in rows:
             d = f"｜{r['detail']}" if st in ("error", "not_applicable") else ""
             lines.append(f"- {r['organizer']}｜{r['prizes']}｜〆{r['deadline'] or '不明'}{d}\n  {r['key']}")
+    from kensho import llm
+    usage = {}
+    for r in results:
+        u = r.get("usage") or {}
+        if u.get("model"):
+            t = usage.setdefault(u["model"], {"calls": 0, "in": 0, "out": 0})
+            for k in ("calls", "in", "out"):
+                t[k] += u.get(k, 0)
+    if usage:
+        lines.append("")
+        lines.append("API使用量（自動応募）: " + " / ".join(
+            f"{m} {u['calls']}回 入力{u['in']:,} 出力{u['out']:,}" for m, u in usage.items())
+            + f" ≒ ${llm.cost_usd(usage):.3f}")
     with path.open("a") as f:
         f.write("\n".join(lines) + "\n")
 

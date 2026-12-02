@@ -1,0 +1,23 @@
+{
+  "name": "kensho-bot",
+  "version": "1.0.0",
+  "description": "企業・自治体・団体が主催する Web 応募型の懸賞を毎日収集し、公式ページを検証して日報にまとめる bot。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ujimaru129/kensho-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ujimaru129/kensho-bot/issues"
+  },
+  "homepage": "https://github.com/ujimaru129/kensho-bot#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0"
+  }
+}

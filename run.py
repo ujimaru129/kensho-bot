@@ -6,7 +6,7 @@ import argparse
 import json
 import datetime as dt
 from concurrent.futures import ThreadPoolExecutor
-from kensho import config, sources, verify, classify as C, report
+from kensho import config, sources, verify, classify as C, report, llm
 
 
 def load_seen():
@@ -36,13 +36,28 @@ def main():
             skipped += 1
             continue
         uniq.setdefault(verify.canonical(l["url"]), l)
+    # 最近確認済みのリードは再抽出しない
+    checked = json.loads(config.CHECKED_PATH.read_text()) if config.CHECKED_PATH.exists() else {}
+    fresh = {}
+    recent = 0
+    for k, l in uniq.items():
+        last = checked.get(k)
+        if last and (today - dt.date.fromisoformat(last)).days < config.RECHECK_DAYS:
+            recent += 1
+            continue
+        fresh[k] = l
+    uniq = fresh
     leads = list(uniq.values())
     if args.limit:
         leads = leads[: args.limit]
-    print(f"[run] 検証対象 {len(leads)}件（まとめサイト等スキップ {skipped}件）")
+    print(f"[run] 検証対象 {len(leads)}件（まとめサイト等スキップ {skipped}件、確認済みスキップ {recent}件）")
 
     with ThreadPoolExecutor(max_workers=config.MAX_WORKERS) as ex:
         results = list(ex.map(verify.extract, leads))
+    for l, r in zip(leads, results):
+        if r["status"] == "ok":
+            checked[verify.canonical(l["url"])] = today.isoformat()
+    config.CHECKED_PATH.write_text(json.dumps(checked, ensure_ascii=False, indent=0))
     ok = [r for r in results if r["status"] == "ok"]
     for r in ok:
         r["bucket"], r["reason"] = C.classify(r["info"], today)
@@ -56,9 +71,13 @@ def main():
                            "last_seen": today.isoformat(), "bucket": it["bucket"],
                            "info": it["info"]}
 
-    stats = {"leads": len(leads) + skipped, "ok": len(ok), "valid": len(valid),
+    stats = {"leads": len(leads) + skipped + recent, "ok": len(ok), "valid": len(valid),
              "new": sum(it["is_new"] for it in valid)}
     md = report.build(items, stats, today)
+    md += "\n\n## API使用量（収集・判定）\n" + "\n".join(
+        f"- {m}: {u['calls']}回 / 入力{u['in']:,} / 出力{u['out']:,} tokens" for m, u in llm.USAGE.items())
+    md += f"\n- Web検索 {llm.SEARCHES['count']}回（$0.01/回）"
+    md += f"\n- 概算合計: ${llm.cost_usd():.3f}"
     config.REPORT_DIR.mkdir(exist_ok=True)
     config.DATA_DIR.mkdir(exist_ok=True)
     (config.REPORT_DIR / f"{today.isoformat()}.md").write_text(md)

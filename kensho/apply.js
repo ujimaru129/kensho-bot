@@ -69,7 +69,43 @@ function subst(v) {
   });
 }
 
-// ---------- Gemini ----------
+// ---------- LLM（Claude 既定 / Gemini） ----------
+const PROVIDER = process.env.KENSHO_LLM || 'claude';
+const CLAUDE_MODEL = process.env.KENSHO_APPLY_CLAUDE_MODEL || 'claude-haiku-5-5';
+const USAGE = { model: PROVIDER === 'claude' ? CLAUDE_MODEL : MODEL, in: 0, out: 0, calls: 0 };
+
+function strictSchema(node) {
+  if (Array.isArray(node)) return node.map(strictSchema);
+  if (node && typeof node === 'object') {
+    const out = {};
+    for (const [k, v] of Object.entries(node)) out[k] = strictSchema(v);
+    if (out.type === 'object' && out.properties) {
+      out.additionalProperties = false;
+      out.required = Object.keys(out.properties);
+    }
+    return out;
+  }
+  return node;
+}
+
+let _client;
+async function claude(prompt, schema) {
+  const Anthropic = require('@anthropic-ai/sdk');
+  _client ??= new Anthropic({
+    apiKey: process.env.ANTHROPIC_API_KEY || process.env.GEO_ANTHROPIC_API_KEY, maxRetries: 4,
+  });
+  const r = await _client.messages.create({
+    model: CLAUDE_MODEL,
+    max_tokens: 8000,
+    output_config: { effort: process.env.KENSHO_APPLY_EFFORT || 'medium', format: { type: 'json_schema', schema: strictSchema(schema) } },
+    messages: [{ role: 'user', content: prompt }],
+  });
+  USAGE.calls++; USAGE.in += r.usage.input_tokens; USAGE.out += r.usage.output_tokens;
+  if (r.stop_reason === 'refusal') throw new Error('refused');
+  const text = r.content.find((b) => b.type === 'text')?.text || '';
+  return JSON.parse(text);
+}
+
 async function gemini(prompt, schema) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
   for (let i = 0; i < 3; i++) {
@@ -83,12 +119,17 @@ async function gemini(prompt, schema) {
     });
     if (r.ok) {
       const d = await r.json();
+      const u = d.usageMetadata || {};
+      USAGE.calls++; USAGE.in += u.promptTokenCount || 0;
+      USAGE.out += (u.candidatesTokenCount || 0) + (u.thoughtsTokenCount || 0);
       return JSON.parse(d.candidates[0].content.parts.map((p) => p.text || '').join(''));
     }
     await new Promise((s) => setTimeout(s, 4000 * (i + 1)));
   }
   throw new Error('gemini failed');
 }
+
+const llm = (prompt, schema) => (PROVIDER === 'claude' ? claude(prompt, schema) : gemini(prompt, schema));
 
 const PLAN_SCHEMA = {
   type: 'object',
@@ -148,7 +189,8 @@ async function snapshot(page) {
     }
     const bsel = 'button, input[type=submit], input[type=button], input[type=image], a, [role=button]';
     for (const el of document.querySelectorAll(bsel)) {
-      if (!vis(el) || el.hasAttribute('data-kb')) continue;
+      const isSubmit = el.matches('input[type=submit], input[type=image], button[type=submit], form button:not([type])');
+      if ((!vis(el) && !isSubmit) || el.hasAttribute('data-kb')) continue;
       const text = (el.innerText || el.value || el.alt || el.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim();
       const isLink = el.tagName === 'A' || el.getAttribute('role') === 'button' && !el.matches('button');
       if (isLink && !/応募|送信|確認|次へ|進む|エントリー|参加|回答|同意|submit|entry|apply|next|confirm|チャレンジ|はじめる|開始|form|enq|quiz|クイズ|アンケート/i.test(text + (el.href || ''))) continue;
@@ -179,6 +221,7 @@ page_type:
 - closed: 受付終了。
 - not_applicable: 購入・レシート・クレジットカード・マイナンバー・SNS連携が必要、または応募フォームが見つからない。
 
+value が不要な操作（click/check/uncheck）は空文字にする。
 個人情報の入力は必ず次のプレースホルダのみを value に使い、実際の値を作らないこと（連結可: "{{SEI}} {{MEI}}"）:
 ${Object.entries(PLACEHOLDERS).map(([k, v]) => `{{${k}}}: ${v}`).join('\n')}
 - select は選択肢の表示テキストをそのまま value に（都道府県なら "{{PREF}}"、生年月日なら "{{BIRTH_Y}}" 等も可）。
@@ -237,7 +280,7 @@ async function main() {
   });
   const page = await ctx.newPage();
   const log = [];
-  const done = (status, detail) => ({ status, detail, steps: log, final_url: page.url() });
+  const done = (status, detail) => ({ status, detail, steps: log, final_url: page.url(), usage: USAGE });
   try {
     await page.goto(target.url, { waitUntil: 'domcontentloaded', timeout: 30000 });
     for (let step = 1; step <= MAX_STEPS; step++) {
@@ -249,7 +292,7 @@ async function main() {
       const snap = await snapshot(p);
       if (snap.fields.some((f) => f.password)) return done('login_required', 'パスワード欄あり');
       if (snap.captcha && snap.fields.length) return done('captcha', 'CAPTCHAあり');
-      const plan = await gemini(planPrompt(snap, step), PLAN_SCHEMA);
+      const plan = await llm(planPrompt(snap, step), PLAN_SCHEMA);
       log.push({ step, url: snap.url, page_type: plan.page_type, reason: plan.reason, n_actions: plan.actions.length });
       if (plan.page_type === 'complete') return done('success', plan.reason);
       if (['login_required', 'closed', 'not_applicable'].includes(plan.page_type)) return done(plan.page_type, plan.reason);

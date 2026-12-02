@@ -5,13 +5,41 @@ from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import quote
 import requests
 from bs4 import BeautifulSoup
-from . import config, gemini
+import os
+from . import config, gemini, llm
 
 URL_RE = re.compile(r"https?://[^\s|)>\]\"'、。]+")
 
 
 def _today():
     return dt.date.today().isoformat()
+
+
+SEARCH_PROVIDER = os.environ.get("KENSHO_SEARCH", "auto")  # auto: Gemini → 失敗時 Claude
+SEARCH_CLAUDE_MODEL = os.environ.get("KENSHO_SEARCH_CLAUDE_MODEL", "claude-haiku-5-5")
+SEARCH_MAX_USES = int(os.environ.get("KENSHO_SEARCH_MAX_USES", "4"))
+SEARCH_FEE_USD = 0.01  # Claude Web検索 1回あたり
+
+
+def _search_claude(prompt):
+    import anthropic
+    try:
+        r = llm._claude().messages.create(
+            model=SEARCH_CLAUDE_MODEL,
+            max_tokens=6000,
+            output_config={"effort": "low"},
+            tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": SEARCH_MAX_USES,
+                    "user_location": {"type": "approximate", "country": "JP", "timezone": "Asia/Tokyo"}}],
+            messages=[{"role": "user", "content": prompt}],
+        )
+    except anthropic.APIStatusError as e:
+        raise RuntimeError(f"Claude API {e.status_code}: {e.message}") from e
+    except anthropic.APIConnectionError as e:
+        raise RuntimeError(f"Claude API connection: {e}") from e
+    llm.record(SEARCH_CLAUDE_MODEL, r.usage.input_tokens, r.usage.output_tokens)
+    stu = getattr(r.usage, "server_tool_use", None)
+    llm.record_searches(getattr(stu, "web_search_requests", 0) or 0)
+    return "\n".join(b.text for b in r.content if b.type == "text")
 
 
 def search_theme(theme):
@@ -24,11 +52,21 @@ def search_theme(theme):
 - 締切が今日以降であること
 
 できるだけ多く（最大15件）、主催者の公式キャンペーンページのURLを挙げてください。
-まとめサイトのURLではなく公式URLを優先してください。
+まとめサイト（koubo.jp、ken-kaku.com 等）で見つけた懸賞も、主催者名で検索し直して主催者公式のURLに置き換えて挙げてください。
+個別ページが特定できない場合は、その主催者の公式キャンペーン一覧ページのURLでも構いません。少なくとも10件を目標にしてください。
 1行1件、次の形式のみで出力:
 URL | 主催者 | 賞品 | 締切"""
     try:
-        text = gemini.generate(config.SEARCH_MODEL, prompt, search=True)
+        if SEARCH_PROVIDER == "claude":
+            text = _search_claude(prompt)
+        else:
+            try:
+                text = gemini.generate(config.SEARCH_MODEL, prompt, search=True, retries=1)
+            except RuntimeError as e:
+                if SEARCH_PROVIDER != "auto":
+                    raise
+                print(f"[search] Gemini失敗→Claudeで検索: {str(e)[:80]}")
+                text = _search_claude(prompt)
     except RuntimeError as e:
         print(f"[search] {theme}: {e}")
         return []

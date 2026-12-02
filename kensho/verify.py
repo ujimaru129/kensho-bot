@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, urljoin
 import requests
 from bs4 import BeautifulSoup
-from . import config, gemini
+from . import config, llm
 
 RENDER_JS = Path(__file__).with_name("render.js")
 
@@ -84,26 +84,40 @@ SCHEMA = {
         "official_url": {"type": "string", "description": "主催者公式のキャンペーンページURL"},
         "red_flags": {"type": "string", "description": "詐欺・不審な点。なければ空"},
         "note": {"type": "string", "description": "応募条件など補足（60字以内）"},
+        "next_link": {"type": "string", "description": "このページがトップ/一覧/告知で、検索メモの懸賞の詳細や応募ページが別にある場合、リンク一覧からその最有力URL。不要なら空"},
     },
     "required": ["is_campaign", "is_open", "organizer", "organizer_type", "title", "prizes",
                  "total_winners", "top_prize_value_yen", "deadline", "entry_method",
                  "requires_purchase", "requires_membership", "age_20_plus",
-                 "auto_entry_prohibited", "entry_url", "official_url", "red_flags"],
+                 "auto_entry_prohibited", "entry_url", "official_url", "red_flags", "next_link"],
 }
 
 
-def extract(lead):
+def extract(lead, _depth=0):
+    r = _extract_once(lead)
+    nl = (r.get("info") or {}).get("next_link", "")
+    if (_depth == 0 and r["status"] == "ok" and nl.startswith("http")
+            and canonical(nl) != canonical(r["info"]["page_url"])
+            and not (r["info"]["is_campaign"] and r["info"]["is_open"] and r["info"].get("deadline"))):
+        r2 = extract({**lead, "url": nl}, _depth=1)
+        if r2["status"] == "ok" and r2["info"]["is_campaign"]:
+            r2["via"] = lead["url"]
+            return r2
+    return r
+
+
+def _extract_once(lead):
     url = lead["url"]
     final, title, text, links = fetch(url)
     if len(text) < 100:
         return {"lead": lead, "status": "fetch_failed"}
     link_lines = "\n".join(f"- {t} -> {h}" for t, h in links
-                           if re.search(r"応募|campaign|cp|entry|form|キャンペーン|enq|present", t + h, re.I))[:4000]
+                           if re.search(r"応募|campaign|cp|entry|form|キャンペーン|enq|present|プレゼント|クイズ|quiz|当たる|抽選", t + h, re.I))[:6000]
     prompt = f"""今日は{dt.date.today().isoformat()}です。以下のWebページを読み、プレゼントキャンペーン（懸賞）の情報を抽出してください。
 ページがプレスリリースの場合は、そこで告知されているキャンペーンについて答え、応募先URLをリンク一覧から選んでください。
 推測できない項目は空文字または0にしてください。URLはページ内に実在するものだけを使ってください。
 
-検索時のメモ: {lead.get('hint', '')}
+検索時のメモ（参考。ページ本文に書かれていない情報は採用しないこと）: {lead.get('hint', '')}
 URL: {final}
 タイトル: {title}
 
@@ -113,7 +127,7 @@ URL: {final}
 --- 本文 ---
 {text[:config.PAGE_TEXT_LIMIT]}"""
     try:
-        info = gemini.generate(config.EXTRACT_MODEL, prompt, schema=SCHEMA)
+        info = llm.extract_json(prompt, SCHEMA)
     except RuntimeError as e:
         return {"lead": lead, "status": "extract_failed", "error": str(e)}
     info["page_url"] = final

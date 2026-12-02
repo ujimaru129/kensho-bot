@@ -3,3 +3,4 @@ __pycache__/
 data/raw-*.json
 .env
 secrets/
+node_modules/
