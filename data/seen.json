@@ -1369,6 +1369,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.yunker.jp/quiz_cp/"
+  },
+  "apply": {
+   "status": "success",
+   "date": "2026-12-02",
+   "detail": "「ご応募ありがとうございました。」と表示されており、応募が完了しています。",
+   "tries": 2
   }
  },
  "https://zero-carbon2050.pref.miyagi.jp/saihaitatsu-nazotoki": {
@@ -1817,6 +1823,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.jaiwate.or.jp/shin-iwate/present/"
+  },
+  "apply": {
+   "status": "success",
+   "date": "2026-12-02",
+   "detail": "「送信が完了いたしました」と表示されており、応募が完了したため。",
+   "tries": 1
   }
  },
  "https://www.city.nagaokakyo.lg.jp/0000015764.html": {

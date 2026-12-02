@@ -132,7 +132,7 @@ async function snapshot(page) {
       return { label: t.replace(/\s+/g, ' ').trim().slice(0, 80), ctx };
     };
     let n = 0; const fields = [], buttons = [];
-    const sel = 'input:not([type=hidden]), select, textarea, [role=radio], [role=checkbox]';
+    const sel = 'input:not([type=hidden]):not([type=submit]):not([type=button]):not([type=image]):not([type=reset]), select, textarea, [role=radio], [role=checkbox]';
     for (const el of document.querySelectorAll(sel)) {
       if (!vis(el)) continue;
       const id = 'f' + (n++); el.setAttribute('data-kb', id);
@@ -148,7 +148,7 @@ async function snapshot(page) {
     }
     const bsel = 'button, input[type=submit], input[type=button], input[type=image], a, [role=button]';
     for (const el of document.querySelectorAll(bsel)) {
-      if (!vis(el)) continue;
+      if (!vis(el) || el.hasAttribute('data-kb')) continue;
       const text = (el.innerText || el.value || el.alt || el.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim();
       const isLink = el.tagName === 'A' || el.getAttribute('role') === 'button' && !el.matches('button');
       if (isLink && !/応募|送信|確認|次へ|進む|エントリー|参加|回答|同意|submit|entry|apply|next|confirm|チャレンジ|はじめる|開始|form|enq|quiz|クイズ|アンケート/i.test(text + (el.href || ''))) continue;
@@ -215,13 +215,13 @@ async function act(page, a) {
       break;
     }
     case 'check': case 'uncheck': {
-      const role = await loc.getAttribute('role');
+      const role = await loc.getAttribute('role', { timeout: 5000 });
       if (role) { const c = (await loc.getAttribute('aria-checked')) === 'true'; if (c !== (a.op === 'check')) await loc.click(); }
       else await (a.op === 'check' ? loc.check({ force: true, timeout: 5000 }) : loc.uncheck({ force: true, timeout: 5000 }));
       break;
     }
     case 'click': {
-      const t = await loc.getAttribute('type');
+      const t = await loc.getAttribute('type', { timeout: 5000 });
       if (t === 'radio' || t === 'checkbox') await loc.check({ force: true, timeout: 5000 });
       else await loc.click({ timeout: 5000 }).catch(() => loc.click({ force: true, timeout: 5000 }));
       break;
