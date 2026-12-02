@@ -16,6 +16,7 @@ CLAUDE_EFFORT = os.environ.get("KENSHO_CLAUDE_EFFORT", "low")
 PRICES = {
     "claude-haiku-5-5": (0.10, 0.50),
     "claude-sonnet-5-5": (2.00, 10.00),
+    "claude-opus-5-5": (4.00, 20.00),
     "gemini-3.5-flash": (1.50, 9.00),
 }
 

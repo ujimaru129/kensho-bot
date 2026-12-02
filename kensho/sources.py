@@ -24,14 +24,22 @@ SEARCH_FEE_USD = 0.01  # Claude Web検索 1回あたり
 def _search_claude(prompt):
     import anthropic
     try:
-        r = llm._claude().messages.create(
+        haiku = "haiku" in SEARCH_CLAUDE_MODEL
+        params = dict(
             model=SEARCH_CLAUDE_MODEL,
-            max_tokens=6000,
+            max_tokens=16000,
             output_config={"effort": "low"},
-            tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": SEARCH_MAX_USES,
+            # Haiku は基本版、Sonnet/Opus は動的フィルタ付きの新版
+            tools=[{"type": "web_search_20250305" if haiku else "web_search_20260209",
+                    "name": "web_search", "max_uses": SEARCH_MAX_USES,
                     "user_location": {"type": "approximate", "country": "JP", "timezone": "Asia/Tokyo"}}],
             messages=[{"role": "user", "content": prompt}],
         )
+        if haiku:
+            r = llm._claude().messages.create(**params)
+        else:  # 拒否時に自動で別モデルへ切り替える
+            r = llm._claude().beta.messages.create(
+                **params, betas=["server-side-fallback-2026-07-01"], fallbacks="default")
     except anthropic.APIStatusError as e:
         raise RuntimeError(f"Claude API {e.status_code}: {e.message}") from e
     except anthropic.APIConnectionError as e:
