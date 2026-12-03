@@ -26,6 +26,7 @@ def main():
 
     leads = []
     if not args.no_search:
+        sources.EXCLUDE_HINT = C.applied_summary(seen, today)
         leads += sources.web_search()
     if not args.no_prtimes:
         leads += sources.prtimes()
@@ -36,6 +37,11 @@ def main():
             skipped += 1
             continue
         uniq.setdefault(verify.canonical(l["url"]), l)
+    # 応募済み・処理済み（CAPTCHA/ログイン必須/対象外など）の懸賞は再抽出しない
+    done_urls = C.processed_urls(seen)
+    before = len(uniq)
+    uniq = {k: l for k, l in uniq.items() if k not in done_urls}
+    already = before - len(uniq)
     # 最近確認済みのリードは再抽出しない
     checked = json.loads(config.CHECKED_PATH.read_text()) if config.CHECKED_PATH.exists() else {}
     fresh = {}
@@ -50,7 +56,7 @@ def main():
     leads = list(uniq.values())
     if args.limit:
         leads = leads[: args.limit]
-    print(f"[run] 検証対象 {len(leads)}件（まとめサイト等スキップ {skipped}件、確認済みスキップ {recent}件）")
+    print(f"[run] 検証対象 {len(leads)}件（まとめサイト等スキップ {skipped}件、応募・処理済みスキップ {already}件、確認済みスキップ {recent}件）")
 
     with ThreadPoolExecutor(max_workers=config.MAX_WORKERS) as ex:
         results = list(ex.map(verify.extract, leads))
@@ -67,12 +73,21 @@ def main():
     for it in valid:
         it["is_new"] = it["key"] not in seen
         prev = seen.get(it["key"], {})
-        seen[it["key"]] = {"first_seen": prev.get("first_seen", today.isoformat()),
-                           "last_seen": today.isoformat(), "bucket": it["bucket"],
-                           "info": it["info"]}
+        rec = dict(prev)  # apply（応募記録）などの既存フィールドを必ず保持する
+        rec.update({"first_seen": prev.get("first_seen", today.isoformat()),
+                    "last_seen": today.isoformat(), "bucket": it["bucket"], "info": it["info"]})
+        lu = set(prev.get("lead_urls", [])) | {verify.canonical(it["lead"]["url"])}
+        rec["lead_urls"] = sorted(lu)
+        seen[it["key"]] = rec
 
-    stats = {"leads": len(leads) + skipped + recent, "ok": len(ok), "valid": len(valid),
+    stats = {"leads": len(leads) + skipped + recent + already, "ok": len(ok), "valid": len(valid),
              "new": sum(it["is_new"] for it in valid)}
+    with (config.DATA_DIR / "daily_stats.jsonl").open("a") as f:
+        f.write(json.dumps({"date": today.isoformat(), **stats, "skipped_done": already,
+                            "skipped_recent": recent,
+                            "buckets": {b: sum(1 for it in valid if it["bucket"] == b and it["is_new"])
+                                        for b in (C.AUTO, C.WEB_MANUAL, C.MEMBER, C.SNS)}},
+                           ensure_ascii=False) + "\n")
     md = report.build(items, stats, today)
     md += "\n\n## API使用量（収集・判定）\n" + "\n".join(
         f"- {m}: {u['calls']}回 / 入力{u['in']:,} / 出力{u['out']:,} tokens" for m, u in llm.USAGE.items())

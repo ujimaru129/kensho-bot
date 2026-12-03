@@ -50,6 +50,9 @@ def _search_claude(prompt):
     return "\n".join(b.text for b in r.content if b.type == "text")
 
 
+EXCLUDE_HINT = ""  # 応募済みの懸賞（run.py が設定）
+
+
 def search_theme(theme):
     prompt = f"""今日は{_today()}です。Google検索を使って、「{theme}」のうち、現在応募受付中のものを探してください。
 
@@ -62,6 +65,7 @@ def search_theme(theme):
 できるだけ多く（最大15件）、主催者の公式キャンペーンページのURLを挙げてください。
 まとめサイト（koubo.jp、ken-kaku.com 等）で見つけた懸賞も、主催者名で検索し直して主催者公式のURLに置き換えて挙げてください。
 個別ページが特定できない場合は、その主催者の公式キャンペーン一覧ページのURLでも構いません。少なくとも10件を目標にしてください。
+{("次の懸賞は応募済みなので挙げないこと:" + chr(10) + EXCLUDE_HINT + chr(10)) if EXCLUDE_HINT else ""}
 1行1件、次の形式のみで出力:
 URL | 主催者 | 賞品 | 締切"""
     try:

@@ -10,6 +10,15 @@
    - 自動応募の結果（応募完了件数、手動対応が必要なもの＝CAPTCHA・ログイン必須の一覧）
 3. 失敗した場合はログ末尾を添えて原因を報告する。勝手に検索テーマや判定ルールを変えない。
 
+## 週次レポート
+- `python3 weekly_report.py` で直近7日分を `reports/weekly-YYYY-MM-DD.md` に出す（新着の推移・応募成功率・API費用）
+- 新着が毎日5件以下に落ち着いていれば、検索を週3回にする提案をする（変更はユーザーの了承後）
+
+## 重複防止
+- 応募済み・処理済み（apply.status が success/unverified/captcha/login_required/closed/not_applicable）の懸賞は、
+  リードURLが一致すれば再抽出しない。応募済み（受付中）の一覧は検索プロンプトにも渡して除外させる
+- run.py は seen.json を更新するとき apply 記録を必ず保持する（消すと二重応募の原因になる）
+
 ## 予算（ユーザー指定：月6,000円 ≒ $40 まで）
 - `data/usage.jsonl` に日ごとの API 費用を記録。日報に本日累計・今月累計を表示
 - 1日 $1.3 / 月 $40 を超えそうなら自動応募を途中で止める（`KENSHO_DAILY_BUDGET_USD` / `KENSHO_MONTHLY_BUDGET_USD`）

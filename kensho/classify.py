@@ -85,3 +85,38 @@ def dedupe(items):
         it["key"] = canonical(info.get("official_url") or info.get("entry_url") or info["page_url"])
         out.append(it)
     return out
+
+
+# 応募済み・処理済みとみなす apply ステータス（再抽出・再検索しない）
+PROCESSED = {"success", "unverified", "captcha", "login_required", "closed", "not_applicable"}
+
+
+def processed_urls(seen):
+    """処理済み懸賞に結びつく正規化URLの集合。"""
+    out = set()
+    for key, rec in seen.items():
+        if (rec.get("apply") or {}).get("status") not in PROCESSED:
+            continue
+        out.add(key)
+        out.update(rec.get("lead_urls", []))
+        info = rec.get("info", {})
+        for k in ("entry_url", "official_url", "page_url"):
+            u = info.get(k)
+            if u and u.startswith("http"):
+                out.add(canonical(u))
+    return out
+
+
+def applied_summary(seen, today=None, limit=40):
+    """検索プロンプトに渡す「応募済み（受付中）」の主催者・タイトル一覧。"""
+    today = today or dt.date.today()
+    rows = []
+    for rec in seen.values():
+        if (rec.get("apply") or {}).get("status") not in ("success", "unverified"):
+            continue
+        info = rec.get("info", {})
+        d = parse_date(info.get("deadline"))
+        if d and d < today:
+            continue
+        rows.append(f"- {info.get('organizer', '')}：{(info.get('title') or info.get('prizes') or '')[:40]}")
+    return "\n".join(rows[:limit])

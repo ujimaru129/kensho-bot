@@ -1925,9 +1925,9 @@
    "page_url": "https://www.city.nagaokakyo.lg.jp/0000015764.html"
   },
   "apply": {
-   "status": "success",
+   "status": "unverified",
    "date": "2026-12-03",
-   "detail": "ページタイトルと本文に「完了」「ありがとうございました」とあり、応募完了ページと判断できるため。操作は不要。",
+   "detail": "送信前から完了表示（応募済みか確認が必要）",
    "tries": 1
   }
  },

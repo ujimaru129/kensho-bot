@@ -11,7 +11,8 @@ python3 apply.py >> /tmp/kensho-run.log 2>&1 || echo "[apply] 失敗（ログ参
 grep '^\[apply\]' /tmp/kensho-run.log || true
 touch data/entries.jsonl
 touch data/usage.jsonl
-git add data/seen.json data/entries.jsonl data/checked_leads.json data/usage.jsonl reports/
+touch data/daily_stats.jsonl
+git add data/seen.json data/entries.jsonl data/checked_leads.json data/usage.jsonl data/daily_stats.jsonl reports/
 if ! git diff --cached --quiet; then
   git commit -q -m "日報 $(date +%F)"
   for i in 1 2 3 4; do git push -q origin main && break || sleep $((2**i)); done
