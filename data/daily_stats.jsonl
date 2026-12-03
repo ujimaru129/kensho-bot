@@ -1,2 +1,3 @@
 {"date": "2026-12-02", "leads": 189, "ok": 175, "valid": 99, "new": 99, "note": "初回（Gemini）"}
 {"date": "2026-12-03", "leads": 131, "ok": 47, "valid": 28, "new": 28, "note": "Claude Haiku検索"}
+{"date": "2026-12-03", "leads": 85, "ok": 72, "valid": 43, "new": 41, "skipped_done": 1, "skipped_recent": 10, "buckets": {"自動応募候補": 35, "Web・手動応募": 2, "会員登録が必要": 2, "企業公式SNS・手動": 2}}
