@@ -1925,9 +1925,9 @@
    "page_url": "https://www.city.nagaokakyo.lg.jp/0000015764.html"
   },
   "apply": {
-   "status": "unverified",
+   "status": "success",
    "date": "2026-12-03",
-   "detail": "送信前から完了表示（応募済みか確認が必要）",
+   "detail": "応募完了（長岡京市から受付メール到着を確認）",
    "tries": 1
   }
  },
