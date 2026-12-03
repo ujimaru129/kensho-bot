@@ -112,7 +112,8 @@ def main():
         info = rec["info"]
         row = {"date": today.isoformat(), "key": key, "organizer": info.get("organizer"),
                "prizes": info.get("prizes"), "deadline": info.get("deadline"),
-               "status": r.get("status"), "detail": r.get("detail", "")[:120]}
+               "status": r.get("status"), "detail": r.get("detail", "")[:200],
+               "steps": [{k: s.get(k) for k in ("step", "page_type", "reason", "n_actions", "warn") if s.get(k)} for s in r.get("steps", [])]}
         row_usage = r.get("usage")
         results.append({**row, "usage": row_usage})
         print(f"[apply] {row['status']:15} {row['organizer']}｜{row['prizes'][:30]}｜{row['detail'][:60]}")

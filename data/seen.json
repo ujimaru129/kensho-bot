@@ -593,6 +593,12 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://www.tokyo-np.co.jp/koudoku/2026huyu"
+  },
+  "apply": {
+   "status": "not_applicable",
+   "date": "2026-12-03",
+   "detail": "新聞購読の「ためしよみ」申込フォームで、懸賞の応募フォームではないため",
+   "tries": 1
   }
  },
  "https://ap.morinaga.co.jp/instantwin/kuji/116": {
@@ -1013,6 +1019,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://info.one-publishing.co.jp/form/pub/onepub_getnavi/getnavi_2701v"
+  },
+  "apply": {
+   "status": "not_applicable",
+   "date": "2026-12-03",
+   "detail": "入力項目・ボタンが無く応募フォームが見つからない。本文の「ありがとうございました」は定型文で完了ではない",
+   "tries": 1
   }
  },
  "https://cc-moola.com/lp/campaign": {
@@ -1277,6 +1289,12 @@
    "sns_platform": "",
    "start_date": "2026-11-01",
    "page_url": "https://www.baj.or.jp/public_relations/battery-quiz/"
+  },
+  "apply": {
+   "status": "success",
+   "date": "2026-12-03",
+   "detail": "「送信完了」「ご応募ありがとうございました。」と表示されており応募完了と判断",
+   "tries": 1
   }
  },
  "https://www.zenkeijikyo.or.jp/campaign/2026": {
@@ -1541,6 +1559,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.kewpie.co.jp/cp/202611-quiz/"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-03",
+   "detail": "次に押すボタンが見つからない",
+   "tries": 1
   }
  },
  "https://www.asahibeer.co.jp/campaign": {
@@ -1715,6 +1739,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.yutaka-trusty.co.jp/"
+  },
+  "apply": {
+   "status": "success",
+   "date": "2026-12-03",
+   "detail": "お問い合わせ完了ページで送信完了の旨が表示されている",
+   "tries": 1
   }
  },
  "https://grt-pon.jp/login": {
@@ -1804,7 +1834,7 @@
    "status": "error",
    "date": "2026-12-03",
    "detail": "次に押すボタンが見つからない",
-   "tries": 1
+   "tries": 2
   }
  },
  "https://web-odai.info/information/information-13555.html": {
@@ -2069,6 +2099,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://apron-web.jp/present/"
+  },
+  "apply": {
+   "status": "success",
+   "date": "2026-12-03",
+   "detail": "「ご応募ありがとうございます。登録を完了しました。」と表示され、応募完了と判断",
+   "tries": 1
   }
  },
  "https://kidswellbeing.jp/enquete": {
@@ -2439,6 +2475,12 @@
    "sns_platform": "",
    "start_date": "2026-11-05",
    "page_url": "https://www.ehonnavi.net/pages/kanshasai_2026/"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-03",
+   "detail": "次に押すボタンが見つからない",
+   "tries": 1
   }
  },
  "https://ttv.jeki.co.jp/campaign/atcosmetv-xmas2026": {
@@ -2888,6 +2930,12 @@
    "note": "応募はメールアドレスとアンケート入力が必要。賞品は日本国内の届け先のみ。当選通知は2027年1月下旬予定",
    "next_link": "",
    "page_url": "https://www.nichireifoods.co.jp/campaign/form/monthly/"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-03",
+   "detail": "ページ本文が「upstream request failed」のみで、フォームやボタンが存在しない",
+   "tries": 1
   }
  },
  "https://www.stylekoriyama.com/2026/12/01/18127428874933057": {
@@ -3161,6 +3209,12 @@
    "note": "対象は居住国ごとの規則あり（米国は18歳以上、カナダはケベック州除外等）。1暦年1人1回まで。メールのリンクからアンケートに回答すると自動エントリー。",
    "next_link": "",
    "page_url": "https://asana.com/ja/research/terms/admin-survey-sweeps"
+  },
+  "apply": {
+   "status": "captcha",
+   "date": "2026-12-03",
+   "detail": "CAPTCHAあり",
+   "tries": 1
   }
  },
  "https://www.janis.jp/nenmatsu-2026": {
@@ -3219,6 +3273,12 @@
    "note": "雑誌公正競争規定により、当選者は同号の他の懸賞に入選できない場合あり。抽選でメール発表。",
    "next_link": "",
    "page_url": "https://getnavi.jp/entertainment/1120961/"
+  },
+  "apply": {
+   "status": "not_applicable",
+   "date": "2026-12-03",
+   "detail": "入力項目・ボタンが存在せず応募フォームが見つからない。期間内だが操作可能な要素なし",
+   "tries": 1
   }
  },
  "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p13.html": {
@@ -3555,7 +3615,7 @@
    "status": "error",
    "date": "2026-12-03",
    "detail": "次に押すボタンが見つからない",
-   "tries": 1
+   "tries": 2
   }
  },
  "https://sakai-news.jp/saka-ambasader-20240925-pr/20261106_a054_padopure": {

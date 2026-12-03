@@ -304,6 +304,7 @@ async function main() {
       if (snap.fields.length && snap.fields.some((f) => /ログイン|login|パスワード|password/i.test(f.label + f.name + f.placeholder))
           && snap.fields.length <= 4)
         return done('login_required', 'ログインフォーム（事前チェック）');
+      if (process.env.KENSHO_SNAPSHOT_ONLY) { console.error(JSON.stringify({ ...snap, text: snap.text.slice(0, 1500) }, null, 1)); return done('debug', 'snapshot only'); }
       const ids = new Set([...snap.fields.map((f) => f.id), ...snap.buttons.map((b) => b.id)]);
       let plan = await llm(planPrompt(snap, step), PLAN_SCHEMA);
       const bad = (pl) => (pl.next_click_id && !ids.has(pl.next_click_id)) || pl.actions.some((a) => !ids.has(a.id));
@@ -321,7 +322,7 @@ async function main() {
       for (const a of plan.actions) {
         try { await act(p, a); } catch (e) { log.push({ step, warn: `${a.op} ${a.id}: ${e.message.slice(0, 80)}` }); }
       }
-      if (!plan.next_click_id) return done('error', '次に押すボタンが見つからない');
+      if (!plan.next_click_id) return done('error', `次に押すボタンが見つからない（${plan.page_type}: ${(plan.reason || '').slice(0, 120)}）`);
       const btn = snap.buttons.find((b) => b.id === plan.next_click_id);
       const submitting = plan.page_type === 'form' || plan.page_type === 'confirm' || plan.page_type === 'error'
         || plan.actions.some((a) => a.op !== 'click')
