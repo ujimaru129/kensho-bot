@@ -43,7 +43,8 @@ BLOCKED_DOMAINS = {
 # 懸賞まとめサイト：リードとしては使うが本文取得はしない（公式URLを探し直す）
 AGGREGATOR_DOMAINS = {
     "ken-kaku.com", "kenshou.club", "camnavi.net", "hatenablog.jp", "vdpro.jp",
-    "knshow.com", "kensyou.net", "chance-it.jp",
+    "knshow.com", "kensyou.net", "chance-it.jp", "appare.com", "kensho-news.com",
+    "kenshou-seikatsu.com", "present-campaign.net", "kenshoku.net", "kensyo.jp",
 }
 
 MAX_WORKERS = 8
@@ -52,3 +53,10 @@ PAGE_TEXT_LIMIT = 14000
 # 一度確認したリード URL は、この日数のあいだ再抽出しない（費用削減）
 RECHECK_DAYS = int(os.environ.get("KENSHO_RECHECK_DAYS", "7"))
 CHECKED_PATH = DATA_DIR / "checked_leads.json"
+
+# ---- 予算（USD）。月6,000円 ≒ $40 を上限とする ----
+MONTHLY_BUDGET_USD = float(os.environ.get("KENSHO_MONTHLY_BUDGET_USD", "40"))
+DAILY_BUDGET_USD = float(os.environ.get("KENSHO_DAILY_BUDGET_USD", "1.3"))
+USAGE_LOG = DATA_DIR / "usage.jsonl"
+# 検索テーマは2日で一巡（偶数日/奇数日で半分ずつ）
+THEME_ROTATION_DAYS = int(os.environ.get("KENSHO_THEME_ROTATION_DAYS", "2"))

@@ -65,7 +65,7 @@ SCHEMA = {
         "is_campaign": {"type": "boolean", "description": "プレゼント/懸賞の応募ページまたは告知か"},
         "is_open": {"type": "boolean", "description": "今日時点で応募受付中か"},
         "organizer": {"type": "string"},
-        "organizer_type": {"type": "string", "enum": ["企業", "自治体・団体", "メディア", "個人", "不明"]},
+        "organizer_type": {"type": "string", "enum": ["企業", "自治体・団体", "メディア", "懸賞まとめサイト", "個人", "不明"], "description": "ページの運営者。他社の懸賞を紹介・一覧化しているだけのサイトは懸賞まとめサイト"},
         "title": {"type": "string"},
         "prizes": {"type": "string", "description": "賞品と当選数の要約（60字以内）"},
         "total_winners": {"type": "integer", "description": "総当選数。不明は0"},

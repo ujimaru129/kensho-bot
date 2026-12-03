@@ -102,3 +102,28 @@ def extract_json(prompt, schema):
         return json.loads(text)
     except json.JSONDecodeError as e:
         raise RuntimeError(f"bad JSON ({r.stop_reason})") from e
+
+
+# ---- 予算台帳（data/usage.jsonl に1行1記録） ----
+def log_usage(phase, usd, today=None):
+    import datetime as dt
+    today = today or dt.date.today()
+    with config.USAGE_LOG.open("a") as f:
+        f.write(json.dumps({"date": today.isoformat(), "phase": phase, "usd": round(usd, 4)}) + "\n")
+
+
+def spent(today=None):
+    """(本日の合計USD, 今月の合計USD)"""
+    import datetime as dt
+    today = today or dt.date.today()
+    d = m = 0.0
+    if config.USAGE_LOG.exists():
+        for line in config.USAGE_LOG.read_text().splitlines():
+            if not line.strip():
+                continue
+            r = json.loads(line)
+            if r["date"][:7] == today.isoformat()[:7]:
+                m += r["usd"]
+                if r["date"] == today.isoformat():
+                    d += r["usd"]
+    return d, m

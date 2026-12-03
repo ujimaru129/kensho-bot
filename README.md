@@ -14,7 +14,9 @@
 
 ## LLM の使い分け
 - 検索: Gemini（Google 検索グラウンディング）→ 失敗時は Claude Haiku 5.5 の Web 検索（`KENSHO_SEARCH=auto|gemini|claude`）
-- 抽出・判定・自動応募: Claude Haiku 5.5（`KENSHO_LLM=claude|gemini`）
+- 抽出・判定: Claude Haiku 5.5（`KENSHO_LLM=claude|gemini`）
+- 自動応募: Claude Sonnet 5.5（`KENSHO_APPLY_CLAUDE_MODEL`、拒否時は server-side fallback）
+- 予算: 1日 $1.3 / 月 $40 で自動停止（`data/usage.jsonl` に記録）
 - Claude の API キーは `ANTHROPIC_API_KEY` または `GEO_ANTHROPIC_API_KEY` から読む
 - 7日以内に確認済みのリード URL は再抽出しない（`data/checked_leads.json`）
 - 日報末尾に API 使用量と概算費用を表示

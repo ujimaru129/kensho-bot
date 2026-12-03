@@ -78,6 +78,10 @@ def main():
         f"- {m}: {u['calls']}回 / 入力{u['in']:,} / 出力{u['out']:,} tokens" for m, u in llm.USAGE.items())
     md += f"\n- Web検索 {llm.SEARCHES['count']}回（$0.01/回）"
     md += f"\n- 概算合計: ${llm.cost_usd():.3f}"
+    llm.log_usage("collect", llm.cost_usd(), today)
+    d_sp, m_sp = llm.spent(today)
+    md += (f"\n- 本日累計 ${d_sp:.2f} / 上限 ${config.DAILY_BUDGET_USD:.2f}、"
+           f"今月累計 ${m_sp:.2f} / 上限 ${config.MONTHLY_BUDGET_USD:.0f}（≒{m_sp*150:,.0f}円）")
     config.REPORT_DIR.mkdir(exist_ok=True)
     config.DATA_DIR.mkdir(exist_ok=True)
     (config.REPORT_DIR / f"{today.isoformat()}.md").write_text(md)

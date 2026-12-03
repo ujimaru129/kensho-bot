@@ -9,14 +9,15 @@ import os
 import subprocess
 import datetime as dt
 from pathlib import Path
-from kensho import config, classify as C
+from kensho import config, classify as C, llm
 
 APPLY_JS = Path(__file__).parent / "kensho" / "apply.js"
 ENTRIES = config.DATA_DIR / "entries.jsonl"
 REQUIRED_ENV = ["KENSHO_SEI", "KENSHO_MEI", "KENSHO_SEI_KANA", "KENSHO_MEI_KANA", "KENSHO_EMAIL",
                 "KENSHO_TEL", "KENSHO_ZIP", "KENSHO_PREF", "KENSHO_CITY", "KENSHO_ADDR1"]
 # 再挑戦しない結果
-FINAL = {"success", "captcha", "login_required", "closed", "not_applicable"}
+FINAL = {"success", "captcha", "login_required", "closed", "not_applicable", "unverified"}
+EST_PER_TARGET_USD = 0.05  # 1件あたりの見込み（Sonnet、実測 約$0.02〜0.035）。予算判定に使う
 MAX_TRIES = 2
 
 
@@ -34,8 +35,12 @@ def targets(seen, today, only_key=None):
         if dl and dl < today:
             continue
         out.append((key, rec))
-    # 締切が近い順 → スコア順
-    out.sort(key=lambda kr: (kr[1]["info"].get("deadline") or "9999"))
+    # 7日以内に締切のものを優先し、その中はスコアの高い順
+    def key(kr):
+        dl = C.parse_date(kr[1]["info"].get("deadline"))
+        soon = 0 if dl and (dl - today).days <= 7 else 1
+        return (soon, -C.score(kr[1]["info"]))
+    out.sort(key=key)
     return out
 
 
@@ -76,8 +81,22 @@ def main():
     todo = targets(seen, today, args.key)[: args.max]
     print(f"[apply] 対象 {len(todo)}件{'（dry-run）' if args.dry_run else ''}")
     results = []
+    from kensho import llm
+    day0, month0 = llm.spent(today)
+    apply_cost = 0.0
+    stopped = ""
     for key, rec in todo:
+        if not args.dry_run:
+            if day0 + apply_cost + EST_PER_TARGET_USD > config.DAILY_BUDGET_USD:
+                stopped = f"本日の予算上限（${config.DAILY_BUDGET_USD:.2f}）に達したため残りは明日以降"
+                break
+            if month0 + apply_cost + EST_PER_TARGET_USD > config.MONTHLY_BUDGET_USD:
+                stopped = f"今月の予算上限（${config.MONTHLY_BUDGET_USD:.0f}）に達したため停止"
+                break
         r = run_one(rec, args.dry_run)
+        u = r.get("usage") or {}
+        if u.get("model"):
+            apply_cost += llm.cost_usd({u["model"]: u})
         info = rec["info"]
         row = {"date": today.isoformat(), "key": key, "organizer": info.get("organizer"),
                "prizes": info.get("prizes"), "deadline": info.get("deadline"),
@@ -94,20 +113,27 @@ def main():
         with ENTRIES.open("a") as f:
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
         config.SEEN_PATH.write_text(json.dumps(seen, ensure_ascii=False, indent=1))
-    if not args.dry_run:
-        append_report(today, results)
+    if stopped:
+        print(f"[apply] {stopped}")
+    if args.dry_run:
+        print(f"[apply] dry-run 費用 ${apply_cost:.3f}")
+    else:
+        llm.log_usage("apply", apply_cost, today)
+        append_report(today, results, stopped)
 
 
-LABEL = {"success": "✅ 応募完了", "captcha": "🧩 CAPTCHAあり", "login_required": "🔑 ログイン・会員登録が必要",
+LABEL = {"unverified": "❓ 送信前から完了表示（応募済みか確認してください）", "success": "✅ 応募完了", "captcha": "🧩 CAPTCHAあり", "login_required": "🔑 ログイン・会員登録が必要",
          "closed": "受付終了", "not_applicable": "対象外", "error": "⚠️ エラー（明日再試行）"}
 
 
-def append_report(today, results):
+def append_report(today, results, stopped=""):
     path = config.REPORT_DIR / f"{today.isoformat()}.md"
     lines = ["", f"## 自動応募の結果（{len(results)}件）"]
     if not results:
         lines.append("本日の応募対象はありませんでした。")
-    for st in ("success", "captcha", "login_required", "error", "not_applicable", "closed"):
+    if stopped:
+        lines.append(f"※ {stopped}")
+    for st in ("success", "unverified", "captcha", "login_required", "error", "not_applicable", "closed"):
         rows = [r for r in results if r["status"] == st]
         if not rows:
             continue
@@ -117,7 +143,6 @@ def append_report(today, results):
         for r in rows:
             d = f"｜{r['detail']}" if st in ("error", "not_applicable") else ""
             lines.append(f"- {r['organizer']}｜{r['prizes']}｜〆{r['deadline'] or '不明'}{d}\n  {r['key']}")
-    from kensho import llm
     usage = {}
     for r in results:
         u = r.get("usage") or {}
@@ -130,6 +155,8 @@ def append_report(today, results):
         lines.append("API使用量（自動応募）: " + " / ".join(
             f"{m} {u['calls']}回 入力{u['in']:,} 出力{u['out']:,}" for m, u in usage.items())
             + f" ≒ ${llm.cost_usd(usage):.3f}")
+        d_sp, m_sp = llm.spent(today)
+        lines.append(f"本日累計 ${d_sp:.2f} / 上限 ${config.DAILY_BUDGET_USD:.2f}、今月累計 ${m_sp:.2f} / 上限 ${config.MONTHLY_BUDGET_USD:.0f}（≒{m_sp*150:,.0f}円）")
     with path.open("a") as f:
         f.write("\n".join(lines) + "\n")
 

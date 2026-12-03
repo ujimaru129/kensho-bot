@@ -84,7 +84,7 @@
   },
   "apply": {
    "status": "captcha",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
   }
@@ -146,7 +146,7 @@
   },
   "apply": {
    "status": "captcha",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
   }
@@ -180,7 +180,7 @@
   },
   "apply": {
    "status": "error",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "次に押すボタンが見つからない",
    "tries": 1
   }
@@ -242,7 +242,7 @@
   },
   "apply": {
    "status": "error",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "次に押すボタンが見つからない",
    "tries": 1
   }
@@ -304,7 +304,7 @@
   },
   "apply": {
    "status": "not_applicable",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "アクセスが拒否されたページで、応募フォームもキャンペーン内容も確認できないため操作できません。",
    "tries": 1
   }
@@ -450,7 +450,7 @@
   },
   "apply": {
    "status": "login_required",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "パスワード欄あり",
    "tries": 1
   }
@@ -1156,7 +1156,7 @@
   },
   "apply": {
    "status": "captcha",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
   }
@@ -1218,7 +1218,7 @@
   },
   "apply": {
    "status": "not_applicable",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "投票ページで入力項目・ボタンが取得できず応募フォームが見当たらない。投票方法も確認できないため操作しない。",
    "tries": 1
   }
@@ -1510,7 +1510,7 @@
   },
   "apply": {
    "status": "not_applicable",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "メール送信完了の画面で、入力メール宛に届く確認URLのクリックが必要です。このページ上で続けて操作できる応募フォームがないため、メール認証後に再度ページを確認してください。",
    "tries": 1
   }
@@ -1628,7 +1628,7 @@
   },
   "apply": {
    "status": "captcha",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
   }
@@ -1802,7 +1802,7 @@
   },
   "apply": {
    "status": "error",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "次に押すボタンが見つからない",
    "tries": 1
   }
@@ -1926,7 +1926,7 @@
   },
   "apply": {
    "status": "success",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "ページタイトルと本文に「完了」「ありがとうございました」とあり、応募完了ページと判断できるため。操作は不要。",
    "tries": 1
   }
@@ -2128,7 +2128,7 @@
   },
   "apply": {
    "status": "captcha",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
   }
@@ -2920,7 +2920,7 @@
   },
   "apply": {
    "status": "captcha",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
   }
@@ -3013,7 +3013,7 @@
   },
   "apply": {
    "status": "not_applicable",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "アクセスが制限されており、応募フォームや操作対象の要素が確認できないため。",
    "tries": 1
   }
@@ -3251,7 +3251,7 @@
   },
   "apply": {
    "status": "login_required",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "パスワード欄あり",
    "tries": 1
   }
@@ -3373,7 +3373,7 @@
   },
   "apply": {
    "status": "captcha",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
   }
@@ -3553,7 +3553,7 @@
   },
   "apply": {
    "status": "error",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "次に押すボタンが見つからない",
    "tries": 1
   }
@@ -3588,7 +3588,7 @@
   },
   "apply": {
    "status": "not_applicable",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "表示中のページは「ぱどプレ11月 応募フォーム」の回答完了画面で、対象キャンペーン「さかにゅー」の応募フォームではないため操作しません。",
    "tries": 1
   }
@@ -3623,7 +3623,7 @@
   },
   "apply": {
    "status": "error",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "detail": "locator.getAttribute: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-kb=\"今すぐ一括見積もりへ\"]').first()\u001b[",
    "tries": 1
   }

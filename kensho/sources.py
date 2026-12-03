@@ -89,9 +89,19 @@ URL | 主催者 | 賞品 | 締切"""
     return leads
 
 
+def todays_themes(today=None):
+    """テーマを THEME_ROTATION_DAYS 日で一巡させる（費用削減）。"""
+    today = today or dt.date.today()
+    n = max(1, config.THEME_ROTATION_DAYS)
+    k = today.toordinal() % n
+    return [t for i, t in enumerate(config.SEARCH_THEMES) if i % n == k]
+
+
 def web_search():
+    themes = todays_themes()
+    print(f"[search] 本日のテーマ {len(themes)}/{len(config.SEARCH_THEMES)}")
     with ThreadPoolExecutor(max_workers=5) as ex:
-        results = ex.map(search_theme, config.SEARCH_THEMES)
+        results = ex.map(search_theme, themes)
     return [lead for r in results for lead in r]
 
 

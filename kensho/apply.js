@@ -71,7 +71,7 @@ function subst(v) {
 
 // ---------- LLM（Claude 既定 / Gemini） ----------
 const PROVIDER = process.env.KENSHO_LLM || 'claude';
-const CLAUDE_MODEL = process.env.KENSHO_APPLY_CLAUDE_MODEL || 'claude-haiku-5-5';
+const CLAUDE_MODEL = process.env.KENSHO_APPLY_CLAUDE_MODEL || 'claude-sonnet-5-5';
 const USAGE = { model: PROVIDER === 'claude' ? CLAUDE_MODEL : MODEL, in: 0, out: 0, calls: 0 };
 
 function strictSchema(node) {
@@ -94,12 +94,16 @@ async function claude(prompt, schema) {
   _client ??= new Anthropic({
     apiKey: process.env.ANTHROPIC_API_KEY || process.env.GEO_ANTHROPIC_API_KEY, maxRetries: 4,
   });
-  const r = await _client.messages.create({
+  const params = {
     model: CLAUDE_MODEL,
     max_tokens: 8000,
     output_config: { effort: process.env.KENSHO_APPLY_EFFORT || 'medium', format: { type: 'json_schema', schema: strictSchema(schema) } },
     messages: [{ role: 'user', content: prompt }],
-  });
+  };
+  // Haiku 以外は拒否時に自動で別モデルへ切り替える（server-side fallback）
+  const r = CLAUDE_MODEL.includes('haiku')
+    ? await _client.messages.create(params)
+    : await _client.beta.messages.create({ ...params, betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' });
   USAGE.calls++; USAGE.in += r.usage.input_tokens; USAGE.out += r.usage.output_tokens;
   if (r.stop_reason === 'refusal') throw new Error('refused');
   const text = r.content.find((b) => b.type === 'text')?.text || '';
@@ -280,6 +284,7 @@ async function main() {
   });
   const page = await ctx.newPage();
   const log = [];
+  let submitted = false;
   const done = (status, detail) => ({ status, detail, steps: log, final_url: page.url(), usage: USAGE });
   try {
     await page.goto(target.url, { waitUntil: 'domcontentloaded', timeout: 30000 });
@@ -292,9 +297,18 @@ async function main() {
       const snap = await snapshot(p);
       if (snap.fields.some((f) => f.password)) return done('login_required', 'パスワード欄あり');
       if (snap.captcha && snap.fields.length) return done('captcha', 'CAPTCHAあり');
-      const plan = await llm(planPrompt(snap, step), PLAN_SCHEMA);
+      const ids = new Set([...snap.fields.map((f) => f.id), ...snap.buttons.map((b) => b.id)]);
+      let plan = await llm(planPrompt(snap, step), PLAN_SCHEMA);
+      const bad = (pl) => (pl.next_click_id && !ids.has(pl.next_click_id)) || pl.actions.some((a) => !ids.has(a.id));
+      if (bad(plan)) {
+        plan = await llm(planPrompt(snap, step) + `\n\n注意: id は上の一覧にある値（f0, b12 など）だけを使うこと。前回の回答 ${JSON.stringify({ next: plan.next_click_id, ids: plan.actions.map((a) => a.id) })} には一覧にない id が含まれていた。`, PLAN_SCHEMA);
+        if (bad(plan)) {
+          plan.actions = plan.actions.filter((a) => ids.has(a.id));
+          if (plan.next_click_id && !ids.has(plan.next_click_id)) plan.next_click_id = '';
+        }
+      }
       log.push({ step, url: snap.url, page_type: plan.page_type, reason: plan.reason, n_actions: plan.actions.length });
-      if (plan.page_type === 'complete') return done('success', plan.reason);
+      if (plan.page_type === 'complete') return submitted ? done('success', plan.reason) : done('unverified', '送信前から完了表示（応募済みか確認が必要）');
       if (['login_required', 'closed', 'not_applicable'].includes(plan.page_type)) return done(plan.page_type, plan.reason);
       if (plan.page_type === 'error' && !plan.actions.length) return done('error', plan.reason);
       for (const a of plan.actions) {
@@ -309,6 +323,7 @@ async function main() {
         await p.screenshot({ path: (process.env.KENSHO_SHOT_DIR || '/tmp') + '/' + (target.organizer || 'x').replace(/[\\/\s]/g, '_').slice(0, 30) + '.png', fullPage: true }).catch(() => {});
         return done('dry_run_ready', `${plan.page_type} で送信直前まで到達`);
       }
+      if (submitting) submitted = true;
       const before = p.url();
       await Promise.all([
         p.waitForLoadState('domcontentloaded', { timeout: 15000 }).catch(() => {}),

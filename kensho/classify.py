@@ -34,7 +34,7 @@ def classify(info, today=None):
         return EXCLUDED, "締切済み"
     if not info.get("is_open"):
         return EXCLUDED, "受付中でない"
-    if info.get("organizer_type") in ("個人", "不明"):
+    if info.get("organizer_type") in ("個人", "不明", "懸賞まとめサイト"):
         return EXCLUDED, f"主催者が{info.get('organizer_type')}"
     if info.get("red_flags"):
         return EXCLUDED, "不審点: " + info["red_flags"][:40]
