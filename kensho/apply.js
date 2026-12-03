@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
 const DRY = process.argv.includes('--dry-run');
 const target = JSON.parse(process.argv[2]);
 const MODEL = process.env.KENSHO_APPLY_MODEL || 'gemini-3.5-flash';
-const MAX_STEPS = 7;
+const MAX_STEPS = 12;
 
 // ---------- プロフィール（環境変数） ----------
 const env = (k, d = '') => (process.env[k] || d).trim();
@@ -170,10 +170,29 @@ async function snapshot(page) {
       if (el.id) { const l = document.querySelector(`label[for="${CSS.escape(el.id)}"]`); if (l) t = l.innerText; }
       if (!t) { const l = el.closest('label'); if (l) t = l.innerText; }
       if (!t) t = el.getAttribute('aria-label') || '';
+      // 表形式（th/td, dt/dd）や「見出しdiv + 入力div」の見出しを拾う
+      if (!t) {
+        let a = el.parentElement;
+        for (let i = 0; a && i < 3 && !t; i++, a = a.parentElement) {
+          const head = a.previousElementSibling;
+          const ht = head ? (head.innerText || '').replace(/\s+/g, ' ').trim() : '';
+          if (ht && ht.length <= 40 && !head.querySelector('input, select, textarea')) t = ht;
+        }
+      }
       // 近傍の見出しテキスト（表形式フォーム用）
       let ctx = '';
-      const row = el.closest('tr, dl, .form-group, .field, li, fieldset, [role=listitem], div');
-      if (row) ctx = row.innerText.replace(/\s+/g, ' ').slice(0, 120);
+      const row = el.closest('[role=listitem], tr, dl, .form-group, .field, fieldset, li');
+      if (row) ctx = row.innerText;
+      // 近い div が小さすぎる場合は、設問文を含む程度まで親をたどる
+      if (!row || ctx.replace(/\s+/g, '').length < 4) {
+        let a = el.parentElement;
+        for (let i = 0; a && i < 6; i++, a = a.parentElement) {
+          const tx = (a.innerText || '').replace(/\s+/g, ' ').trim();
+          if (tx.length >= 6) { ctx = tx; break; }
+        }
+      }
+      ctx = (ctx || '').replace(/\s+/g, ' ').trim().slice(0, 120);
+      if (!t) { const lb = el.getAttribute('aria-labelledby'); if (lb) t = lb.split(/\s+/).map((i) => document.getElementById(i)?.innerText || '').join(' '); }
       return { label: t.replace(/\s+/g, ' ').trim().slice(0, 80), ctx };
     };
     let n = 0; const fields = [], buttons = [];
@@ -245,6 +264,22 @@ ${JSON.stringify(snap.buttons)}
 ${snap.text}`;
 }
 
+// 装飾で隠されたチェックボックス・ラジオ：通常の check → ラベルをクリック → JSで状態を設定、の順に試す
+async function setChecked(loc, on) {
+  try { await (on ? loc.check({ force: true, timeout: 3000 }) : loc.uncheck({ force: true, timeout: 3000 })); return; } catch {}
+  const clicked = await loc.evaluate((el, on) => {
+    if (el.checked === on) return true;
+    const lab = (el.id && document.querySelector(`label[for="${CSS.escape(el.id)}"]`)) || el.closest('label');
+    if (lab) { lab.click(); if (el.checked === on) return true; }
+    el.checked = on;
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+    el.dispatchEvent(new Event('change', { bubbles: true }));
+    el.dispatchEvent(new Event('click', { bubbles: true }));
+    return el.checked === on;
+  }, on);
+  if (!clicked) throw new Error('checkbox state not set');
+}
+
 async function act(page, a) {
   const loc = page.locator(`[data-kb="${a.id}"]`).first();
   const v = subst(a.value);
@@ -264,12 +299,12 @@ async function act(page, a) {
     case 'check': case 'uncheck': {
       const role = await loc.getAttribute('role', { timeout: 5000 });
       if (role) { const c = (await loc.getAttribute('aria-checked')) === 'true'; if (c !== (a.op === 'check')) await loc.click(); }
-      else await (a.op === 'check' ? loc.check({ force: true, timeout: 5000 }) : loc.uncheck({ force: true, timeout: 5000 }));
+      else await setChecked(loc, a.op === 'check');
       break;
     }
     case 'click': {
       const t = await loc.getAttribute('type', { timeout: 5000 });
-      if (t === 'radio' || t === 'checkbox') await loc.check({ force: true, timeout: 5000 });
+      if (t === 'radio' || t === 'checkbox') await setChecked(loc, true);
       else await loc.click({ timeout: 5000 }).catch(() => loc.click({ force: true, timeout: 5000 }));
       break;
     }
@@ -285,6 +320,7 @@ async function main() {
   const page = await ctx.newPage();
   const log = [];
   let submitted = false;
+  let lastSig = '', repeats = 0;
   const done = (status, detail) => ({ status, detail, steps: log, final_url: page.url(), usage: USAGE });
   try {
     const resp = await page.goto(target.url, { waitUntil: 'domcontentloaded', timeout: 30000 });
@@ -322,6 +358,10 @@ async function main() {
       for (const a of plan.actions) {
         try { await act(p, a); } catch (e) { log.push({ step, warn: `${a.op} ${a.id}: ${e.message.slice(0, 80)}` }); }
       }
+      if (!plan.next_click_id && ['form', 'confirm'].includes(plan.page_type)) {
+        const cands = snap.buttons.filter((b) => !b.href && /送信|確認|次へ|応募|回答|進む|submit|next|confirm/i.test(b.text) && !/ログイン|login|戻る|検索|クリア|リセット/i.test(b.text));
+        if (cands.length === 1) { plan.next_click_id = cands[0].id; log.push({ step, auto_click: cands[0].text }); }
+      }
       if (!plan.next_click_id) return done('error', `次に押すボタンが見つからない（${plan.page_type}: ${(plan.reason || '').slice(0, 120)}）`);
       const btn = snap.buttons.find((b) => b.id === plan.next_click_id);
       const submitting = plan.page_type === 'form' || plan.page_type === 'confirm' || plan.page_type === 'error'
@@ -339,6 +379,10 @@ async function main() {
       ]);
       await p.waitForTimeout(2500);
       log.push({ step, clicked: plan.next_click_id, moved: p.url() !== before });
+      const sig = `${before}|${btn ? btn.text : plan.next_click_id}|${snap.fields.length}|${snap.text.length}`;
+      if (sig === lastSig && ++repeats >= 2) return done('error', `同じ画面から進めない（${plan.reason.slice(0, 100)}）`);
+      if (sig !== lastSig) repeats = 0;
+      lastSig = sig;
     }
     return done('error', 'ステップ上限');
   } catch (e) {
