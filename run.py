@@ -6,7 +6,7 @@ import argparse
 import json
 import datetime as dt
 from concurrent.futures import ThreadPoolExecutor
-from kensho import config, sources, verify, classify as C, report, llm
+from kensho import config, sources, portals, verify, classify as C, report, llm
 
 
 def load_seen():
@@ -20,14 +20,21 @@ def main():
     ap.add_argument("--limit", type=int, default=0, help="検証するリード数の上限（テスト用）")
     ap.add_argument("--no-search", action="store_true")
     ap.add_argument("--no-prtimes", action="store_true")
+    ap.add_argument("--no-portals", action="store_true")
+    ap.add_argument("--search", action="store_true", help="検索曜日でなくてもAIのWeb検索をする")
     args = ap.parse_args()
     today = dt.date.today()
     seen = load_seen()
 
     leads = []
-    if not args.no_search:
+    search_day = args.search or today.weekday() in config.SEARCH_WEEKDAYS
+    if not args.no_search and search_day:
         sources.EXCLUDE_HINT = C.applied_summary(seen, today)
         leads += sources.web_search()
+    elif not args.no_search:
+        print("[run] 本日はAI検索なし（検索曜日:", config.SEARCH_WEEKDAYS, "）")
+    if not args.no_portals:
+        leads += portals.collect()
     if not args.no_prtimes:
         leads += sources.prtimes()
     # URL 重複・取得禁止ドメインを除く
@@ -76,6 +83,7 @@ def main():
         rec = dict(prev)  # apply（応募記録）などの既存フィールドを必ず保持する
         rec.update({"first_seen": prev.get("first_seen", today.isoformat()),
                     "last_seen": today.isoformat(), "bucket": it["bucket"], "info": it["info"]})
+        rec.setdefault("source", it["lead"].get("source"))
         lu = set(prev.get("lead_urls", [])) | {verify.canonical(it["lead"]["url"])}
         rec["lead_urls"] = sorted(lu)
         seen[it["key"]] = rec

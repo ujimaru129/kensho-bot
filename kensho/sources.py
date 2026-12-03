@@ -97,7 +97,11 @@ def todays_themes(today=None):
     """テーマを THEME_ROTATION_DAYS 日で一巡させる（費用削減）。"""
     today = today or dt.date.today()
     n = max(1, config.THEME_ROTATION_DAYS)
-    k = today.toordinal() % n
+    wd = config.SEARCH_WEEKDAYS
+    if today.weekday() in wd:  # 検索する日だけで数えて一巡させる
+        k = (today.isocalendar()[1] * len(wd) + wd.index(today.weekday())) % n
+    else:
+        k = today.toordinal() % n
     return [t for i, t in enumerate(config.SEARCH_THEMES) if i % n == k]
 
 

@@ -60,3 +60,5 @@ DAILY_BUDGET_USD = float(os.environ.get("KENSHO_DAILY_BUDGET_USD", "1.3"))
 USAGE_LOG = DATA_DIR / "usage.jsonl"
 # 検索テーマは2日で一巡（偶数日/奇数日で半分ずつ）
 THEME_ROTATION_DAYS = int(os.environ.get("KENSHO_THEME_ROTATION_DAYS", "2"))
+# AIのWeb検索をする曜日（0=月…6=日）。他の日は懸賞サイト（portals）と PR TIMES だけで収集する
+SEARCH_WEEKDAYS = [int(x) for x in os.environ.get("KENSHO_SEARCH_WEEKDAYS", "0,2,4").split(",") if x.strip()]

@@ -6,6 +6,8 @@
 1. **収集** `kensho/sources.py`
    - Gemini の Google 検索グラウンディングで、テーマ別（`config.SEARCH_THEMES`）に受付中の懸賞を検索
    - PR TIMES のキーワードページから懸賞系リリースを取得
+   - 懸賞サイト（Lucky Dip!・懸賞天晴・懸賞当確）の一覧から公式ページURLを取得（kensho/portals.py。情報源としてのみ使用）
+   - AIのWeb検索は月・水・金のみ（KENSHO_SEARCH_WEEKDAYS）
    - robots.txt で AI クローラを拒否しているサイトやまとめサイトは本文を取得しない（`config.BLOCKED_DOMAINS` / `AGGREGATOR_DOMAINS`）
 2. **検証** `kensho/verify.py` — 公式ページを取得（JS ページは Playwright で描画）し、Gemini で構造化抽出
 3. **判定** `kensho/classify.py` — 個人主催・購入必須・締切済み・作品公募などを除外し、次に振り分け

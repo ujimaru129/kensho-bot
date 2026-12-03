@@ -43,7 +43,7 @@ def targets(seen, today, only_key=None):
         info = kr[1]["info"]
         url = info.get("entry_url") or info.get("official_url") or info.get("page_url") or ""
         path = urlsplit(url).path.rstrip("/")
-        if FORM_URL_RE.search(url):
+        if FORM_URL_RE.search(url) or kr[1].get("source") == "Lucky Dip!":
             tier = 0          # フォームらしいURL（forms.gle, /form, enquete, entry, quiz 等）を最優先
         elif not path:
             tier = 2          # サイトのトップページは最後
