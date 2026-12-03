@@ -287,7 +287,8 @@ async function main() {
   let submitted = false;
   const done = (status, detail) => ({ status, detail, steps: log, final_url: page.url(), usage: USAGE });
   try {
-    await page.goto(target.url, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    const resp = await page.goto(target.url, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    if (resp && resp.status() >= 400) return done('not_applicable', `HTTP ${resp.status()}（事前チェック）`);
     for (let step = 1; step <= MAX_STEPS; step++) {
       await page.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
       // 新しいタブで開いた場合はそちらへ
@@ -297,6 +298,12 @@ async function main() {
       const snap = await snapshot(p);
       if (snap.fields.some((f) => f.password)) return done('login_required', 'パスワード欄あり');
       if (snap.captcha && snap.fields.length) return done('captcha', 'CAPTCHAあり');
+      if (step === 1 && !snap.fields.length && snap.text.length < 400
+          && /access denied|forbidden|ページが見つかりません|not found|アクセスが拒否|お探しのページ/i.test(snap.title + snap.text))
+        return done('not_applicable', 'アクセス拒否・ページなし（事前チェック）');
+      if (snap.fields.length && snap.fields.some((f) => /ログイン|login|パスワード|password/i.test(f.label + f.name + f.placeholder))
+          && snap.fields.length <= 4)
+        return done('login_required', 'ログインフォーム（事前チェック）');
       const ids = new Set([...snap.fields.map((f) => f.id), ...snap.buttons.map((b) => b.id)]);
       let plan = await llm(planPrompt(snap, step), PLAN_SCHEMA);
       const bad = (pl) => (pl.next_click_id && !ids.has(pl.next_click_id)) || pl.actions.some((a) => !ids.has(a.id));

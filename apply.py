@@ -9,6 +9,8 @@ import os
 import subprocess
 import datetime as dt
 from pathlib import Path
+import re
+from urllib.parse import urlsplit
 from kensho import config, classify as C, llm
 
 APPLY_JS = Path(__file__).parent / "kensho" / "apply.js"
@@ -19,6 +21,7 @@ REQUIRED_ENV = ["KENSHO_SEI", "KENSHO_MEI", "KENSHO_SEI_KANA", "KENSHO_MEI_KANA"
 FINAL = {"success", "captcha", "login_required", "closed", "not_applicable", "unverified"}
 EST_PER_TARGET_USD = 0.05  # 1件あたりの見込み（Sonnet、実測 約$0.02〜0.035）。予算判定に使う
 MAX_TRIES = 2
+FORM_URL_RE = re.compile(r"forms\.gle|docs\.google\.com/forms|/forms?/|form\.|enquete|questant|entry|apply|oubo|quiz|regist|smp\.ne\.jp|hsforms|qualtrics|cmsform", re.I)
 
 
 def targets(seen, today, only_key=None):
@@ -37,9 +40,18 @@ def targets(seen, today, only_key=None):
         out.append((key, rec))
     # 7日以内に締切のものを優先し、その中はスコアの高い順
     def key(kr):
-        dl = C.parse_date(kr[1]["info"].get("deadline"))
+        info = kr[1]["info"]
+        url = info.get("entry_url") or info.get("official_url") or info.get("page_url") or ""
+        path = urlsplit(url).path.rstrip("/")
+        if FORM_URL_RE.search(url):
+            tier = 0          # フォームらしいURL（forms.gle, /form, enquete, entry, quiz 等）を最優先
+        elif not path:
+            tier = 2          # サイトのトップページは最後
+        else:
+            tier = 1
+        dl = C.parse_date(info.get("deadline"))
         soon = 0 if dl and (dl - today).days <= 7 else 1
-        return (soon, -C.score(kr[1]["info"]))
+        return (tier, soon, -C.score(info))
     out.sort(key=key)
     return out
 
