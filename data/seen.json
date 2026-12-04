@@ -180,9 +180,9 @@
   },
   "apply": {
    "status": "error",
-   "date": "2026-12-03",
-   "detail": "次に押すボタンが見つからない",
-   "tries": 1
+   "date": "2026-12-05",
+   "detail": "locator.click: Element is not visible\nCall log:\n\u001b[2m  - waiting for locator('[data-kb=\"b11\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"image\" name=\"submit\" data-kb=\"b11\" align=\"middle\"",
+   "tries": 2
   }
  },
  "https://with.glico.com/": {
@@ -1267,6 +1267,12 @@
    "sns_platform": "X",
    "start_date": "2026-11-16",
    "page_url": "https://ahp-web.jp/saran/cpn2026/"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-05",
+   "detail": "次に押すボタンが見つからない（campaign_page: キャンペーン告知ページ。入力項目・ボタンの情報が取得できず、応募フォームへの導線IDが不明。）",
+   "tries": 1
   }
  },
  "https://www.baj.or.jp/public_relations/battery-quiz": {
@@ -1486,6 +1492,12 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://zero-carbon2050.pref.miyagi.jp/saihaitatsu-nazotoki/"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-05",
+   "detail": "謎解きの答え「ヤマト」が不正解で「答えが違うようだ」と表示。ボタン情報がなく送信不可",
+   "tries": 1
   }
  },
  "https://portal.bunri.jp/naruhodo/news_christmascp2026": {
@@ -2071,6 +2083,12 @@
    "sns_platform": "",
    "start_date": "2026-11-02",
    "page_url": "https://www.biscuit.or.jp/"
+  },
+  "apply": {
+   "status": "success",
+   "date": "2026-12-05",
+   "detail": "「回答の送信が完了しました」と表示され、URLもthanksページで応募完了と判断",
+   "tries": 1
   }
  },
  "https://www.elleair.jp/": {
@@ -2164,9 +2182,9 @@
   },
   "apply": {
    "status": "error",
-   "date": "2026-12-04",
-   "detail": "Q04-1の必須満足度が未選択で「この質問は必須です」と表示。フォーム再表示のため修正が必要だが、ボタンidが一覧になく送信不可",
-   "tries": 1
+   "date": "2026-12-05",
+   "detail": "次に押すボタンが見つからない（form: Googleフォームのアンケート1/3ページ目。必須の満足度選択が未回答で、エラー表示あり。）",
+   "tries": 2
   }
  },
  "https://www.ongakunotomo.co.jp/web_content/ongakunotomo/readers_corner": {
@@ -2229,6 +2247,12 @@
    "sns_platform": "",
    "start_date": "2026-10-01",
    "page_url": "https://www.ja-kyosai.or.jp/enjoy/campaign/"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-05",
+   "detail": "次に押すボタンが見つからない（campaign_page: 食の実りプレゼントキャンペーンの告知ページだが、特設サイトへのリンクが一覧のボタンに見当たらない。）",
+   "tries": 1
   }
  },
  "https://www.shinkin.co.jp/": {
@@ -2571,6 +2595,12 @@
    "sns_platform": "",
    "start_date": "2026-10-01",
    "page_url": "https://social.ja-kyosai.or.jp/qa-cp/"
+  },
+  "apply": {
+   "status": "not_applicable",
+   "date": "2026-12-05",
+   "detail": "認証用メールのURLから応募を進める必要があり、このページでは操作できない（メール認証が必要）",
+   "tries": 1
   }
  },
  "https://combopure-2026cp.com/": {
@@ -2795,6 +2825,12 @@
    "sns_platform": "",
    "start_date": "2026-11-08",
    "page_url": "https://prtimes.jp/main/html/rd/p/000000088.000074355.html"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-05",
+   "detail": "次に押すボタンが見つからない（form: 写真応募フォーム。入力済みだが氏名・メールは必ずプレースホルダで上書きし、送信へ進む。）",
+   "tries": 1
   }
  },
  "https://fr.futabasha.co.jp/special/harumadeno_sensei": {
@@ -3557,6 +3593,12 @@
    "note": "応募には各賞品の【賞品番号】が必要です。毎週木曜更新。",
    "next_link": "https://mart.chiicomi.com/items/77322208/?utm_source=chiicomi&utm_medium=present&utm_campaign=mush",
    "page_url": "https://chiicomi.com/press/2043639/"
+  },
+  "apply": {
+   "status": "captcha",
+   "date": "2026-12-05",
+   "detail": "CAPTCHAあり",
+   "tries": 1
   }
  },
  "https://enquete.benesse.ne.jp/forms/o/weee797f5e/form": {
@@ -3586,6 +3628,12 @@
    "note": "購読者限定。応募は1人1回。当選発表は発送をもって代えるとの記載あり。",
    "next_link": "",
    "page_url": "https://enquete.benesse.ne.jp/forms/o/weee797f5e/form"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-05",
+   "detail": "同じ画面から進めない（入力情報に誤りがあるとのエラー表示。Q8の希望記事が各列で重複(f16,f20,f24)せず、住所選択等が未完の可能性があり再入力が必要）",
+   "tries": 1
   }
  },
  "https://www.komachi-n.co.jp/apply": {
@@ -3615,6 +3663,12 @@
    "note": "必要事項とアンケートに回答した方が読者プレゼントの対象",
    "next_link": "https://www.komachi-n.co.jp/apply/post.asp?id=361",
    "page_url": "https://www.komachi-n.co.jp/apply/"
+  },
+  "apply": {
+   "status": "error",
+   "date": "2026-12-05",
+   "detail": "市町村が未入力というエラー。フォームは非表示で「入力しなおす」ボタンのみ表示されている。",
+   "tries": 1
   }
  },
  "https://forest-journal.jp/information/48891": {
@@ -3960,9 +4014,9 @@
   ],
   "apply": {
    "status": "error",
-   "date": "2026-12-04",
-   "detail": "次に押すボタンが見つからない（form: クイズ付き応募フォームが表示されている。必須項目を入力し送信ボタンを探す必要がある。）",
-   "tries": 1
+   "date": "2026-12-05",
+   "detail": "次に押すボタンが見つからない（form: クイズ付き応募フォームが表示されており、必須項目を入力して送信する必要がある）",
+   "tries": 2
   }
  },
  "https://www.marinfood.co.jp/campaign/monthly": {
@@ -4187,10 +4241,10 @@
    "https://fs224.formasp.jp/w639/form1"
   ],
   "apply": {
-   "status": "error",
-   "date": "2026-12-04",
-   "detail": "ページ本文が「upstream request failed」で、フォームもボタンも表示されていない",
-   "tries": 1
+   "status": "success",
+   "date": "2026-12-05",
+   "detail": "URLがact=resultで、本文に「お問い合せありがとうございました。」と表示され、送信完了と判断",
+   "tries": 2
   }
  },
  "http://kouhou-qdh2.jp/": {
@@ -4773,7 +4827,13 @@
   "source": "懸賞天晴",
   "lead_urls": [
    "https://www.lmaga.jp/present/1116126"
-  ]
+  ],
+  "apply": {
+   "status": "captcha",
+   "date": "2026-12-05",
+   "detail": "CAPTCHAあり",
+   "tries": 1
+  }
  },
  "https://www.zennoh.or.jp/ak/quiz": {
   "first_seen": "2026-12-03",
@@ -4806,7 +4866,13 @@
   "source": "懸賞天晴",
   "lead_urls": [
    "https://www.zennoh.or.jp/ak/quiz"
-  ]
+  ],
+  "apply": {
+   "status": "captcha",
+   "date": "2026-12-05",
+   "detail": "CAPTCHAあり",
+   "tries": 1
+  }
  },
  "https://jakikuchi.jp/178562.html": {
   "first_seen": "2026-12-03",
@@ -5052,9 +5118,9 @@
   ],
   "apply": {
    "status": "error",
-   "date": "2026-12-04",
-   "detail": "次に押すボタンが見つからない（error: 年代の必須項目が未選択でエラー表示。フォーム再表示のため年代を選択し送信）",
-   "tries": 1
+   "date": "2026-12-05",
+   "detail": "次に押すボタンが見つからない（error: 年代が未選択で必須エラー表示。フォームが再表示されているため修正して再送信する）",
+   "tries": 2
   }
  },
  "https://www.tfm.co.jp/agripower": {
@@ -5337,7 +5403,13 @@
   "source": "web検索",
   "lead_urls": [
    "https://cam.jaf.or.jp/s/33d19991/o"
-  ]
+  ],
+  "apply": {
+   "status": "error",
+   "date": "2026-12-05",
+   "detail": "次に押すボタンが見つからない（form: 年代選択のアンケートが表示されているが、入力項目・ボタンのIDが取得できず操作不能）",
+   "tries": 1
+  }
  },
  "https://tokutoku-park.chuden.jp/product": {
   "first_seen": "2026-12-04",
@@ -5583,9 +5655,9 @@
   ],
   "apply": {
    "status": "error",
-   "date": "2026-12-04",
-   "detail": "次に押すボタンが見つからない（form: Googleフォームの応募フォーム。既存入力は置換し、都道府県と年代は未入力のため設定が必要。）",
-   "tries": 1
+   "date": "2026-12-05",
+   "detail": "次に押すボタンが見つからない（form: Googleフォームの応募フォーム。入力欄は一部既入力だがプレースホルダで上書きし、送信ボタンを押す。）",
+   "tries": 2
   }
  },
  "https://apz2026cp.com/": {
@@ -5961,6 +6033,381 @@
   "source": "PR TIMES",
   "lead_urls": [
    "https://prtimes.jp/main/html/rd/p/000000233.000039144.html"
+  ]
+ },
+ "https://www.disney.co.jp/movie/billie": {
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "京阪神エルマガジン社",
+   "organizer_type": "メディア",
+   "title": "映画『ビリーと魔法のはじまり』オリジナルステーショナリーセット",
+   "prizes": "映画『ビリーと魔法のはじまり』オリジナルステーショナリーセット",
+   "total_winners": 2,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "2026-12-13",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.lmaga.jp/present/1125270/",
+   "official_url": "https://www.disney.co.jp/movie/billie",
+   "red_flags": "",
+   "note": "応募は日本国内の発送に限定。当選者発表は賞品発送をもって代える。",
+   "next_link": "",
+   "page_url": "https://www.lmaga.jp/present/1125270/"
+  },
+  "source": "懸賞天晴",
+  "lead_urls": [
+   "https://www.lmaga.jp/present/1125270"
+  ]
+ },
+ "https://marvel.disney.co.jp/movie/avengers-doomsday": {
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "京阪神エルマガジン社",
+   "organizer_type": "メディア",
+   "title": "映画『アベンジャーズ／ドゥームズデイ』オリジナルキーホルダー",
+   "prizes": "映画『アベンジャーズ／ドゥームズデイ』オリジナルキーホルダー 3名様",
+   "total_winners": 3,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "2026-12-24",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.lmaga.jp/present/1125280/",
+   "official_url": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+   "red_flags": "",
+   "note": "応募は日本国内限定の発送。当選発表は賞品発送をもって代える。当選者は今月の他懸賞に入選できない場合あり。",
+   "next_link": "",
+   "page_url": "https://www.lmaga.jp/present/1125280/"
+  },
+  "source": "懸賞天晴",
+  "lead_urls": [
+   "https://www.lmaga.jp/present/1125280"
+  ]
+ },
+ "https://colorbox.main.jp/free/party": {
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "フリー芸人ドットコム",
+   "organizer_type": "企業",
+   "title": "マツコもびっくり！「お笑い芸人出張券」プレゼント!クリスマスパーティに水曜日のダウンタウン出演芸人が来る！!",
+   "prizes": "お笑い芸人出張券（クリスマスパーティ・忘年会等で芸人を呼べる券）",
+   "total_winners": 3,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "2026-12-10",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://ssl.form-mailer.jp/fms/fb69c1d7357007",
+   "official_url": "https://colorbox.main.jp/free/party",
+   "red_flags": "",
+   "note": "抽選3名様。ノーギャラで来る芸人の出張券。お笑い券はメール添付で送付",
+   "next_link": "",
+   "page_url": "https://colorbox.main.jp/free/party"
+  },
+  "source": "懸賞天晴",
+  "lead_urls": [
+   "https://colorbox.main.jp/free/party"
+  ],
+  "apply": {
+   "status": "success",
+   "date": "2026-12-05",
+   "detail": "「回答の送信が完了しました」と表示され、URLもthanksページのため応募完了",
+   "tries": 1
+  }
+ },
+ "https://nutro.jp/pages/nutro-sosenkyo": {
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "マース ジャパン リミテッド",
+   "organizer_type": "企業",
+   "title": "ニュートロ™総選挙キャンペーン",
+   "prizes": "ニュートロ™100周年アソートセット（犬用100名・猫用100名）",
+   "total_winners": 200,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-01",
+   "deadline": "2027-01-15",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://nutro.jp/pages/nutro-sosenkyo",
+   "official_url": "https://nutro.jp/pages/nutro-sosenkyo",
+   "red_flags": "",
+   "note": "日本国内在住の18歳以上でニュートロ製品の購入・利用経験者が対象。投票と応募フォーム入力が必要。お一人様各部門1回まで。写真投稿は利用期間2031年12月末までの広告利用に同意が必要。",
+   "next_link": "",
+   "page_url": "https://nutro.jp/pages/nutro-sosenkyo"
+  },
+  "source": "懸賞当確",
+  "lead_urls": [
+   "https://nutro.jp/pages/nutro-sosenkyo"
+  ],
+  "apply": {
+   "status": "error",
+   "date": "2026-12-05",
+   "detail": "次に押すボタンが見つからない（campaign_page: キャンペーン告知・規約ページ。入力欄はCookie設定のみで応募フォームは未表示。）",
+   "tries": 1
+  }
+ },
+ "https://u-treasure.jp/special/269": {
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "bucket": "企業公式SNS・手動",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "株式会社ユートレジャー",
+   "organizer_type": "企業",
+   "title": "【ムー】宇宙の謎が、あなたの手に？！「UFO」「宇宙人」「ブラックホール」の香水が当たる！Xキャンペーン",
+   "prizes": "コラボ香水3種類（UFOの香り・囚われた宇宙人の香り・BLACK HOLEの香り）各1名、計3名",
+   "total_winners": 3,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-04",
+   "deadline": "2026-12-07",
+   "entry_method": "SNS投稿",
+   "sns_platform": "X",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://x.com/u_treasure_pr",
+   "official_url": "https://u-treasure.jp/special/269",
+   "red_flags": "",
+   "note": "Xフォロー＋引用リポスト＋希望香水のハッシュタグ投稿。当選発表は2026年12月8日予定。",
+   "next_link": "",
+   "page_url": "https://prtimes.jp/main/html/rd/p/000001042.000037605.html"
+  },
+  "source": "PR TIMES",
+  "lead_urls": [
+   "https://prtimes.jp/main/html/rd/p/000001042.000037605.html"
+  ]
+ },
+ "https://www.efjapan.co.jp/": {
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "イー・エフ・エデュケーション・ファースト・ジャパン株式会社（海外留学EF）",
+   "organizer_type": "企業",
+   "title": "クリスマスキャンペーン・ドリームキャンペーン",
+   "prizes": "クリスマス：来場者全員にプレゼント、申込者は計60点の景品から1点（Apple製品、トラベルグッズ等）。ドリーム：ペアでのEFニューヨーク校1週間留学",
+   "total_winners": 2,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-04",
+   "deadline": "2026-12-29",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://l.ef.com/r52rgvqd",
+   "official_url": "https://www.efjapan.co.jp/",
+   "red_flags": "",
+   "note": "クリスマスは来場・留学申込必須（オンライン対象外）、景品なくなり次第終了。ドリームは1組2名当選",
+   "next_link": "https://prtimes.jp/main/html/searchrlp/release_type_id/03/",
+   "page_url": "https://prtimes.jp/main/html/rd/p/000000106.000006252.html"
+  },
+  "source": "PR TIMES",
+  "lead_urls": [
+   "https://prtimes.jp/main/html/rd/p/000000106.000006252.html"
+  ]
+ },
+ "https://www.creativevillage.ne.jp/category/news/notices/180682": {
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "株式会社クリーク・アンド・リバー社",
+   "organizer_type": "企業",
+   "title": "CREATIVE VILLAGE クリスマスプレゼントキャンペーン’26",
+   "prizes": "Amazonギフトカード3,000円分3名、Uber Eatsギフトカード3,000円分3名",
+   "total_winners": 6,
+   "top_prize_value_yen": 3000,
+   "start_date": "2026-12-04",
+   "deadline": "2026-12-25",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.creativevillage.ne.jp/category/news/notices/180682/",
+   "official_url": "https://www.creativevillage.ne.jp/category/news/notices/180682/",
+   "red_flags": "",
+   "note": "アンケート回答者の中から抽選。1名1回まで応募。当選発表は2027年2月末までメール連絡",
+   "next_link": "https://www.creativevillage.ne.jp/category/news/notices/180682/?rls",
+   "page_url": "https://prtimes.jp/main/html/rd/p/000005269.000003670.html"
+  },
+  "source": "PR TIMES",
+  "lead_urls": [
+   "https://prtimes.jp/main/html/rd/p/000005269.000003670.html"
+  ]
+ },
+ "https://www.matsui.co.jp/campaign/detail/ideco-01.html": {
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "bucket": "会員登録が必要",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "松井証券株式会社",
+   "organizer_type": "企業",
+   "title": "iDeCo制度改正記念！新規加入+総合口座の連携で1,000ポイントプレゼントキャンペーン",
+   "prizes": "松井証券ポイント1,000ポイント（全員対象、当選抽選なし）",
+   "total_winners": 0,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-04",
+   "deadline": "2027-06-30",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": true,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.matsui.co.jp/campaign/detail/ideco-01.html",
+   "official_url": "https://www.matsui.co.jp/campaign/detail/ideco-01.html",
+   "red_flags": "",
+   "note": "iDeCo新規申込とキャンペーンエントリー、総合口座とiDeCo口座の連携が条件。ポイントは2027年3月～7月末頃付与。ポイント有効期限は付与月の翌々月末。",
+   "next_link": "",
+   "page_url": "https://prtimes.jp/main/html/rd/p/000000308.000114007.html"
+  },
+  "source": "PR TIMES",
+  "lead_urls": [
+   "https://prtimes.jp/main/html/rd/p/000000308.000114007.html"
+  ]
+ },
+ "https://www.hayni.jp/": {
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "bucket": "会員登録が必要",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "株式会社HAYNI",
+   "organizer_type": "企業",
+   "title": "HAYNI公式ショップ会員限定早割2,000円オフクーポンプレゼントキャンペーン",
+   "prizes": "会員限定早割2,000円オフクーポン（対象はValenneの販売）",
+   "total_winners": 0,
+   "top_prize_value_yen": 2000,
+   "start_date": "2026-12-04",
+   "deadline": "2026-12-11",
+   "entry_method": "会員登録・ログイン",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": true,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.hayni.jp/c/handbag/valenne",
+   "official_url": "https://www.hayni.jp/",
+   "red_flags": "",
+   "note": "早割期間は2026/12/4 20:00〜12/11 9:59。LINE友達登録で1,000円OFFクーポンもあり。内容は変更の可能性あり",
+   "next_link": "https://www.hayni.jp/c/handbag/valenne",
+   "page_url": "https://prtimes.jp/main/html/rd/p/000000282.000099393.html"
+  },
+  "source": "PR TIMES",
+  "lead_urls": [
+   "https://prtimes.jp/main/html/rd/p/000000282.000099393.html"
+  ]
+ },
+ "https://www.city.yonezawa.yamagata.jp/": {
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "bucket": "企業公式SNS・手動",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "山形県米沢市",
+   "organizer_type": "自治体・団体",
+   "title": "あなたのすき焼き記念日を教えてください（すき焼き記念日エピソード募集キャンペーン）",
+   "prizes": "すき焼き用米沢牛（ロース）600g 抽選10名",
+   "total_winners": 10,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-11-12",
+   "deadline": "2026-12-13",
+   "entry_method": "SNS投稿",
+   "sns_platform": "Instagram",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.instagram.com/yonezawa_furusato/",
+   "official_url": "https://www.city.yonezawa.yamagata.jp/",
+   "red_flags": "",
+   "note": "米沢市公式Instagramをフォローしキャンペーン投稿にエピソードをコメント",
+   "next_link": "https://prtimes.jp/main/html/searchrlp/release_type_id/03/",
+   "page_url": "https://prtimes.jp/main/html/rd/p/000000109.000155660.html"
+  },
+  "source": "PR TIMES",
+  "lead_urls": [
+   "https://prtimes.jp/main/html/rd/p/000000109.000155660.html"
+  ]
+ },
+ "https://retail.jr-cross.co.jp/tokyo-originals": {
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "bucket": "企業公式SNS・手動",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "株式会社JR東日本クロスステーション",
+   "organizer_type": "企業",
+   "title": "トーキョー・オリジナルスがブランド誕生2周年！日頃の感謝を込めたプレゼントキャンペーンを実施！",
+   "prizes": "トーキョー・オリジナルスのおすすめ商品詰め合わせ（10名）",
+   "total_winners": 10,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-10",
+   "deadline": "2026-12-20",
+   "entry_method": "SNS投稿",
+   "sns_platform": "X",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://x.com/hanagataya",
+   "official_url": "https://retail.jr-cross.co.jp/tokyo-originals/",
+   "red_flags": "",
+   "note": "公式アカウントをフォローし「#トーキョー・オリジナルス」付き投稿をリポスト",
+   "next_link": "",
+   "page_url": "https://prtimes.jp/main/html/rd/p/000001318.000082978.html"
+  },
+  "source": "PR TIMES",
+  "lead_urls": [
+   "https://prtimes.jp/main/html/rd/p/000001318.000082978.html"
   ]
  }
 }

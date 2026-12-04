@@ -2,3 +2,4 @@
 {"date": "2026-12-03", "leads": 131, "ok": 47, "valid": 28, "new": 28, "note": "Claude Haiku検索"}
 {"date": "2026-12-03", "leads": 85, "ok": 72, "valid": 43, "new": 41, "skipped_done": 1, "skipped_recent": 10, "buckets": {"自動応募候補": 35, "Web・手動応募": 2, "会員登録が必要": 2, "企業公式SNS・手動": 2}}
 {"date": "2026-12-04", "leads": 145, "ok": 40, "valid": 19, "new": 19, "skipped_done": 16, "skipped_recent": 44, "buckets": {"自動応募候補": 11, "Web・手動応募": 1, "会員登録が必要": 5, "企業公式SNS・手動": 2}}
+{"date": "2026-12-05", "leads": 79, "ok": 30, "valid": 11, "new": 11, "skipped_done": 19, "skipped_recent": 28, "buckets": {"自動応募候補": 6, "Web・手動応募": 0, "会員登録が必要": 2, "企業公式SNS・手動": 3}}
