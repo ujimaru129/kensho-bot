@@ -97,14 +97,30 @@ def processed_urls(seen):
     for key, rec in seen.items():
         if (rec.get("apply") or {}).get("status") not in PROCESSED:
             continue
-        out.add(key)
-        out.update(rec.get("lead_urls", []))
+        out.add(canonical(key))
+        out.update(canonical(u) for u in rec.get("lead_urls", []))
         info = rec.get("info", {})
         for k in ("entry_url", "official_url", "page_url"):
             u = info.get(k)
             if u and u.startswith("http"):
                 out.add(canonical(u))
     return out
+
+
+def _norm_text(t):
+    return re.sub(r"[\s　「」『』【】()（）・、。,.!！?？〜~\-－ー]", "", (t or "")).lower()
+
+
+def identity(rec):
+    """同じ懸賞を見分けるための (主催者, タイトル) の正規化キー。"""
+    info = rec.get("info", {})
+    org, title = _norm_text(info.get("organizer")), _norm_text(info.get("title"))
+    return (org, title) if org and title else None
+
+
+def processed_identities(seen):
+    return {identity(r) for r in seen.values()
+            if (r.get("apply") or {}).get("status") in PROCESSED and identity(r)}
 
 
 def applied_summary(seen, today=None, limit=40):

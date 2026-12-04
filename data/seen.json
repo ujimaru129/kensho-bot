@@ -1,5 +1,5 @@
 {
- "https://www.kewpie.co.jp/cp/202611-hikewpie-mission": {
+ "https://kewpie.co.jp/cp/202611-hikewpie-mission": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "会員登録が必要",
@@ -25,7 +25,8 @@
    "sns_platform": "",
    "start_date": "2026-11-20",
    "page_url": "https://www.kewpie.co.jp/cp/202611-hikewpie-mission/"
-  }
+  },
+  "lead_urls": []
  },
  "https://agf.ajinomoto.co.jp/": {
   "first_seen": "2026-12-02",
@@ -53,9 +54,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://agf.ajinomoto.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.zennoh.or.jp/nt/news/2026/111669.html": {
+ "https://zennoh.or.jp/nt/news/2026/111669.html": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -87,9 +89,10 @@
    "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.zennoh.or.jp/hr/topics/2026/111745.html": {
+ "https://zennoh.or.jp/hr/topics/2026/111745.html": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -115,9 +118,10 @@
    "sns_platform": "",
    "start_date": "2026-11-27",
    "page_url": "https://www.zennoh.or.jp/hr/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.zennoh.or.jp/am/present": {
+ "https://zennoh.or.jp/am/present": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -149,9 +153,10 @@
    "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.ibaraki-shokusai.net/present": {
+ "https://ibaraki-shokusai.net/present": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -183,7 +188,8 @@
    "date": "2026-12-05",
    "detail": "locator.click: Element is not visible\nCall log:\n\u001b[2m  - waiting for locator('[data-kb=\"b11\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"image\" name=\"submit\" data-kb=\"b11\" align=\"middle\"",
    "tries": 2
-  }
+  },
+  "lead_urls": []
  },
  "https://with.glico.com/": {
   "first_seen": "2026-12-02",
@@ -211,7 +217,8 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://with.glico.com/"
-  }
+  },
+  "lead_urls": []
  },
  "https://tokyogrown.jp/": {
   "first_seen": "2026-12-02",
@@ -245,9 +252,10 @@
    "date": "2026-12-03",
    "detail": "次に押すボタンが見つからない",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.asahibeer-cp.jp/asahizero/cp/261124-261207-jh2OakwSaf": {
+ "https://asahibeer-cp.jp/asahizero/cp/261124-261207-jh2OakwSaf": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "企業公式SNS・手動",
@@ -273,7 +281,8 @@
    "sns_platform": "LINE",
    "start_date": "2026-11-24",
    "page_url": "https://www.asahibeer-cp.jp/asahizero/cp/261124-261207-jh2OakwSaf/"
-  }
+  },
+  "lead_urls": []
  },
  "https://mobile.suntory.co.jp/cpn/rtd/toris/T2612TIS1": {
   "first_seen": "2026-12-02",
@@ -307,7 +316,8 @@
    "date": "2026-12-03",
    "detail": "アクセスが拒否されたページで、応募フォームもキャンペーン内容も確認できないため操作できません。",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://kb-ga2611.spexperts.jp/": {
   "first_seen": "2026-12-02",
@@ -335,9 +345,10 @@
    "sns_platform": "LINE",
    "start_date": "2026-11-20",
    "page_url": "https://kb-ga2611.spexperts.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.asahi-gf.co.jp/campaign/present": {
+ "https://asahi-gf.co.jp/campaign/present": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -363,9 +374,10 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://www.asahi-gf.co.jp/campaign/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.asahiinryo.co.jp/anpanman/party": {
+ "https://asahiinryo.co.jp/anpanman/party": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -391,9 +403,10 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://www.asahiinryo.co.jp/campaign/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.suntory.co.jp/sports": {
+ "https://suntory.co.jp/sports": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -419,9 +432,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.suntory.co.jp/sports/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.kikkoman.co.jp/campaign": {
+ "https://kikkoman.co.jp/campaign": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -453,7 +467,8 @@
    "date": "2026-12-03",
    "detail": "パスワード欄あり",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://itoen-shinhaiku.jp/": {
   "first_seen": "2026-12-02",
@@ -481,7 +496,8 @@
    "sns_platform": "",
    "start_date": "2026-11-03",
    "page_url": "https://itoen-shinhaiku.jp/"
-  }
+  },
+  "lead_urls": []
  },
  "https://and.kagome.co.jp/": {
   "first_seen": "2026-12-02",
@@ -509,9 +525,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://and.kagome.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.okashi-navi.com/": {
+ "https://okashi-navi.com/": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -537,9 +554,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.okashi-navi.com/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.energia.co.jp/tokusetu_site/hamoruwa/present": {
+ "https://energia.co.jp/tokusetu_site/hamoruwa/present": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "会員登録が必要",
@@ -565,9 +583,10 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://www.energia.co.jp/tokusetu_site/hamoruwa/present/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.tokyo-np.co.jp/koudoku/2026huyu": {
+ "https://tokyo-np.co.jp/koudoku/2026huyu": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -599,7 +618,8 @@
    "date": "2026-12-03",
    "detail": "新聞購読の「ためしよみ」申込フォームで、懸賞の応募フォームではないため",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://ap.morinaga.co.jp/instantwin/kuji/116": {
   "first_seen": "2026-12-02",
@@ -627,7 +647,8 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://ap.morinaga.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
  "https://tokutoku-park.chuden.jp/": {
   "first_seen": "2026-12-02",
@@ -655,7 +676,8 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://tokutoku-park.chuden.jp/"
-  }
+  },
+  "lead_urls": []
  },
  "https://nyantomo-kanshasai2026.cp-apply.com/": {
   "first_seen": "2026-12-02",
@@ -683,9 +705,10 @@
    "sns_platform": "LINE",
    "start_date": "2026-10-23",
    "page_url": "https://nyantomo-kanshasai2026.cp-apply.com/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.daiichisankyo-hc.co.jp/site_lulu": {
+ "https://daiichisankyo-hc.co.jp/site_lulu": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -711,9 +734,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.daiichisankyo-hc.co.jp/site_lulu/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.cleandental-campaign2026.jp/otameshi": {
+ "https://cleandental-campaign2026.jp/otameshi": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -739,7 +763,8 @@
    "sns_platform": "",
    "start_date": "2026-11-06",
    "page_url": "https://www.cleandental-campaign2026.jp/otameshi/"
-  }
+  },
+  "lead_urls": []
  },
  "https://my.kao-kirei.com/": {
   "first_seen": "2026-12-02",
@@ -767,7 +792,8 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://my.kao-kirei.com/"
-  }
+  },
+  "lead_urls": []
  },
  "https://coco.rohto.com/": {
   "first_seen": "2026-12-02",
@@ -795,7 +821,8 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://coco.rohto.com/"
-  }
+  },
+  "lead_urls": []
  },
  "https://maison.kose.co.jp/": {
   "first_seen": "2026-12-02",
@@ -823,9 +850,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://maison.kose.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.kracie.co.jp/cm/special": {
+ "https://kracie.co.jp/cm/special": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -851,9 +879,10 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://www.kracie.co.jp/cm/special/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.unicharm.co.jp/ja/campaign.html": {
+ "https://unicharm.co.jp/ja/campaign.html": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "会員登録が必要",
@@ -879,9 +908,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.unicharm.co.jp/ja/campaign.html"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.hakatanoshio.co.jp/topics/12%e6%9c%88%e3%82%af%e3%82%a4%e3%82%bade%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3-2": {
+ "https://hakatanoshio.co.jp/topics/12%e6%9c%88%e3%82%af%e3%82%a4%e3%82%bade%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3-2": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -907,9 +937,10 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://www.hakatanoshio.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.sony.jp/msc/campaign/mysony_monthly-present": {
+ "https://sony.jp/msc/campaign/mysony_monthly-present": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "会員登録が必要",
@@ -935,9 +966,10 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://www.sony.jp/msc/campaign/mysony_monthly-present/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.misawa.co.jp/jsp/form/mk/research_quiz": {
+ "https://misawa.co.jp/jsp/form/mk/research_quiz": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -969,9 +1001,10 @@
    "date": "2026-12-04",
    "detail": "HTTP 403（事前チェック）",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.mitsubishielectric.co.jp/club-me/point-campaign/2611_circular-economy": {
+ "https://mitsubishielectric.co.jp/club-me/point-campaign/2611_circular-economy": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "会員登録が必要",
@@ -997,7 +1030,8 @@
    "sns_platform": "",
    "start_date": "2026-11-04",
    "page_url": "https://www.mitsubishielectric.co.jp/club-me/point-campaign/2611_circular-economy/"
-  }
+  },
+  "lead_urls": []
  },
  "https://info.one-publishing.co.jp/form/pub/onepub_getnavi/getnavi_2701v": {
   "first_seen": "2026-12-02",
@@ -1031,7 +1065,8 @@
    "date": "2026-12-03",
    "detail": "入力項目・ボタンが無く応募フォームが見つからない。本文の「ありがとうございました」は定型文で完了ではない",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://cc-moola.com/lp/campaign": {
   "first_seen": "2026-12-02",
@@ -1059,9 +1094,10 @@
    "sns_platform": "LINE",
    "start_date": "2026-12-02",
    "page_url": "https://cc-moola.com/lp/campaign"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.centrair.jp/special/campaign/fly-to-cebu/index.html": {
+ "https://centrair.jp/special/campaign/fly-to-cebu/index.html": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1087,9 +1123,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.centrair.jp/special/campaign/fly-to-cebu/index.html"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.karaokemanekineko.jp/": {
+ "https://karaokemanekineko.jp/": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -1115,9 +1152,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.karaokemanekineko.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.hgvc.co.jp/2026sdv": {
+ "https://hgvc.co.jp/2026sdv": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1143,7 +1181,8 @@
    "sns_platform": "",
    "start_date": "2026-10-01",
    "page_url": "https://www.hgvc.co.jp/2026sdv/"
-  }
+  },
+  "lead_urls": []
  },
  "https://iko-yo.net/": {
   "first_seen": "2026-12-02",
@@ -1177,9 +1216,10 @@
    "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.comforts.jp/": {
+ "https://comforts.jp/": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1205,9 +1245,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.comforts.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.jra.go.jp/": {
+ "https://jra.go.jp/": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1239,7 +1280,8 @@
    "date": "2026-12-03",
    "detail": "投票ページで入力項目・ボタンが取得できず応募フォームが見当たらない。投票方法も確認できないため操作しない。",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://ahp-web.jp/saran/cpn2026": {
   "first_seen": "2026-12-02",
@@ -1273,9 +1315,10 @@
    "date": "2026-12-05",
    "detail": "次に押すボタンが見つからない（campaign_page: キャンペーン告知ページ。入力項目・ボタンの情報が取得できず、応募フォームへの導線IDが不明。）",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.baj.or.jp/public_relations/battery-quiz": {
+ "https://baj.or.jp/public_relations/battery-quiz": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1307,9 +1350,10 @@
    "date": "2026-12-03",
    "detail": "「送信完了」「ご応募ありがとうございました。」と表示されており応募完了と判断",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.zenkeijikyo.or.jp/campaign/2026": {
+ "https://zenkeijikyo.or.jp/campaign/2026": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -1339,7 +1383,7 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.zenkeijikyo.or.jp/campaign/2026/quiz"
+   "https://zenkeijikyo.or.jp/campaign/2026/quiz"
   ],
   "apply": {
    "status": "success",
@@ -1374,9 +1418,10 @@
    "sns_platform": "Instagram",
    "start_date": "2026-12-02",
    "page_url": "https://baila.hpplus.jp/present"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.tv-osaka.co.jp/sp/quizX": {
+ "https://tv-osaka.co.jp/sp/quizX": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "会員登録が必要",
@@ -1402,7 +1447,8 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.tv-osaka.co.jp/sp/quizX/"
-  }
+  },
+  "lead_urls": []
  },
  "https://dpoint.docomo.ne.jp/enq/LP/campaign_202607_a/index.html": {
   "first_seen": "2026-12-02",
@@ -1430,9 +1476,10 @@
    "sns_platform": "",
    "start_date": "2026-07-01",
    "page_url": "https://dpoint.docomo.ne.jp/enq/LP/campaign_202607_a/index.html"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.yunker.jp/quiz_cp": {
+ "https://yunker.jp/quiz_cp": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1464,7 +1511,8 @@
    "date": "2026-12-02",
    "detail": "「ご応募ありがとうございました。」と表示されており、応募が完了しています。",
    "tries": 2
-  }
+  },
+  "lead_urls": []
  },
  "https://zero-carbon2050.pref.miyagi.jp/saihaitatsu-nazotoki": {
   "first_seen": "2026-12-02",
@@ -1498,7 +1546,8 @@
    "date": "2026-12-05",
    "detail": "謎解きの答え「ヤマト」が不正解で「答えが違うようだ」と表示。ボタン情報がなく送信不可",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://portal.bunri.jp/naruhodo/news_christmascp2026": {
   "first_seen": "2026-12-02",
@@ -1526,7 +1575,8 @@
    "sns_platform": "",
    "start_date": "2026-11-04",
    "page_url": "https://portal.bunri.jp/"
-  }
+  },
+  "lead_urls": []
  },
  "https://cp-page.com/lp/aladdin-aic/aladdin26/index.html": {
   "first_seen": "2026-12-02",
@@ -1560,9 +1610,10 @@
    "date": "2026-12-03",
    "detail": "メール送信完了の画面で、入力メール宛に届く確認URLのクリックが必要です。このページ上で続けて操作できる応募フォームがないため、メール認証後に再度ページを確認してください。",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.kewpie.co.jp/cp/202611-quiz": {
+ "https://kewpie.co.jp/cp/202611-quiz": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1594,9 +1645,10 @@
    "date": "2026-12-03",
    "detail": "次に押すボタンが見つからない（campaign_page: キャンペーン告知ページ。クイズ開始/応募ボタンが見つからず、入力項目はCookie設定のみ。）",
    "tries": 2
-  }
+  },
+  "lead_urls": []
  },
- "https://www.asahibeer.co.jp/campaign": {
+ "https://asahibeer.co.jp/campaign": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1622,7 +1674,8 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.asahibeer.co.jp/campaign/"
-  }
+  },
+  "lead_urls": []
  },
  "https://cocoromembers.jp.sharp/sic-front/top/Z000202ViewAction.do": {
   "first_seen": "2026-12-02",
@@ -1650,9 +1703,10 @@
    "sns_platform": "",
    "start_date": "2026-11-26",
    "page_url": "https://cocoromembers.jp.sharp/sic-front/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.seisankanri.net/": {
+ "https://seisankanri.net/": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1684,9 +1738,10 @@
    "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.ja-sakai.or.jp/tanken/present": {
+ "https://ja-sakai.or.jp/tanken/present": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -1716,7 +1771,7 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.ja-sakai.or.jp/tanken/present"
+   "https://ja-sakai.or.jp/tanken/present"
   ],
   "apply": {
    "status": "captcha",
@@ -1725,7 +1780,7 @@
    "tries": 1
   }
  },
- "https://www.golfdigest.co.jp/": {
+ "https://golfdigest.co.jp/": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1751,9 +1806,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.golfdigest.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.yutaka-trusty.co.jp/topicks/topick-campaign/click-quizu-202612": {
+ "https://yutaka-trusty.co.jp/topicks/topick-campaign/click-quizu-202612": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1785,7 +1841,8 @@
    "date": "2026-12-03",
    "detail": "お問い合わせ完了ページで送信完了の旨が表示されている",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://grt-pon.jp/login": {
   "first_seen": "2026-12-02",
@@ -1813,9 +1870,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://grt-pon.jp/login"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.fmv.com/mypage": {
+ "https://fmv.com/mypage": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1841,9 +1899,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.fmv.com/mypage/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.town.hyogo-inami.lg.jp/0000007335.html": {
+ "https://town.hyogo-inami.lg.jp/0000007335.html": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1875,7 +1934,8 @@
    "date": "2026-12-03",
    "detail": "次に押すボタンが見つからない",
    "tries": 2
-  }
+  },
+  "lead_urls": []
  },
  "https://web-odai.info/information/information-13555.html": {
   "first_seen": "2026-12-02",
@@ -1903,7 +1963,8 @@
    "sns_platform": "Instagram",
    "start_date": "2026-11-15",
    "page_url": "https://web-odai.info/"
-  }
+  },
+  "lead_urls": []
  },
  "https://ijuu-teijuu.pref.fukuoka.lg.jp/fanclub": {
   "first_seen": "2026-12-02",
@@ -1931,9 +1992,10 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://ijuu-teijuu.pref.fukuoka.lg.jp/fanclub/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.jaiwate.or.jp/shin-iwate/present": {
+ "https://jaiwate.or.jp/shin-iwate/present": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1965,9 +2027,10 @@
    "date": "2026-12-02",
    "detail": "「送信が完了いたしました」と表示されており、応募が完了したため。",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.city.nagaokakyo.lg.jp/0000015764.html": {
+ "https://city.nagaokakyo.lg.jp/0000015764.html": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -1999,9 +2062,10 @@
    "date": "2026-12-03",
    "detail": "応募完了（長岡京市から受付メール到着を確認）",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.d-yutaka.co.jp/blog/campaign/present/present202612": {
+ "https://d-yutaka.co.jp/blog/campaign/present/present202612": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -2027,7 +2091,8 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.d-yutaka.co.jp/blog/campaign/present/present202612/"
-  }
+  },
+  "lead_urls": []
  },
  "https://campaign.meiji.co.jp/": {
   "first_seen": "2026-12-02",
@@ -2055,9 +2120,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://campaign.meiji.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.biscuit.or.jp/campaign.html": {
+ "https://biscuit.or.jp/campaign.html": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -2089,9 +2155,12 @@
    "date": "2026-12-05",
    "detail": "「回答の送信が完了しました」と表示され、URLもthanksページで応募完了と判断",
    "tries": 1
-  }
+  },
+  "lead_urls": [
+   "https://biscuit.or.jp/campaign.html"
+  ]
  },
- "https://www.elleair.jp/": {
+ "https://elleair.jp/": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "会員登録が必要",
@@ -2117,7 +2186,8 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://www.elleair.jp/"
-  }
+  },
+  "lead_urls": []
  },
  "https://apron-web.jp/present": {
   "first_seen": "2026-12-02",
@@ -2151,7 +2221,8 @@
    "date": "2026-12-03",
    "detail": "「ご応募ありがとうございます。登録を完了しました。」と表示され、応募完了と判断",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://kidswellbeing.jp/enquete": {
   "first_seen": "2026-12-02",
@@ -2185,9 +2256,10 @@
    "date": "2026-12-05",
    "detail": "次に押すボタンが見つからない（form: Googleフォームのアンケート1/3ページ目。必須の満足度選択が未回答で、エラー表示あり。）",
    "tries": 2
-  }
+  },
+  "lead_urls": []
  },
- "https://www.ongakunotomo.co.jp/web_content/ongakunotomo/readers_corner": {
+ "https://ongakunotomo.co.jp/web_content/ongakunotomo/readers_corner": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -2219,9 +2291,10 @@
    "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.ja-kyosai.or.jp/enjoy/campaign": {
+ "https://ja-kyosai.or.jp/enjoy/campaign": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -2253,9 +2326,10 @@
    "date": "2026-12-05",
    "detail": "次に押すボタンが見つからない（campaign_page: 食の実りプレゼントキャンペーンの告知ページだが、特設サイトへのリンクが一覧のボタンに見当たらない。）",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.shinkin.co.jp/": {
+ "https://shinkin.co.jp/": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -2281,7 +2355,8 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.shinkin.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
  "https://from.sonysonpo.co.jp/topics/campaign": {
   "first_seen": "2026-12-02",
@@ -2309,9 +2384,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://from.sonysonpo.co.jp/topics/campaign/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.meijiyasuda.co.jp/": {
+ "https://meijiyasuda.co.jp/": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -2337,9 +2413,10 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://www.meijiyasuda.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.matsui.co.jp/": {
+ "https://matsui.co.jp/": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "会員登録が必要",
@@ -2365,9 +2442,10 @@
    "sns_platform": "",
    "start_date": "2026-10-01",
    "page_url": "https://www.matsui.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.kiraboshibank.co.jp/detail/20261201.html": {
+ "https://kiraboshibank.co.jp/detail/20261201.html": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -2393,9 +2471,10 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://www.kiraboshibank.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.iwatebank.co.jp/": {
+ "https://iwatebank.co.jp/": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -2421,9 +2500,10 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://www.iwatebank.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.jibunbank.co.jp/": {
+ "https://jibunbank.co.jp/": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "会員登録が必要",
@@ -2449,9 +2529,10 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://www.jibunbank.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.tohobank.co.jp/": {
+ "https://tohobank.co.jp/": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -2477,7 +2558,8 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://www.tohobank.co.jp/"
-  }
+  },
+  "lead_urls": []
  },
  "https://community.ucc.co.jp/announcements/0xkfcnchsvs2bvsl": {
   "first_seen": "2026-12-02",
@@ -2505,9 +2587,10 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://community.ucc.co.jp/announcements/0xkfcnchsvs2bvsl"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.ehonnavi.net/pages/kanshasai_2026": {
+ "https://ehonnavi.net/pages/kanshasai_2026": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -2539,7 +2622,8 @@
    "date": "2026-12-03",
    "detail": "次に押すボタンが見つからない（form: 応募規約への同意チェックがある入力フォーム。送信ボタンは一覧に無い）",
    "tries": 2
-  }
+  },
+  "lead_urls": []
  },
  "https://ttv.jeki.co.jp/campaign/atcosmetv-xmas2026": {
   "first_seen": "2026-12-02",
@@ -2567,7 +2651,8 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://ttv.jeki.co.jp/campaign/atcosmetv-xmas2026/"
-  }
+  },
+  "lead_urls": []
  },
  "https://social.ja-kyosai.or.jp/qa-cp": {
   "first_seen": "2026-12-02",
@@ -2601,7 +2686,8 @@
    "date": "2026-12-05",
    "detail": "認証用メールのURLから応募を進める必要があり、このページでは操作できない（メール認証が必要）",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://combopure-2026cp.com/": {
   "first_seen": "2026-12-02",
@@ -2629,7 +2715,8 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://combopure-2026cp.com/"
-  }
+  },
+  "lead_urls": []
  },
  "https://id.sankei.jp/": {
   "first_seen": "2026-12-02",
@@ -2657,7 +2744,8 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://id.sankei.jp/"
-  }
+  },
+  "lead_urls": []
  },
  "https://member.my-haseko.com/member_web/entrance/landing.html": {
   "first_seen": "2026-12-02",
@@ -2685,7 +2773,8 @@
    "sns_platform": "",
    "start_date": "",
    "page_url": "https://member.my-haseko.com/member_web/entrance/landing.html"
-  }
+  },
+  "lead_urls": []
  },
  "https://prtimes.jp/main/html/rd/p/000000034.000140021.html": {
   "first_seen": "2026-12-02",
@@ -2713,9 +2802,10 @@
    "sns_platform": "Instagram",
    "start_date": "2026-12-01",
    "page_url": "https://prtimes.jp/main/html/rd/p/000000034.000140021.html"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.capcom-games.com/cptv": {
+ "https://capcom-games.com/cptv": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -2741,7 +2831,8 @@
    "sns_platform": "",
    "start_date": "2026-12-03",
    "page_url": "https://prtimes.jp/main/html/rd/p/000006170.000013450.html"
-  }
+  },
+  "lead_urls": []
  },
  "https://tateyomi-award.natalie.mu/": {
   "first_seen": "2026-12-02",
@@ -2769,7 +2860,8 @@
    "sns_platform": "X",
    "start_date": "2026-12-01",
    "page_url": "https://prtimes.jp/main/html/rd/p/000000036.000071662.html"
-  }
+  },
+  "lead_urls": []
  },
  "https://premium-water.net/pw/cp/mnk100": {
   "first_seen": "2026-12-02",
@@ -2797,7 +2889,8 @@
    "sns_platform": "",
    "start_date": "2026-12-01",
    "page_url": "https://prtimes.jp/main/html/rd/p/000000318.000045997.html"
-  }
+  },
+  "lead_urls": []
  },
  "https://store.nigonline.com/pages/nigcon-photo2026": {
   "first_seen": "2026-12-02",
@@ -2831,7 +2924,8 @@
    "date": "2026-12-05",
    "detail": "次に押すボタンが見つからない（form: 写真応募フォーム。入力済みだが氏名・メールは必ずプレースホルダで上書きし、送信へ進む。）",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://fr.futabasha.co.jp/special/harumadeno_sensei": {
   "first_seen": "2026-12-02",
@@ -2859,7 +2953,8 @@
    "sns_platform": "X",
    "start_date": "2026-11-27",
    "page_url": "https://prtimes.jp/main/html/rd/p/000001176.000014531.html"
-  }
+  },
+  "lead_urls": []
  },
  "https://events.ncsoft.jp/b26/12_lc_streamingcp": {
   "first_seen": "2026-12-02",
@@ -2887,7 +2982,8 @@
    "sns_platform": "YouTube",
    "start_date": "2026-12-02",
    "page_url": "https://prtimes.jp/main/html/rd/p/000003116.000001868.html"
-  }
+  },
+  "lead_urls": []
  },
  "https://prtimes.jp/main/html/rd/p/000000362.000037333.html": {
   "first_seen": "2026-12-02",
@@ -2915,9 +3011,10 @@
    "sns_platform": "Instagram",
    "start_date": "2026-12-09",
    "page_url": "https://prtimes.jp/main/html/rd/p/000000362.000037333.html"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.palmie.jp/subscriptions/lp": {
+ "https://palmie.jp/subscriptions/lp": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "会員登録が必要",
@@ -2943,7 +3040,8 @@
    "sns_platform": "",
    "start_date": "2026-12-02",
    "page_url": "https://prtimes.jp/main/html/rd/p/000000137.000015875.html"
-  }
+  },
+  "lead_urls": []
  },
  "https://lineage2.ncsoft.jp/news/news/lineage2/news/f26/261202l2tvl2day": {
   "first_seen": "2026-12-02",
@@ -2971,9 +3069,10 @@
    "sns_platform": "YouTube",
    "start_date": "2026-12-05",
    "page_url": "https://prtimes.jp/main/html/rd/p/000003115.000001868.html"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.nichireifoods.co.jp/campaign/form/monthly": {
+ "https://nichireifoods.co.jp/campaign/form/monthly": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -3006,9 +3105,10 @@
    "date": "2026-12-03",
    "detail": "ページ本文が「upstream request failed」のみで、入力項目やボタンがなく操作できない",
    "tries": 2
-  }
+  },
+  "lead_urls": []
  },
- "https://www.stylekoriyama.com/2026/12/01/18127428874933057": {
+ "https://stylekoriyama.com/2026/12/01/18127428874933057": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -3041,7 +3141,8 @@
    "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://kensho-news.com/category/facial-wash": {
   "first_seen": "2026-12-02",
@@ -3070,9 +3171,10 @@
    "note": "SNS懸賞。締切2026年12月8日。詳細は応募ページで確認。",
    "next_link": "https://kensho-news.com/prize-2/108502/",
    "page_url": "https://kensho-news.com/category/facial-wash/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.kao.co.jp/merries/cp/samplecp": {
+ "https://kao.co.jp/merries/cp/samplecp": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -3099,9 +3201,10 @@
    "note": "毎月末日締切。上限に達し次第その月の応募を締切。応募後1カ月以内を目安に発送。",
    "next_link": "https://www.mechatoku.com/ckensho/ichiran_mark/ti/5/page/1",
    "page_url": "https://www.mechatoku.com/ckensho/shousai/cid/468048"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.kao-kirei.com/ja/feature/cam/klcl2611": {
+ "https://kao-kirei.com/ja/feature/cam/klcl2611": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -3134,9 +3237,10 @@
    "date": "2026-12-03",
    "detail": "アクセスが制限されており、応募フォームや操作対象の要素が確認できないため。",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.ana.co.jp/ja/jp/mycampaign/int_tkt_present": {
+ "https://ana.co.jp/ja/jp/mycampaign/int_tkt_present": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "会員登録が必要",
@@ -3163,9 +3267,10 @@
    "note": "有効な旅券必須。現在は第2期(9/24～12/23)受付中。第1期は終了",
    "next_link": "",
    "page_url": "https://www.ana.co.jp/ja/jp/mycampaign/int_tkt_present/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.appare.com/sp/search-genre1.cgi": {
+ "https://appare.com/sp/search-genre1.cgi": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -3192,7 +3297,8 @@
    "note": "一覧ページのため個別懸賞の条件は各詳細で確認が必要。締切順の掲載で本日締切はなし",
    "next_link": "",
    "page_url": "https://www.appare.com/sp/search-genre1.cgi?mode=1pre4"
-  }
+  },
+  "lead_urls": []
  },
  "https://cocoromembers.jp.sharp/sic-front/static/contents/campaign/202610_415/index_38882460.html": {
   "first_seen": "2026-12-02",
@@ -3221,9 +3327,10 @@
    "note": "会員登録必須。期間中に税込500円以上の製品をMY家電登録し各回エントリー要",
    "next_link": "",
    "page_url": "https://cocoromembers.jp.sharp/sic-front/static/contents/campaign/202610_415/index_38882460.html"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.fruitmail.net/prize/point": {
+ "https://fruitmail.net/prize/point": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "会員登録が必要",
@@ -3250,7 +3357,8 @@
    "note": "要会員登録・ログイン。応募口数はアンケート回答で増加、毎日0時リセット。",
    "next_link": "",
    "page_url": "https://www.fruitmail.net/prize/point/"
-  }
+  },
+  "lead_urls": []
  },
  "https://asana.com/ja/research/terms/admin-survey-sweeps": {
   "first_seen": "2026-12-02",
@@ -3285,9 +3393,10 @@
    "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.janis.jp/nenmatsu-2026": {
+ "https://janis.jp/nenmatsu-2026": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "会員登録が必要",
@@ -3314,7 +3423,8 @@
    "note": "現在JANIS利用者のみ、1契約1回応募。アンケート回答後に応募番号（7桁）で応募。酒類賞品は20歳以上限定。",
    "next_link": "",
    "page_url": "https://www.janis.jp/nenmatsu-2026"
-  }
+  },
+  "lead_urls": []
  },
  "https://getnavi.jp/entertainment/1120961": {
   "first_seen": "2026-12-02",
@@ -3349,9 +3459,10 @@
    "date": "2026-12-03",
    "detail": "入力項目・ボタンが存在せず応募フォームが見つからない。期間内だが操作可能な要素なし",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p13.html": {
+ "https://pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p13.html": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -3384,7 +3495,8 @@
    "date": "2026-12-03",
    "detail": "パスワード欄あり",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://baj.or.jp/public_relations/battery-quiz/index.html": {
   "first_seen": "2026-12-02",
@@ -3413,7 +3525,8 @@
    "note": "クイズに答えて応募",
    "next_link": "",
    "page_url": "https://kensho-everyday.com/archives/293192"
-  }
+  },
+  "lead_urls": []
  },
  "https://p.sgkm.jp/christmas-2026-present": {
   "first_seen": "2026-12-02",
@@ -3442,7 +3555,8 @@
    "note": "小学館IDの登録・ログインが必要。1商品1回のみ応募可。",
    "next_link": "",
    "page_url": "https://form.id.shogakukan.co.jp/forms/19515/gate"
-  }
+  },
+  "lead_urls": []
  },
  "https://tennenseikatsu.jp/_ct/17870904": {
   "first_seen": "2026-12-02",
@@ -3471,9 +3585,10 @@
    "note": "会員登録と氏名・住所・電話番号の登録が必要。ログイン後に応募フォームから応募。",
    "next_link": "",
    "page_url": "https://tennenseikatsu.jp/_ct/17870904"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.lettuceclub.net/present": {
+ "https://lettuceclub.net/present": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -3506,7 +3621,8 @@
    "date": "2026-12-03",
    "detail": "CAPTCHAあり",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://news.mynavi.jp/top/present/present": {
   "first_seen": "2026-12-02",
@@ -3535,9 +3651,10 @@
    "note": "会員向け。各回の賞品と当選人数は一覧ページで確認。月2回抽選",
    "next_link": "",
    "page_url": "https://news.mynavi.jp/top/present/present/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.nikkei.com/promotion/4946/clubnikkei/enter": {
+ "https://nikkei.com/promotion/4946/clubnikkei/enter": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -3564,7 +3681,8 @@
    "note": "2027年1月25日（月）の休室日にペアで招待。応募締切2026/12/17。",
    "next_link": "https://www.nikkei.com/promotion/4946/clubnikkei/enter/campaign/20261104orsay/",
    "page_url": "https://www.nikkei.com/promotion/4946/clubnikkei/enter/"
-  }
+  },
+  "lead_urls": []
  },
  "https://chiicomi.com/press/2043639": {
   "first_seen": "2026-12-02",
@@ -3599,7 +3717,8 @@
    "date": "2026-12-05",
    "detail": "CAPTCHAあり",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://enquete.benesse.ne.jp/forms/o/weee797f5e/form": {
   "first_seen": "2026-12-02",
@@ -3634,9 +3753,10 @@
    "date": "2026-12-05",
    "detail": "同じ画面から進めない（入力情報に誤りがあるとのエラー表示。Q8の希望記事が各列で重複(f16,f20,f24)せず、住所選択等が未完の可能性があり再入力が必要）",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.komachi-n.co.jp/apply": {
+ "https://komachi-n.co.jp/apply": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -3669,7 +3789,8 @@
    "date": "2026-12-05",
    "detail": "市町村が未入力というエラー。フォームは非表示で「入力しなおす」ボタンのみ表示されている。",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
  "https://forest-journal.jp/information/48891": {
   "first_seen": "2026-12-02",
@@ -3704,7 +3825,8 @@
    "date": "2026-12-03",
    "detail": "次に押すボタンが見つからない",
    "tries": 2
-  }
+  },
+  "lead_urls": []
  },
  "https://sakai-news.jp/saka-ambasader-20240925-pr/20261106_a054_padopure": {
   "first_seen": "2026-12-02",
@@ -3739,9 +3861,10 @@
    "date": "2026-12-03",
    "detail": "表示中のページは「ぱどプレ11月 応募フォーム」の回答完了画面で、対象キャンペーン「さかにゅー」の応募フォームではないため操作しません。",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.insweb.co.jp/car/campaign": {
+ "https://insweb.co.jp/car/campaign": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "自動応募候補",
@@ -3774,9 +3897,10 @@
    "date": "2026-12-03",
    "detail": "locator.getAttribute: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-kb=\"今すぐ一括見積もりへ\"]').first()\u001b[",
    "tries": 1
-  }
+  },
+  "lead_urls": []
  },
- "https://www.smtb.jp/personal/campaign": {
+ "https://smtb.jp/personal/campaign": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -3803,7 +3927,8 @@
    "note": "キャンペーンにエントリーのうえ三井住友信託個人型DCプランSに申込が必要。詳細は条件あり",
    "next_link": "https://www.smtb.jp/personal/campaign/ideco_202612",
    "page_url": "https://www.smtb.jp/personal/campaign"
-  }
+  },
+  "lead_urls": []
  },
  "https://ssw.web.docomo.ne.jp/max/cp/disneyresort": {
   "first_seen": "2026-12-02",
@@ -3832,9 +3957,10 @@
    "note": "ドコモMAX等の契約者が対象、dアカウント応募、前後半で月2回応募、ディズニープラス加入で応募口数2倍",
    "next_link": "",
    "page_url": "https://ssw.web.docomo.ne.jp/max/cp/disneyresort/"
-  }
+  },
+  "lead_urls": []
  },
- "https://www.japanpost.jp/group-service-campaign": {
+ "https://japanpost.jp/group-service-campaign": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "bucket": "Web・手動応募",
@@ -3861,7 +3987,8 @@
    "note": "かんぽ生命保険の満期保険金の受取口座をゆうちょ銀行に指定した方が対象",
    "next_link": "https://www.japanpost.jp/group-service-campaign/?utm_source=yucho_web&utm_medium=banner&utm_campaign=group_service_campaign",
    "page_url": "https://www.jp-bank.japanpost.jp/campaign/campaign_index.html"
-  }
+  },
+  "lead_urls": []
  },
  "https://sangaria.co.jp/campaign-top/present": {
   "first_seen": "2026-12-03",
@@ -3902,7 +4029,7 @@
    "tries": 1
   }
  },
- "https://www.daiichisankyo-hc.co.jp/kenko-bijuku/present": {
+ "https://daiichisankyo-hc.co.jp/kenko-bijuku/present": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -3932,7 +4059,7 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.daiichisankyo-hc.co.jp/kenko-bijuku/present"
+   "https://daiichisankyo-hc.co.jp/kenko-bijuku/present"
   ],
   "apply": {
    "status": "success",
@@ -3941,7 +4068,7 @@
    "tries": 1
   }
  },
- "https://www.moranbong.co.jp/knowenjoy/detail/12083.html": {
+ "https://moranbong.co.jp/knowenjoy/detail/12083.html": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -3971,7 +4098,7 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.moranbong.co.jp/knowenjoy/detail/12083.html"
+   "https://moranbong.co.jp/knowenjoy/detail/12083.html"
   ],
   "apply": {
    "status": "not_applicable",
@@ -3980,7 +4107,7 @@
    "tries": 1
   }
  },
- "https://www.fs-fukuoka.com/enjoy/present": {
+ "https://fs-fukuoka.com/enjoy/present": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4010,7 +4137,7 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.fs-fukuoka.com/enjoy/present"
+   "https://fs-fukuoka.com/enjoy/present"
   ],
   "apply": {
    "status": "error",
@@ -4019,7 +4146,7 @@
    "tries": 2
   }
  },
- "https://www.marinfood.co.jp/campaign/monthly": {
+ "https://marinfood.co.jp/campaign/monthly": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4049,7 +4176,7 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.marinfood.co.jp/campaign/monthly"
+   "https://marinfood.co.jp/campaign/monthly"
   ],
   "apply": {
    "status": "success",
@@ -4097,7 +4224,7 @@
    "tries": 2
   }
  },
- "https://www.web.tokyochuo.net/blank-10": {
+ "https://web.tokyochuo.net/blank-10": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4127,7 +4254,7 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.web.tokyochuo.net/blank-10"
+   "https://web.tokyochuo.net/blank-10"
   ],
   "apply": {
    "status": "success",
@@ -4136,7 +4263,7 @@
    "tries": 1
   }
  },
- "https://www.cemedine.co.jp/special/corp/campaign/c88.html": {
+ "https://cemedine.co.jp/special/corp/campaign/c88.html": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4166,7 +4293,7 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.cemedine.co.jp/special/corp/campaign/c88.html"
+   "https://cemedine.co.jp/special/corp/campaign/c88.html"
   ],
   "apply": {
    "status": "success",
@@ -4175,7 +4302,7 @@
    "tries": 1
   }
  },
- "https://www.kdh.or.jp/safe/es.html": {
+ "https://kdh.or.jp/safe/es.html": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "Web・手動応募",
@@ -4205,7 +4332,7 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.kdh.or.jp/safe/es.html"
+   "https://kdh.or.jp/safe/es.html"
   ]
  },
  "https://fs224.formasp.jp/w639/form1": {
@@ -4247,7 +4374,7 @@
    "tries": 2
   }
  },
- "http://kouhou-qdh2.jp/": {
+ "https://kouhou-qdh2.jp/": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4277,51 +4404,12 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.kyushu-qdh.jp/quiz"
+   "https://kyushu-qdh.jp/quiz"
   ],
   "apply": {
    "status": "captcha",
    "date": "2026-12-03",
    "detail": "CAPTCHAあり",
-   "tries": 1
-  }
- },
- "https://biscuit.or.jp/campaign.html": {
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03",
-  "bucket": "自動応募候補",
-  "info": {
-   "is_campaign": true,
-   "is_open": true,
-   "organizer": "一般社団法人全国ビスケット協会",
-   "organizer_type": "自治体・団体",
-   "title": "2027ビスケットまつりキャンペーン",
-   "prizes": "A賞:近畿日本ツーリスト旅行券10万円分(28名)、B賞:ビスケットセット2200円相当(2280名)",
-   "total_winners": 2308,
-   "top_prize_value_yen": 100000,
-   "start_date": "",
-   "deadline": "2027-03-08",
-   "entry_method": "Webフォーム",
-   "sns_platform": "",
-   "requires_purchase": false,
-   "requires_membership": false,
-   "age_20_plus": false,
-   "auto_entry_prohibited": false,
-   "entry_url": "https://business.form-mailer.jp/fms/b4fbab68372752",
-   "official_url": "https://biscuit.or.jp/campaign.html",
-   "red_flags": "",
-   "note": "クイズの答えはキャンペーンバナーにあり。はがきでの応募も可（お一人様何通でも可、消印必要）。Web応募は一人一回限り。",
-   "next_link": "",
-   "page_url": "https://biscuit.or.jp/campaign.html"
-  },
-  "source": "Lucky Dip!",
-  "lead_urls": [
-   "https://biscuit.or.jp/campaign.html"
-  ],
-  "apply": {
-   "status": "success",
-   "date": "2026-12-03",
-   "detail": "「回答の送信が完了しました」と表示され、thanks URLでもあるため応募完了",
    "tries": 1
   }
  },
@@ -4364,7 +4452,7 @@
    "tries": 1
   }
  },
- "https://www.mosimo.net/blog/news/2026/10/202610present.html": {
+ "https://mosimo.net/blog/news/2026/10/202610present.html": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4394,7 +4482,7 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.mosimo.net/blog/news/2026/10/202610present.html"
+   "https://mosimo.net/blog/news/2026/10/202610present.html"
   ],
   "apply": {
    "status": "success",
@@ -4403,7 +4491,7 @@
    "tries": 2
   }
  },
- "https://www.shinryo.com/sponsor/cp14": {
+ "https://shinryo.com/sponsor/cp14": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4433,7 +4521,7 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.shinryo.com/sponsor/cp14"
+   "https://shinryo.com/sponsor/cp14"
   ],
   "apply": {
    "status": "success",
@@ -4442,7 +4530,7 @@
    "tries": 1
   }
  },
- "https://www.anpanman.jp/jr-shikoku": {
+ "https://anpanman.jp/jr-shikoku": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4472,7 +4560,7 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.anpanman.jp/jr-shikoku"
+   "https://anpanman.jp/jr-shikoku"
   ],
   "apply": {
    "status": "closed",
@@ -4520,7 +4608,7 @@
    "tries": 1
   }
  },
- "https://www.yamagata.nmai.org/present.html": {
+ "https://yamagata.nmai.org/present.html": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4550,7 +4638,7 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.yamagata.nmai.org/present.html"
+   "https://yamagata.nmai.org/present.html"
   ],
   "apply": {
    "status": "success",
@@ -4559,7 +4647,7 @@
    "tries": 1
   }
  },
- "https://www.okashi-navi.com/quiz2026": {
+ "https://okashi-navi.com/quiz2026": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4589,7 +4677,7 @@
   },
   "source": "Lucky Dip!",
   "lead_urls": [
-   "https://www.okashi-navi.com/quiz2026"
+   "https://okashi-navi.com/quiz2026"
   ],
   "apply": {
    "status": "success",
@@ -4598,7 +4686,7 @@
    "tries": 2
   }
  },
- "https://www.denroku.co.jp/present_info": {
+ "https://denroku.co.jp/present_info": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4628,10 +4716,10 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.denroku.co.jp/present_info"
+   "https://denroku.co.jp/present_info"
   ]
  },
- "https://www.nipponham-furusato.jp/cp/202612_001": {
+ "https://nipponham-furusato.jp/cp/202612_001": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "会員登録が必要",
@@ -4661,7 +4749,7 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.nipponham-furusato.jp/cp/202612_001"
+   "https://nipponham-furusato.jp/cp/202612_001"
   ]
  },
  "https://tokusengai.com/contact/present": {
@@ -4760,7 +4848,7 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.lmaga.jp/present/1122290"
+   "https://lmaga.jp/present/1122290"
   ]
  },
  "https://movies.shochiku.co.jp/kimino-hanashi": {
@@ -4793,10 +4881,10 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.lmaga.jp/present/1122285"
+   "https://lmaga.jp/present/1122285"
   ]
  },
- "https://www.kadoya.com/products/isoletta": {
+ "https://kadoya.com/products/isoletta": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4826,7 +4914,7 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.lmaga.jp/present/1116126"
+   "https://lmaga.jp/present/1116126"
   ],
   "apply": {
    "status": "captcha",
@@ -4835,7 +4923,7 @@
    "tries": 1
   }
  },
- "https://www.zennoh.or.jp/ak/quiz": {
+ "https://zennoh.or.jp/ak/quiz": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4865,7 +4953,7 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.zennoh.or.jp/ak/quiz"
+   "https://zennoh.or.jp/ak/quiz"
   ],
   "apply": {
    "status": "captcha",
@@ -4913,7 +5001,7 @@
    "tries": 1
   }
  },
- "https://www.smack.co.jp/campaign/20261201_campaign.html": {
+ "https://smack.co.jp/campaign/20261201_campaign.html": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -4943,7 +5031,7 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.smack.co.jp/campaign/20261201_campaign.html"
+   "https://smack.co.jp/campaign/20261201_campaign.html"
   ]
  },
  "https://ja-shimane.jp/archives/6924": {
@@ -5084,7 +5172,7 @@
    "https://my.kao-kirei.com/kurashi-labo/laundry-cleaning/laundry/106"
   ]
  },
- "https://www.hakatanoshio.co.jp/topics/12%E6%9C%88%E3%82%AF%E3%82%A4%E3%82%BAde%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3-2": {
+ "https://hakatanoshio.co.jp/topics/12%E6%9C%88%E3%82%AF%E3%82%A4%E3%82%BAde%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3-2": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -5114,7 +5202,7 @@
   },
   "source": "懸賞当確",
   "lead_urls": [
-   "https://www.hakatanoshio.co.jp/topics/12%e6%9c%88%e3%82%af%e3%82%a4%e3%82%bade%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3-2"
+   "https://hakatanoshio.co.jp/topics/12%e6%9c%88%e3%82%af%e3%82%a4%e3%82%bade%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3-2"
   ],
   "apply": {
    "status": "error",
@@ -5123,7 +5211,7 @@
    "tries": 2
   }
  },
- "https://www.tfm.co.jp/agripower": {
+ "https://tfm.co.jp/agripower": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -5153,10 +5241,10 @@
   },
   "source": "懸賞当確",
   "lead_urls": [
-   "https://www.tfm.co.jp/agripower"
+   "https://tfm.co.jp/agripower"
   ]
  },
- "https://www.tfm.co.jp/starters": {
+ "https://tfm.co.jp/starters": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -5186,7 +5274,7 @@
   },
   "source": "懸賞当確",
   "lead_urls": [
-   "https://www.tfm.co.jp/starters"
+   "https://tfm.co.jp/starters"
   ],
   "apply": {
    "status": "error",
@@ -5195,7 +5283,7 @@
    "tries": 2
   }
  },
- "https://www.nakabayashi.co.jp/product/present": {
+ "https://nakabayashi.co.jp/product/present": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -5225,7 +5313,7 @@
   },
   "source": "懸賞当確",
   "lead_urls": [
-   "https://www.nakabayashi.co.jp/product/present"
+   "https://nakabayashi.co.jp/product/present"
   ],
   "apply": {
    "status": "success",
@@ -5234,7 +5322,7 @@
    "tries": 1
   }
  },
- "https://www.eneos.jp/sunflowers/fun/present": {
+ "https://eneos.jp/sunflowers/fun/present": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "自動応募候補",
@@ -5264,7 +5352,7 @@
   },
   "source": "懸賞当確",
   "lead_urls": [
-   "https://www.eneos.jp/sunflowers/fun/present"
+   "https://eneos.jp/sunflowers/fun/present"
   ],
   "apply": {
    "status": "success",
@@ -5273,7 +5361,7 @@
    "tries": 1
   }
  },
- "https://www.dub-stack.com/": {
+ "https://dub-stack.com/": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "企業公式SNS・手動",
@@ -5339,7 +5427,7 @@
    "https://prtimes.jp/main/html/rd/p/000001337.000005593.html"
   ]
  },
- "https://www.taito.co.jp/uqgensoukyoku/uq2R": {
+ "https://taito.co.jp/uqgensoukyoku/uq2R": {
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03",
   "bucket": "企業公式SNS・手動",
@@ -5477,7 +5565,7 @@
    "https://books.bunshun.jp/category/present"
   ]
  },
- "https://www.iwasakishoten.co.jp/news/n10706.html": {
+ "https://iwasakishoten.co.jp/news/n10706.html": {
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-04",
   "bucket": "自動応募候補",
@@ -5507,7 +5595,7 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.iwasakishoten.co.jp/news/n10706.html"
+   "https://iwasakishoten.co.jp/news/n10706.html"
   ],
   "apply": {
    "status": "captcha",
@@ -5516,7 +5604,7 @@
    "tries": 1
   }
  },
- "https://www.golfdigest.co.jp/special/discover/sansan/2026/quiz/12": {
+ "https://golfdigest.co.jp/special/discover/sansan/2026/quiz/12": {
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-04",
   "bucket": "自動応募候補",
@@ -5546,10 +5634,10 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.golfdigest.co.jp/special/discover/sansan/2026/quiz/12"
+   "https://golfdigest.co.jp/special/discover/sansan/2026/quiz/12"
   ]
  },
- "https://www.pref.nagasaki.jp/doc/55167.html": {
+ "https://pref.nagasaki.jp/doc/55167.html": {
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-04",
   "bucket": "自動応募候補",
@@ -5579,7 +5667,7 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.pref.nagasaki.jp/doc/55167.html"
+   "https://pref.nagasaki.jp/doc/55167.html"
   ],
   "apply": {
    "status": "login_required",
@@ -5588,7 +5676,7 @@
    "tries": 1
   }
  },
- "https://www.shabon.com/shop": {
+ "https://shabon.com/shop": {
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-04",
   "bucket": "自動応募候補",
@@ -5618,7 +5706,7 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.shabon.com/shop"
+   "https://shabon.com/shop"
   ]
  },
  "https://okashi-to-watashi.jp/post/2804": {
@@ -5726,7 +5814,7 @@
    "https://imabari-towel.jp/shop/pages/monthly-present.aspx"
   ]
  },
- "https://www.asahiinryo.co.jp/campaign": {
+ "https://asahiinryo.co.jp/campaign": {
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-04",
   "bucket": "Web・手動応募",
@@ -5756,7 +5844,7 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.asahiinryo.co.jp/campaign"
+   "https://asahiinryo.co.jp/campaign"
   ]
  },
  "https://sawanotsuru.tayori.com/f/sawanotsuru-monitor-entry": {
@@ -5798,7 +5886,7 @@
    "tries": 1
   }
  },
- "https://www.delta-i.co.jp/special-locabo": {
+ "https://delta-i.co.jp/special-locabo": {
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-04",
   "bucket": "自動応募候補",
@@ -5828,7 +5916,7 @@
   },
   "source": "懸賞当確",
   "lead_urls": [
-   "https://www.delta-i.co.jp/special-locabo"
+   "https://delta-i.co.jp/special-locabo"
   ]
  },
  "https://yomeruba.com/campaign/present/entry-321955.html": {
@@ -6035,7 +6123,7 @@
    "https://prtimes.jp/main/html/rd/p/000000233.000039144.html"
   ]
  },
- "https://www.disney.co.jp/movie/billie": {
+ "https://disney.co.jp/movie/billie": {
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-05",
   "bucket": "自動応募候補",
@@ -6065,7 +6153,7 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.lmaga.jp/present/1125270"
+   "https://lmaga.jp/present/1125270"
   ]
  },
  "https://marvel.disney.co.jp/movie/avengers-doomsday": {
@@ -6098,7 +6186,7 @@
   },
   "source": "懸賞天晴",
   "lead_urls": [
-   "https://www.lmaga.jp/present/1125280"
+   "https://lmaga.jp/present/1125280"
   ]
  },
  "https://colorbox.main.jp/free/party": {
@@ -6212,7 +6300,7 @@
    "https://prtimes.jp/main/html/rd/p/000001042.000037605.html"
   ]
  },
- "https://www.efjapan.co.jp/": {
+ "https://efjapan.co.jp/": {
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-05",
   "bucket": "自動応募候補",
@@ -6245,7 +6333,7 @@
    "https://prtimes.jp/main/html/rd/p/000000106.000006252.html"
   ]
  },
- "https://www.creativevillage.ne.jp/category/news/notices/180682": {
+ "https://creativevillage.ne.jp/category/news/notices/180682": {
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-05",
   "bucket": "自動応募候補",
@@ -6278,7 +6366,7 @@
    "https://prtimes.jp/main/html/rd/p/000005269.000003670.html"
   ]
  },
- "https://www.matsui.co.jp/campaign/detail/ideco-01.html": {
+ "https://matsui.co.jp/campaign/detail/ideco-01.html": {
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-05",
   "bucket": "会員登録が必要",
@@ -6311,7 +6399,7 @@
    "https://prtimes.jp/main/html/rd/p/000000308.000114007.html"
   ]
  },
- "https://www.hayni.jp/": {
+ "https://hayni.jp/": {
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-05",
   "bucket": "会員登録が必要",
@@ -6344,7 +6432,7 @@
    "https://prtimes.jp/main/html/rd/p/000000282.000099393.html"
   ]
  },
- "https://www.city.yonezawa.yamagata.jp/": {
+ "https://city.yonezawa.yamagata.jp/": {
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-05",
   "bucket": "企業公式SNS・手動",

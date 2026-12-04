@@ -25,7 +25,10 @@ def domain_in(url, domains):
 def canonical(url):
     p = urlsplit(url)
     path = p.path.rstrip("/") or "/"
-    return urlunsplit((p.scheme.lower(), (p.hostname or "").lower(), path, "", ""))
+    host = (p.hostname or "").lower()
+    if host.startswith("www."):
+        host = host[4:]  # www あり・なしを同一視（二重応募防止）
+    return urlunsplit(("https", host, path, "", ""))
 
 
 def fetch(url):

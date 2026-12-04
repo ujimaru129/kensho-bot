@@ -26,6 +26,8 @@ FORM_URL_RE = re.compile(r"forms\.gle|docs\.google\.com/forms|/forms?/|form\.|en
 
 def targets(seen, today, only_key=None):
     out = []
+    done_urls, done_ids = C.processed_urls(seen), C.processed_identities(seen)
+    picked_urls, picked_ids = set(), set()
     for key, rec in seen.items():
         if only_key and key != only_key:
             continue
@@ -37,6 +39,14 @@ def targets(seen, today, only_key=None):
         dl = C.parse_date(info.get("deadline"))
         if dl and dl < today:
             continue
+        # 同じ懸賞を別URL（www有無・告知ページとフォーム等）で二重応募しない
+        urls = {C.canonical(key)} | {C.canonical(u) for u in (info.get("entry_url"), info.get("official_url"), info.get("page_url")) if u and u.startswith("http")}
+        ident = C.identity(rec)
+        if (urls & (done_urls | picked_urls)) or (ident and ident in (done_ids | picked_ids)):
+            continue
+        picked_urls |= urls
+        if ident:
+            picked_ids.add(ident)
         out.append((key, rec))
     # 7日以内に締切のものを優先し、その中はスコアの高い順
     def key(kr):
