@@ -375,7 +375,13 @@
    "start_date": "2026-12-01",
    "page_url": "https://www.asahi-gf.co.jp/campaign/"
   },
-  "lead_urls": []
+  "lead_urls": [],
+  "apply": {
+   "status": "login_required",
+   "date": "2026-12-06",
+   "detail": "アサヒWebサービスへの登録済み確認画面で、ログインまたは新規会員登録が必要なため",
+   "tries": 1
+  }
  },
  "https://asahiinryo.co.jp/anpanman/party": {
   "first_seen": "2026-12-02",
@@ -1182,7 +1188,13 @@
    "start_date": "2026-10-01",
    "page_url": "https://www.hgvc.co.jp/2026sdv/"
   },
-  "lead_urls": []
+  "lead_urls": [],
+  "apply": {
+   "status": "error",
+   "date": "2026-12-06",
+   "detail": "次に押すボタンが見つからない（form: アンケートと応募フォームが同一ページにあり、未入力項目の入力と同意が必要）",
+   "tries": 1
+  }
  },
  "https://iko-yo.net/": {
   "first_seen": "2026-12-02",
@@ -1311,10 +1323,10 @@
    "page_url": "https://ahp-web.jp/saran/cpn2026/"
   },
   "apply": {
-   "status": "error",
-   "date": "2026-12-05",
-   "detail": "次に押すボタンが見つからない（campaign_page: キャンペーン告知ページ。入力項目・ボタンの情報が取得できず、応募フォームへの導線IDが不明。）",
-   "tries": 1
+   "status": "not_applicable",
+   "date": "2026-12-06",
+   "detail": "入力項目・ボタンが検出できず、応募フォームへのリンクが見つからない。ページ内にはレシート応募のコースもある。",
+   "tries": 2
   },
   "lead_urls": []
  },
@@ -1543,9 +1555,9 @@
   },
   "apply": {
    "status": "error",
-   "date": "2026-12-05",
-   "detail": "謎解きの答え「ヤマト」が不正解で「答えが違うようだ」と表示。ボタン情報がなく送信不可",
-   "tries": 1
+   "date": "2026-12-06",
+   "detail": "次に押すボタンが見つからない（campaign_page: 謎解きゲームの1問目。全謎クリアで応募可能。まだフォームではなく謎解き入力ページ）",
+   "tries": 2
   },
   "lead_urls": []
  },
@@ -1675,7 +1687,13 @@
    "start_date": "",
    "page_url": "https://www.asahibeer.co.jp/campaign/"
   },
-  "lead_urls": []
+  "lead_urls": [],
+  "apply": {
+   "status": "error",
+   "date": "2026-12-06",
+   "detail": "次に押すボタンが見つからない（form: 年齢認証ページ。誕生年入力が必要だが、送信ボタンが一覧になく進行先が不明）",
+   "tries": 1
+  }
  },
  "https://cocoromembers.jp.sharp/sic-front/top/Z000202ViewAction.do": {
   "first_seen": "2026-12-02",
@@ -2323,9 +2341,9 @@
   },
   "apply": {
    "status": "error",
-   "date": "2026-12-05",
-   "detail": "次に押すボタンが見つからない（campaign_page: 食の実りプレゼントキャンペーンの告知ページだが、特設サイトへのリンクが一覧のボタンに見当たらない。）",
-   "tries": 1
+   "date": "2026-12-06",
+   "detail": "次に押すボタンが見つからない（campaign_page: 告知ページ。応募フォームへのリンクが一覧に見当たらず、特設サイトへの導線を探す必要がある）",
+   "tries": 2
   },
   "lead_urls": []
  },
@@ -2921,9 +2939,9 @@
   },
   "apply": {
    "status": "error",
-   "date": "2026-12-05",
-   "detail": "次に押すボタンが見つからない（form: 写真応募フォーム。入力済みだが氏名・メールは必ずプレースホルダで上書きし、送信へ進む。）",
-   "tries": 1
+   "date": "2026-12-06",
+   "detail": "次に押すボタンが見つからない（form: 写真コンテストの入力フォーム。送信ボタンは本文にあるが一覧に無いため、確認用の送信ボタンを指定。）",
+   "tries": 2
   },
   "lead_urls": []
  },
@@ -3176,33 +3194,42 @@
  },
  "https://kao.co.jp/merries/cp/samplecp": {
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-06",
   "bucket": "自動応募候補",
   "info": {
    "is_campaign": true,
    "is_open": true,
    "organizer": "花王",
    "organizer_type": "企業",
-   "title": "メリーズ サンプルプレゼントキャンペーン",
-   "prizes": "ファーストプレミアムテープ新生児用Sサイズ3枚セット、ずっと肌さらエアスルーパンツSサイズ・Mサイズ2枚セット",
-   "total_winners": 0,
+   "title": "メリーズ おむつ 無料サンプルプレゼント！キャンペーン",
+   "prizes": "おむつサンプル（ファーストプレミアム・ずっと肌さらエアスルーから希望タイプ）",
+   "total_winners": 7500,
    "top_prize_value_yen": 0,
-   "start_date": "",
-   "deadline": "2026-12-31",
+   "start_date": "2025-03-03",
+   "deadline": "2026-12-28",
    "entry_method": "Webフォーム",
    "sns_platform": "",
    "requires_purchase": false,
    "requires_membership": false,
    "age_20_plus": false,
    "auto_entry_prohibited": false,
-   "entry_url": "https://www.kao.co.jp/merries/cp/samplecp/",
+   "entry_url": "https://form2.kao-kirei.com/jp/pub/kao-open/merries250203a",
    "official_url": "https://www.kao.co.jp/merries/cp/samplecp/",
    "red_flags": "",
-   "note": "毎月末日締切。上限に達し次第その月の応募を締切。応募後1カ月以内を目安に発送。",
-   "next_link": "https://www.mechatoku.com/ckensho/ichiran_mark/ti/5/page/1",
-   "page_url": "https://www.mechatoku.com/ckensho/shousai/cid/468048"
+   "note": "毎月末日締切、上限に達し次第その月は締切。応募後1カ月以内を目安に発送。",
+   "next_link": "",
+   "page_url": "https://www.kao.co.jp/merries/cp/samplecp/"
   },
-  "lead_urls": []
+  "lead_urls": [
+   "https://kao.co.jp/merries/cp/samplecp"
+  ],
+  "source": "懸賞天晴",
+  "apply": {
+   "status": "success",
+   "date": "2026-12-06",
+   "detail": "「この度はご応募ありがとうございました」と表示され、応募完了ページと判断。",
+   "tries": 1
+  }
  },
  "https://kao-kirei.com/ja/feature/cam/klcl2611": {
   "first_seen": "2026-12-02",
@@ -3750,9 +3777,9 @@
   },
   "apply": {
    "status": "error",
-   "date": "2026-12-05",
-   "detail": "同じ画面から進めない（入力情報に誤りがあるとのエラー表示。Q8の希望記事が各列で重複(f16,f20,f24)せず、住所選択等が未完の可能性があり再入力が必要）",
-   "tries": 1
+   "date": "2026-12-06",
+   "detail": "同じ画面から進めない（入力情報に誤りがあるとのエラー表示。住所選択が未完了の可能性があり、フォームを再入力して修正する。）",
+   "tries": 2
   },
   "lead_urls": []
  },
@@ -3785,10 +3812,10 @@
    "page_url": "https://www.komachi-n.co.jp/apply/"
   },
   "apply": {
-   "status": "error",
-   "date": "2026-12-05",
-   "detail": "市町村が未入力というエラー。フォームは非表示で「入力しなおす」ボタンのみ表示されている。",
-   "tries": 1
+   "status": "success",
+   "date": "2026-12-06",
+   "detail": "本文に「応募が完了しました」と表示されており、応募完了画面と判断。",
+   "tries": 2
   },
   "lead_urls": []
  },
@@ -3894,9 +3921,9 @@
   },
   "apply": {
    "status": "error",
-   "date": "2026-12-03",
-   "detail": "locator.getAttribute: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-kb=\"今すぐ一括見積もりへ\"]').first()\u001b[",
-   "tries": 1
+   "date": "2026-12-06",
+   "detail": "次に押すボタンが見つからない（campaign_page: キャンペーン告知ページ。見積もり利用で自動応募。ボタン一覧が空のため遷移先IDが不明。）",
+   "tries": 2
   },
   "lead_urls": []
  },
@@ -4882,7 +4909,13 @@
   "source": "懸賞天晴",
   "lead_urls": [
    "https://lmaga.jp/present/1122285"
-  ]
+  ],
+  "apply": {
+   "status": "captcha",
+   "date": "2026-12-06",
+   "detail": "CAPTCHAあり",
+   "tries": 1
+  }
  },
  "https://kadoya.com/products/isoletta": {
   "first_seen": "2026-12-03",
@@ -5494,9 +5527,9 @@
   ],
   "apply": {
    "status": "error",
-   "date": "2026-12-05",
-   "detail": "次に押すボタンが見つからない（form: 年代選択のアンケートが表示されているが、入力項目・ボタンのIDが取得できず操作不能）",
-   "tries": 1
+   "date": "2026-12-06",
+   "detail": "次に押すボタンが見つからない（form: 年代選択のアンケート表示。入力項目一覧は空で操作対象idが取得できていない）",
+   "tries": 2
   }
  },
  "https://tokutoku-park.chuden.jp/product": {
@@ -6154,7 +6187,13 @@
   "source": "懸賞天晴",
   "lead_urls": [
    "https://lmaga.jp/present/1125270"
-  ]
+  ],
+  "apply": {
+   "status": "captcha",
+   "date": "2026-12-06",
+   "detail": "CAPTCHAあり",
+   "tries": 1
+  }
  },
  "https://marvel.disney.co.jp/movie/avengers-doomsday": {
   "first_seen": "2026-12-05",
@@ -6262,9 +6301,9 @@
   ],
   "apply": {
    "status": "error",
-   "date": "2026-12-05",
-   "detail": "次に押すボタンが見つからない（campaign_page: キャンペーン告知・規約ページ。入力欄はCookie設定のみで応募フォームは未表示。）",
-   "tries": 1
+   "date": "2026-12-06",
+   "detail": "次に押すボタンが見つからない（campaign_page: キャンペーン告知・規約ページ。応募フォームがなく、投票・応募への導線が不明確）",
+   "tries": 2
   }
  },
  "https://u-treasure.jp/special/269": {
@@ -6496,6 +6535,399 @@
   "source": "PR TIMES",
   "lead_urls": [
    "https://prtimes.jp/main/html/rd/p/000001318.000082978.html"
+  ]
+ },
+ "https://minicraft.la.coocan.jp/present.htm": {
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "ミニクラフト",
+   "organizer_type": "企業",
+   "title": "ミニクラフト プレゼントキャンペーン",
+   "prizes": "図書カード5000円分 5名様",
+   "total_winners": 5,
+   "top_prize_value_yen": 5000,
+   "start_date": "",
+   "deadline": "2026-12-31",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "http://form.orange-cloud7.net/",
+   "official_url": "https://minicraft.la.coocan.jp/present.htm",
+   "red_flags": "",
+   "note": "ランドセル等のミニチュアリメイク体験お試しキャンペーンと併記。応募はメールフォーム経由",
+   "next_link": "",
+   "page_url": "https://minicraft.la.coocan.jp/present.htm"
+  },
+  "source": "懸賞天晴",
+  "lead_urls": [
+   "https://minicraft.la.coocan.jp/present.htm"
+  ],
+  "apply": {
+   "status": "not_applicable",
+   "date": "2026-12-06",
+   "detail": "オレンジフォームのサービス紹介ページで、ミニクラフトの応募フォームや告知は見当たらない",
+   "tries": 1
+  }
+ },
+ "https://kamakura.kogeisha.com/left/present.html": {
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "宗教工芸社（鎌倉花寺巡り）",
+   "organizer_type": "企業",
+   "title": "今月のプレゼント 腕輪念珠・花好み・初日の出",
+   "prizes": "腕輪念珠（貴石仕立て・PC/チェコグラス仕立て）、貴石仕立て2名・PC/チェコグラス仕立て10名",
+   "total_winners": 12,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-01",
+   "deadline": "2026-12-20",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.kamakura.kogeisha.com/left/present.html",
+   "official_url": "https://www.kamakura.kogeisha.com/left/present.html",
+   "red_flags": "",
+   "note": "アンケート回答が応募条件の形式。仏壇関連のアンケートで応募フォームに送信する形式。",
+   "next_link": "",
+   "page_url": "https://www.kamakura.kogeisha.com/left/present.html"
+  },
+  "source": "懸賞天晴",
+  "lead_urls": [
+   "https://kamakura.kogeisha.com/left/present.html"
+  ]
+ },
+ "https://npf.co.jp/campaign/detail/20": {
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "bucket": "Web・手動応募",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "日本ペットフード株式会社",
+   "organizer_type": "企業",
+   "title": "【はがきで募集中】2027年度版オリジナルペットカレンダープレゼント！",
+   "prizes": "オリジナルペットカレンダー（2027年度版）を抽選で50名様にプレゼント",
+   "total_winners": 50,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-04",
+   "deadline": "2026-12-11",
+   "entry_method": "その他",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.npf.co.jp/campaign/detail/20",
+   "official_url": "https://www.npf.co.jp/campaign/detail/20",
+   "red_flags": "",
+   "note": "官製はがきに郵便番号・住所・氏名・フリガナ・電話番号・ペットカレンダー希望を明記して郵送。切手代は応募者負担。日本国内在住・国内連絡先に限る。一人一回まで。発送予定は2026年12月下旬。",
+   "next_link": "",
+   "page_url": "https://www.npf.co.jp/campaign/detail/20"
+  },
+  "source": "懸賞当確",
+  "lead_urls": [
+   "https://npf.co.jp/campaign/detail/20"
+  ]
+ },
+ "https://pref.fukushima.lg.jp/sec/36005b/campaign01.html": {
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "福島県農林水産部農林企画課",
+   "organizer_type": "自治体・団体",
+   "title": "福島県トップブランド米「福､笑い」プレゼントキャンペーン",
+   "prizes": "福島県産トップブランド米「福､笑い」（YouTubeクイズ正解者から60名）",
+   "total_winners": 60,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-01",
+   "deadline": "2027-01-05",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.pref.fukushima.lg.jp/form/detail.php?sec_sec1=133&inq=03&lif_id=927416",
+   "official_url": "https://www.pref.fukushima.lg.jp/sec/36005b/campaign01.html",
+   "red_flags": "",
+   "note": "YouTubeのクイズに答えて応募。郵便・電話・FAX・メールでの応募は不可。当選発表は発送をもって代える。",
+   "next_link": "",
+   "page_url": "https://www.pref.fukushima.lg.jp/sec/36005b/campaign01.html"
+  },
+  "source": "懸賞当確",
+  "lead_urls": [
+   "https://pref.fukushima.lg.jp/sec/36005b/campaign01.html"
+  ],
+  "apply": {
+   "status": "error",
+   "date": "2026-12-06",
+   "detail": "502サーバーエラーが表示され、フォームも操作可能なボタンも存在しない",
+   "tries": 1
+  }
+ },
+ "https://recruit.n-techno.co.jp/cp_no86.html": {
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "日本テクノ株式会社",
+   "organizer_type": "企業",
+   "title": "環境市場新聞86号連動企画｜日本テクノ新卒採用サイトリニューアルクイズ",
+   "prizes": "『イチから学ぼうデンキのキホン』（日本テクノ・編）を31名に進呈（全問正解者から抽選）",
+   "total_winners": 31,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "2026-12-11",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://recruit.n-techno.co.jp/cp_no86.html",
+   "official_url": "https://recruit.n-techno.co.jp/cp_no86.html",
+   "red_flags": "",
+   "note": "3問のクイズに全問正解が必要。新卒採用対象外の応募も可。当選発表は発送をもって代える",
+   "next_link": "",
+   "page_url": "https://recruit.n-techno.co.jp/cp_no86.html"
+  },
+  "source": "懸賞当確",
+  "lead_urls": [
+   "https://recruit.n-techno.co.jp/cp_no86.html"
+  ],
+  "apply": {
+   "status": "error",
+   "date": "2026-12-06",
+   "detail": "次に押すボタンが見つからない（form: クイズ付き応募フォーム。入力済み値は実値のためプレースホルダで上書きし、クイズは正答を選択する。）",
+   "tries": 1
+  }
+ },
+ "https://ja-shizuokashi.or.jp/archives/23012": {
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "bucket": "企業公式SNS・手動",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "JA静岡市",
+   "organizer_type": "自治体・団体",
+   "title": "Xプレゼント企画/2026冬",
+   "prizes": "静岡イチゴ詰め合わせ（紅ほっぺ・きらぴ香）10名",
+   "total_winners": 10,
+   "top_prize_value_yen": 0,
+   "start_date": "",
+   "deadline": "2027-01-15",
+   "entry_method": "SNSフォロー・リポスト",
+   "sns_platform": "X",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://ja-shizuokashi.or.jp/archives/23012",
+   "official_url": "https://ja-shizuokashi.or.jp/archives/23012",
+   "red_flags": "",
+   "note": "JA静岡市をフォローし投稿をリポスト。鍵付きアカウントは無効。当選通知後48時間以内に返信必要",
+   "next_link": "",
+   "page_url": "https://ja-shizuokashi.or.jp/archives/23012"
+  },
+  "source": "懸賞当確",
+  "lead_urls": [
+   "https://ja-shizuokashi.or.jp/archives/23012"
+  ]
+ },
+ "https://bmw.co.jp/ja/campaign/tokyo-auto-salon-campaign-2027.html": {
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "BMW Group Japan（ビー・エム・ダブリュー株式会社）",
+   "organizer_type": "企業",
+   "title": "TOKYO AUTO SALON 2027 チケットプレゼントキャンペーン",
+   "prizes": "TOKYO AUTO SALON 2027 1月15日特別入場券 150名様",
+   "total_winners": 150,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-01",
+   "deadline": "2026-12-20",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://www.bmw.co.jp/faas/form/ja-jp/bmw/sws/202612-tokyo-auto-salon-2027/index.html",
+   "official_url": "https://www.bmw.co.jp/ja/campaign/tokyo-auto-salon-campaign-2027.html",
+   "red_flags": "",
+   "note": "国内在住者対象。1人1回まで。当選は連絡をもって代える。2026年12月20日 11:59pm締切",
+   "next_link": "",
+   "page_url": "https://www.bmw.co.jp/ja/campaign/tokyo-auto-salon-campaign-2027.html"
+  },
+  "source": "懸賞当確",
+  "lead_urls": [
+   "https://bmw.co.jp/ja/campaign/tokyo-auto-salon-campaign-2027.html"
+  ],
+  "apply": {
+   "status": "error",
+   "date": "2026-12-06",
+   "detail": "次に押すボタンが見つからない（form: 入力フォームの本文はあるが入力項目とボタンのリストが空で、操作対象のIDを特定できない）",
+   "tries": 1
+  }
+ },
+ "https://ichijo.co.jp/voices/campaign": {
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "bucket": "自動応募候補",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "株式会社一条工務店",
+   "organizer_type": "企業",
+   "title": "一条工務店フォトコンテスト「i with i」2026 Winter",
+   "prizes": "GOLD シャープ コードレススティック紙パック式掃除機ほか、SILVER BALMUDA電気ケトル、BRONZE QUOカード5,000円分、カメラマン賞 LUMIX DC-G100K-K",
+   "total_winners": 40,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-01",
+   "deadline": "2027-01-15",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://form.ichijo.co.jp/m?f=181",
+   "official_url": "https://www.ichijo.co.jp/voices/campaign/",
+   "red_flags": "",
+   "note": "日本国内在住者。コースは2つ、重複応募不可。「やっぱり、ホッとする我が家」はオーナー様限定。写真1枚、最大10MB。結果はInstagramで発表。",
+   "next_link": "",
+   "page_url": "https://www.ichijo.co.jp/voices/campaign/"
+  },
+  "source": "懸賞当確",
+  "lead_urls": [
+   "https://ichijo.co.jp/voices/campaign"
+  ],
+  "apply": {
+   "status": "error",
+   "date": "2026-12-06",
+   "detail": "locator.click: Element is not visible\nCall log:\n\u001b[2m  - waiting for locator('[data-kb=\"b46\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"__send\" value=\"次へ →\" type=\"submit\" name=\"__send\" d",
+   "tries": 1
+  }
+ },
+ "https://asoview.com/note/8205": {
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "bucket": "会員登録が必要",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "アソビュー株式会社",
+   "organizer_type": "企業",
+   "title": "太秦映画村「太秦江戸酒場 ～雪夜の宴～」＜ペア入場券＞プレゼントキャンペーン",
+   "prizes": "太秦江戸酒場 雪夜の宴 ペア入場券（2名分）、75組150名",
+   "total_winners": 75,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-04",
+   "deadline": "2026-12-06",
+   "entry_method": "Webフォーム",
+   "sns_platform": "",
+   "requires_purchase": false,
+   "requires_membership": true,
+   "age_20_plus": true,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://forms.gle/pGYoWmV1G9m1KuDG6",
+   "official_url": "https://www.asoview.com/note/8205/",
+   "red_flags": "",
+   "note": "20歳以上限定。応募期限12/6 23:59時点でアソビューアカウント作成・メール一致が必要。当選チケットは0円購入",
+   "next_link": "",
+   "page_url": "https://www.asoview.com/note/8205/"
+  },
+  "source": "懸賞当確",
+  "lead_urls": [
+   "https://asoview.com/note/8205"
+  ]
+ },
+ "https://x.com/fujippi223": {
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "bucket": "企業公式SNS・手動",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "富士観光開発株式会社",
+   "organizer_type": "企業",
+   "title": "ふじっピオリジナル卓上カレンダープレゼントキャンペーン",
+   "prizes": "ふじっピオリジナル卓上カレンダー（非売品）70名様",
+   "total_winners": 70,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-07",
+   "deadline": "2026-12-20",
+   "entry_method": "SNSフォロー・リポスト",
+   "sns_platform": "X、Instagram",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://x.com/fujippi223",
+   "official_url": "https://x.com/fujippi223",
+   "red_flags": "",
+   "note": "X:フォロー&投稿リポスト50名、Instagram:フォロー&いいね20名。当選発表12月25日頃DM",
+   "next_link": "",
+   "page_url": "https://prtimes.jp/main/html/rd/p/000000193.000137984.html"
+  },
+  "source": "PR TIMES",
+  "lead_urls": [
+   "https://prtimes.jp/main/html/rd/p/000000193.000137984.html"
+  ]
+ },
+ "https://lineageclassic.ncsoft.jp/": {
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "bucket": "企業公式SNS・手動",
+  "info": {
+   "is_campaign": true,
+   "is_open": true,
+   "organizer": "エヌ・シー・ジャパン株式会社",
+   "organizer_type": "企業",
+   "title": "『リネージュ クラシック』×『BEEP秋葉原』テストプレイ感想投稿キャンペーン",
+   "prizes": "『リネージュ クラシック』オリジナルポストカードセット（10名様・抽選）",
+   "total_winners": 10,
+   "top_prize_value_yen": 0,
+   "start_date": "2026-12-04",
+   "deadline": "2026-12-13",
+   "entry_method": "SNS投稿",
+   "sns_platform": "X",
+   "requires_purchase": false,
+   "requires_membership": false,
+   "age_20_plus": false,
+   "auto_entry_prohibited": false,
+   "entry_url": "https://x.com/LineageCLS_JP",
+   "official_url": "https://lineageclassic.ncsoft.jp",
+   "red_flags": "",
+   "note": "公式Xアカウントをフォローし、ハッシュタグ#リネBEEPを付けてプレイ感想を投稿。",
+   "next_link": "",
+   "page_url": "https://prtimes.jp/main/html/rd/p/000003119.000001868.html"
+  },
+  "source": "PR TIMES",
+  "lead_urls": [
+   "https://prtimes.jp/main/html/rd/p/000003119.000001868.html"
   ]
  }
 }
