@@ -1,6 +1,6 @@
 # kensho-bot 運用メモ（Claude 向け）
 
-## 毎朝のスケジュール実行で行うこと
+## スケジュール実行（月・水・金の朝 6:55）で行うこと
 1. `./daily.sh` を Bash の run_in_background で実行し、完了通知を待つ（収集6〜8分＋自動応募 最大20件で15〜20分）
 2. 出力された `reports/YYYY-MM-DD.md` を読み、ユーザーへ日本語で短く報告する:
    - 収集件数 → 有効件数（新着件数）
@@ -12,7 +12,7 @@
 
 ## 週次レポート
 - `python3 weekly_report.py` で直近7日分を `reports/weekly-YYYY-MM-DD.md` に出す（新着の推移・応募成功率・API費用）
-- 新着が毎日5件以下に落ち着いていれば、検索を週3回にする提案をする（変更はユーザーの了承後）
+- 12/7 から実行は週3回（月・水・金）。1回の自動応募は最大20件、うちエラーの再試行は5件まで（新着を優先）
 
 ## 重複防止
 - 応募済み・処理済み（apply.status が success/unverified/captcha/login_required/closed/not_applicable）の懸賞は、

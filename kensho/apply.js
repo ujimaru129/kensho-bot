@@ -158,8 +158,21 @@ const PLAN_SCHEMA = {
 };
 
 // ---------- ページ解析 ----------
-async function snapshot(page) {
-  return page.evaluate(() => {
+const CAPTCHA_FRAME_RE = /hcaptcha\.com|challenges\.cloudflare\.com|recaptcha\/api2\/(anchor\?(?!.*size=invisible)|bframe)/i;
+const FORM_LINK_RE = /forms\.gle|docs\.google\.com\/forms|questant|enquete|\/form|form\.|entry|apply|oubo|toukou|regist|smp\.ne\.jp|webcas|form-mailer|formrun|form\.run|qualtrics|hsforms/i;
+
+function snapFrame(frame, startN) {
+  return frame.evaluate((startN) => {
+    // 開いているシャドウDOMの中も含めて探す
+    const deepAll = (sel) => {
+      const out = []; const roots = [document];
+      while (roots.length) {
+        const r = roots.shift();
+        out.push(...r.querySelectorAll(sel));
+        for (const el of r.querySelectorAll('*')) if (el.shadowRoot) roots.push(el.shadowRoot);
+      }
+      return out;
+    };
     const vis = (el) => {
       const r = el.getBoundingClientRect(); const s = getComputedStyle(el);
       return (r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none') ||
@@ -195,9 +208,9 @@ async function snapshot(page) {
       if (!t) { const lb = el.getAttribute('aria-labelledby'); if (lb) t = lb.split(/\s+/).map((i) => document.getElementById(i)?.innerText || '').join(' '); }
       return { label: t.replace(/\s+/g, ' ').trim().slice(0, 80), ctx };
     };
-    let n = 0; const fields = [], buttons = [];
+    let n = startN; const fields = [], buttons = [];
     const sel = 'input:not([type=hidden]):not([type=submit]):not([type=button]):not([type=image]):not([type=reset]), select, textarea, [role=radio], [role=checkbox]';
-    for (const el of document.querySelectorAll(sel)) {
+    for (const el of deepAll(sel)) {
       if (!vis(el)) continue;
       const id = 'f' + (n++); el.setAttribute('data-kb', id);
       const type = el.tagName === 'SELECT' ? 'select' : el.tagName === 'TEXTAREA' ? 'textarea'
@@ -211,7 +224,7 @@ async function snapshot(page) {
       fields.push(f);
     }
     const bsel = 'button, input[type=submit], input[type=button], input[type=image], a, [role=button]';
-    for (const el of document.querySelectorAll(bsel)) {
+    for (const el of deepAll(bsel)) {
       const isSubmit = el.matches('input[type=submit], input[type=image], button[type=submit], form button:not([type])');
       if ((!vis(el) && !isSubmit) || el.hasAttribute('data-kb')) continue;
       const text = (el.innerText || el.value || el.alt || el.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim();
@@ -224,9 +237,30 @@ async function snapshot(page) {
     }
     const html = document.documentElement.innerHTML;
     const captcha = /g-recaptcha|recaptcha\/api|hcaptcha|challenges\.cloudflare\.com\/turnstile|captcha/i.test(html)
-      && !!document.querySelector('iframe[src*=recaptcha], iframe[src*=hcaptcha], iframe[src*=turnstile], .g-recaptcha, .h-captcha, .cf-turnstile, [class*=captcha] input, img[src*=captcha]');
-    return { url: location.href, title: document.title, text: document.body.innerText.replace(/\n{2,}/g, '\n').slice(0, 5000), fields, buttons, captcha };
-  });
+      && deepAll('iframe[src*=recaptcha], iframe[src*=hcaptcha], iframe[src*=turnstile], .g-recaptcha, .h-captcha, .cf-turnstile, [class*=captcha] input, img[src*=captcha]').length > 0;
+    const formLinks = [...document.querySelectorAll('a[href]')].map((a) => a.href)
+      .filter((h) => /^https?:/.test(h) && h.split('#')[0] !== location.href.split('#')[0]);
+    return { url: location.href, title: document.title, text: (document.body ? document.body.innerText : '').replace(/\n{2,}/g, '\n').slice(0, 5000), fields, buttons, captcha, formLinks, n };
+  }, startN);
+}
+
+// メインページ＋埋め込み枠（iframe）をまとめて1つのスナップショットにする
+async function snapshot(page) {
+  const main = await snapFrame(page.mainFrame(), 0);
+  let n = main.n; let captcha = main.captcha;
+  for (const f of page.frames()) {
+    if (f === page.mainFrame()) continue;
+    if (CAPTCHA_FRAME_RE.test(f.url())) { captcha = true; continue; }
+    if (!/^https?:/.test(f.url())) continue;
+    const sub = await snapFrame(f, n).catch(() => null);
+    if (!sub || (!sub.fields.length && !sub.buttons.length)) continue;
+    n = sub.n; captcha = captcha || sub.captcha;
+    main.fields.push(...sub.fields); main.buttons.push(...sub.buttons);
+    main.text += '\n[埋め込みフォーム]\n' + sub.text.slice(0, 2000);
+  }
+  main.captcha = captcha;
+  main.formLinks = [...new Set(main.formLinks.filter((h) => FORM_LINK_RE.test(h)))].slice(0, 5);
+  return main;
 }
 
 function planPrompt(snap, step) {
@@ -281,7 +315,13 @@ async function setChecked(loc, on) {
 }
 
 async function act(page, a) {
-  const loc = page.locator(`[data-kb="${a.id}"]`).first();
+  let loc = page.locator(`[data-kb="${a.id}"]`).first();
+  if (!(await loc.count())) {
+    for (const f of page.frames()) {
+      const l = f.locator(`[data-kb="${a.id}"]`).first();
+      if (await l.count().catch(() => 0)) { loc = l; break; }
+    }
+  }
   const v = subst(a.value);
   switch (a.op) {
     case 'fill': await loc.fill(v, { timeout: 5000 }); break;
@@ -320,7 +360,7 @@ async function main() {
   const page = await ctx.newPage();
   const log = [];
   let submitted = false;
-  let lastSig = '', repeats = 0;
+  let lastSig = '', repeats = 0, followedLink = false;
   const done = (status, detail) => ({ status, detail, steps: log, final_url: page.url(), usage: USAGE });
   try {
     const resp = await page.goto(target.url, { waitUntil: 'domcontentloaded', timeout: 30000 });
@@ -358,9 +398,15 @@ async function main() {
       for (const a of plan.actions) {
         try { await act(p, a); } catch (e) { log.push({ step, warn: `${a.op} ${a.id}: ${e.message.slice(0, 80)}` }); }
       }
-      if (!plan.next_click_id && ['form', 'confirm'].includes(plan.page_type)) {
+      if (!plan.next_click_id && ['form', 'confirm', 'error'].includes(plan.page_type)) {
         const cands = snap.buttons.filter((b) => !b.href && /送信|確認|次へ|応募|回答|進む|submit|next|confirm/i.test(b.text) && !/ログイン|login|戻る|検索|クリア|リセット/i.test(b.text));
         if (cands.length === 1) { plan.next_click_id = cands[0].id; log.push({ step, auto_click: cands[0].text }); }
+      }
+      if (!plan.next_click_id && !snap.fields.length && snap.formLinks.length && !followedLink) {
+        followedLink = true;
+        log.push({ step, follow: snap.formLinks[0] });
+        await p.goto(snap.formLinks[0], { waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {});
+        continue;
       }
       if (!plan.next_click_id) return done('error', `次に押すボタンが見つからない（${plan.page_type}: ${(plan.reason || '').slice(0, 120)}）`);
       const btn = snap.buttons.find((b) => b.id === plan.next_click_id);

@@ -21,6 +21,7 @@ REQUIRED_ENV = ["KENSHO_SEI", "KENSHO_MEI", "KENSHO_SEI_KANA", "KENSHO_MEI_KANA"
 FINAL = {"success", "captcha", "login_required", "closed", "not_applicable", "unverified"}
 EST_PER_TARGET_USD = 0.05  # 1件あたりの見込み（Sonnet、実測 約$0.02〜0.035）。予算判定に使う
 MAX_TRIES = 2
+MAX_RETRIES = int(os.environ.get("KENSHO_MAX_RETRIES", "5"))
 FORM_URL_RE = re.compile(r"forms\.gle|docs\.google\.com/forms|/forms?/|form\.|enquete|questant|entry|apply|oubo|quiz|regist|smp\.ne\.jp|hsforms|qualtrics|cmsform", re.I)
 
 
@@ -61,9 +62,13 @@ def targets(seen, today, only_key=None):
             tier = 1
         dl = C.parse_date(info.get("deadline"))
         soon = 0 if dl and (dl - today).days <= 7 else 1
-        return (tier, soon, -C.score(info))
+        tried = 1 if kr[1].get("apply") else 0   # 新着（未試行）を再試行より先に
+        return (tried, tier, soon, -C.score(info))
     out.sort(key=key)
-    return out
+    # 再試行は1回の実行で MAX_RETRIES 件まで（枠が再試行で埋まらないように）
+    fresh = [kr for kr in out if not kr[1].get("apply")]
+    retry = [kr for kr in out if kr[1].get("apply")][:MAX_RETRIES]
+    return fresh + retry
 
 
 def run_one(rec, dry):
